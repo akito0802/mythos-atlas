@@ -274,3 +274,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 模擬DOM回帰検査 461項目。
 
 - 最終補完：人物7件追加、既存人物へのリンク補正、乗組員10件、未解決指定リンク0件。回帰検査 464項目。
+
+
+## v0.1.28 — ディオニュソス譚 全48巻
+- 全48巻の巻別目次に基づく日本語編集要約、参照範囲、読書ルートを追加。既存調査索引を拡張し、同一資料ID・作品IDを保持。
+- 主題索引、叙述順の遠征地点、資料別家族・養育関係、比較リンク。原語校合・本文逐行照合・全登場人物の網羅・現代地理比定は未実施。
+- 参照：W. H. D. Rouse (Loeb 1940–42) 掲載目次 https://www.greekmythology.com/sources/nonnus/dionysiaca 、Perseus catalog https://catalog.perseus.org/catalog/urn%3Acts%3AgreekLit%3Atlg2045.tlg001.opp-grc1 。
+- 模擬DOM回帰検査 476項目。
