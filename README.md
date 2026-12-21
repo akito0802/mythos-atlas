@@ -289,3 +289,11 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 模擬DOM回帰検査 489項目。未解決リンク候補 1件（誤った同名人物に結び付けず保留）。
 
 - 追加補完：カロンの10.28.2–4参照、ヘライア祭と既存競走・起源伝承の連携、指定未解決リンク0件。最終検査 492項目。
+
+
+## v0.1.30 — 全章編集要約・原典章節照合
+- 未要約251章の日本語編集要約草案を追加し、既存106章のIDと本文要約を保持。全357章の章節所在を英訳TEIで再検査（3170節）。全章の内容の精読・原語校合は未実施。
+- 選定10章の英訳参照箇所の確認表示、節別リンク、英訳地名タグ、固有名表記一致の照合候補（1788関係）を追加。名前一致は人物の役割・同一性の確定ではない。
+- 地方称号・神像・聖域など10項目追加。現代地理比定、全章の史実・考古学的検証、全生成リンク個別確認、実ブラウザ検証は未実施。
+- 資料：Pausanias, Description of Greece, W.H.S. Jones and H.A. Ormerod, 1918–1935. Perseus Digital Library, Tufts University, CC BY-SA 4.0. https://www.perseus.tufts.edu/ ; https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml （blob cbb3662c99f0b714c74af197b168f2430d5a062f、本文転載なし。章節メタデータ・照合候補のみ抽出）。
+- 模擬DOM回帰検査 506項目。
