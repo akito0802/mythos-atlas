@@ -562,7 +562,7 @@ for(const [group,slug,title,date,first,last,raw] of v26Rows){
  v26SourceWork.set(src.id,work);
  const ref={id:src.id,loc:'作品全体（編集要約）'},id=v26Old[key]||'gr-'+work;
  const genre=group==='R'?'ギリシャ喜劇・原典作品':slug==='cyclops'?'ギリシャサテュロス劇・原典作品':'ギリシャ悲劇・原典作品';
- const note=(v26Notes[key]||'作品独自の劇的表現。史実・他原典の記述と自動統合しない。')+' 成立・上演時期：'+(date==='未確定'?date:'紀元前'+date)+'。';
+ const note=(v26Notes[key]||'作品独自の劇的表現。史実・他原典の記述と自動統合しない。')+' 成立・上演時期：'+(date==='未確定'?date:date.startsWith('前')?'紀元'+date:'紀元前'+date)+'。';
  let rec=records.find(r=>r.id===id);
  if(!rec){rec={id,name:(group==='R'?'喜劇':slug==='cyclops'?'サテュロス劇':'悲劇')+'『'+title+'』（'+jp+'）',en:author+' '+slug,original:'',type:genre,summary:first+' '+last+' '+note,refs:[ref],aliases:[title,label],related:[],culture:'ギリシャ',status:'編集要約・本文精査待ち'};v26Record(rec);}
  else if(!rec.refs.some(r=>r.id===ref.id&&r.loc===ref.loc))rec.refs.push(ref);
@@ -588,6 +588,29 @@ for(const [group,slug,title,date,first,last,raw] of v26Rows){
 }
 for(const [a,b] of [['A-choephori','S-electra'],['A-choephori','E-electra_eur'],['S-electra','E-electra_eur'],['A-seventhebes','E-phoenissae'],['E-helen','i3'],['E-cyclops','o9'],['E-rhesus','i10']]){
  const x=v26Works.find(w=>w.work==='drama-'+a.toLowerCase()),y=v26Works.find(w=>w.work==='drama-'+b.toLowerCase());const target=y?.id||'gr-v25-'+b;if(x&&records.some(r=>r.id===target))v26Link(x.id,target,'別作品の伝承比較（同一説ではない）',{id:x.source,loc:'作品全体・比較候補'});
+}
+
+
+const v26ExtraCast=[["A-prometheus","io","イオ","Io","ゼウスとの関係をめぐって遍歴する女性。劇中でプロメテウスから将来について聞く。"],["A-suppliant","danaus","ダナオス","Danaus","強制婚を避ける娘たちとともにアルゴスに来る父。"],["S-trachinae","deianira","デイアネイラ","Deianeira","ヘラクレスの妻。劇中でネッソスの血を用いる。"],["S-trachinae","nessus","ネッソス（ケンタウロス）","Nessus","デイアネイラに血を残したケンタウロス。河川神とは区別する。"],["S-trachinae","hyllus","ヒュロス","Hyllus","ヘラクレスとデイアネイラの息子。父の最期の願いを聞く。"],["E-cyclops","silenus","シレノス","Silenus","劇中でサテュロスたちとともにポリュペモスに仕える。"],["E-hecuba","polydorus","ポリュドロス（プリアモスの子）","Polydorus","ヘカベの子。劇中ではトラキアで殺されたことが明らかになる。カドモスの子とは区別。"],["E-heracles","megara","メガラ（ヘラクレスの妻）","Megara","劇中でヘラクレスの帰還を待つ妻。都市メガラとは区別。"],["E-heracles","lyssa","リュッサ","Lyssa","ヘラの意向を受けヘラクレスに狂気をもたらす神格。"],["E-hippolytus","phaedra","パイドラ","Phaedra","テセウスの妻。劇中で義理の息子への恋に苦しむ。"],["E-hippolytus","hippolytus","ヒッポリュトス","Hippolytus","テセウスの息子。アルテミスを敬い、アプロディテの怒りを招く。"],["E-iph_taur","pylades","ピュラデス","Pylades","オレステスの友人。タウリスでともに捕らえられる。"]],v26Resolved={"S-antigone|antigone":"gr-antigone-oedipus","S-colonus|antigone":"gr-antigone-oedipus","E-bacchan|agave":"gr-agave-cadmus","E-ion|ion":"gr-ion-xuthus","E-ion|creusa":"gr-creusa-erechtheus","E-suppliants|adrastus":"gr-adrastus-argos"};
+for(const [key,k,name,en,summary] of v26ExtraCast){
+ const w=v26Works.find(x=>x.work==='drama-'+key.toLowerCase());
+ const ref={id:w.source,loc:'作品全体（編集要約）'};
+ const id='gr-drama-cast-'+k;
+ const old=records.find(r=>r.name===name||r.id===id);
+ if(!old)v26Record({id,name,en,original:'',type:'劇中人物',summary,refs:[ref],aliases:[],related:[],culture:'ギリシャ',status:'編集要約・本文精査待ち'});
+ v26Resolved[key+'|'+k]=old?.id||id;
+}
+for(let i=v26Unlinked.length-1;i>=0;i--){
+ const [key,k]=v26Unlinked[i],target=v26Resolved[key+'|'+k];
+ if(!target||!records.some(r=>r.id===target))continue;
+ const w=v26Works.find(x=>x.work==='drama-'+key.toLowerCase());
+ v26Link(w.id,target,'作品の登場・関連人物',{id:w.source,loc:'作品全体（編集要約）'});
+ v26Unlinked.splice(i,1);
+}
+generationNotes['gr-ion-xuthus']=[generationNotes['gr-ion-xuthus'],'エウリピデス『イオン』ではアポロンが実父とされ、クストスは父と信じる。既存の系譜を上書きせず、劇作品の出自記述と区別。'].filter(Boolean).join(' ');
+for(const e of v26Edges.filter(x=>x.kind==='別作品の伝承比較（同一説ではない）')){
+ const target=records.find(r=>r.id===e.to);
+ for(const f of target.refs)if(!e.refs.some(x=>x.id===f.id&&x.loc===f.loc))e.refs.push(f);
 }
 
 const byId=new Map(records.map(r=>[r.id,r]));const sourceById=new Map(sources.map(s=>[s.id,s]));
