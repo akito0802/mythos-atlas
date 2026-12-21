@@ -649,6 +649,21 @@ for(const [a,b] of [['gr-v27-cycle-2','gr-v27-post-1'],['gr-v27-cycle-3','gr-v27
 generationNotes['gr-v27-cycle-work']='散逸した作品の梗概・断片は後代の伝承経由。ホメロスやクイントスの現存本文による復元とは区別する。';
 generationNotes['gr-v27-ovid-work']='ローマ時代のラテン文学。ギリシャの神名との対応は便宜的な索引であり、伝承を自動統合しない。';
 
+
+const v27Additions=[["penthesilea","ペンテシレイア","Penthesileia","トロイア側に加勢するアマゾンの女王。クイントス第1巻とアイティオピスの梗概に登場。"],["telephus","テレポス","Telephus","クイントス第6巻でエウリュピュロスの父として言及される英雄。"],["phaethon","パエトン（太陽の車の伝承）","Phaethon","太陽神の車を御そうとして破滅する人物。オウィディウス第2巻の伝承。"],["hermaphroditus","ヘルマプロディトス","Hermaphroditus","オウィディウス第4巻のサルマキスとの変身伝承の人物。"],["marsyas","マルシュアス","Marsyas","アポロンとの競争に敗れる音楽家。オウィディウス第6巻の伝承。"],["meleager","メレアグロス","Meleager","カリュドンの猪狩りに参加する英雄。オウィディウス第8巻の伝承。"],["midas","ミダス","Midas","触れるものを黄金に変える願いを得た王。オウィディウス第11巻の伝承。"]],v27Resolved={"niobe":"gr-niobe-tantalus","eurydice":"gr-eurydice-orpheus","europa":"gr-europa-cadmus"};
+for(const [k,name,en,summary] of v27Additions){
+ const links=v27Unlinked.filter(x=>x[1]===k).map(x=>records.find(r=>r.id===x[0]));
+ const id='gr-v27-person-'+k;
+ v27Add(id,name,en,'神話上の人物',summary,[...new Map(links.flatMap(r=>r.refs).map(f=>[f.id+'|'+f.loc,f])).values()]);
+ v27Resolved[k]=id;
+}
+for(let i=v27Unlinked.length-1;i>=0;i--){
+ const [id,k]=v27Unlinked[i],target=v27Resolved[k];if(!target||!records.some(r=>r.id===target))continue;
+ const r=records.find(r=>r.id===id);v27Link(id,target,'関連人物・物品',r.refs);v27Unlinked.splice(i,1);
+}
+v27Crew.push({id:'gr-zetes',role:'ボレアスの子'});
+v27Link('gr-v27-argon-work','gr-zetes','アルゴ船の乗組員（選定）',[{id:v27Works[0].source,loc:'第1巻・乗組員一覧'}]);
+
 const byId=new Map(records.map(r=>[r.id,r]));const sourceById=new Map(sources.map(s=>[s.id,s]));
 function relate(a,b){const x=byId.get(a),y=byId.get(b);if(!x||!y||a===b)throw Error('Invalid relation: '+a+' '+b);if(!x.related.includes(b))x.related.push(b);if(!y.related.includes(a))y.related.push(a);}
 for(const p of parents)relate(p.from,p.to);for(const r of records)for(const id of [...r.related])relate(r.id,id);
