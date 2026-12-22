@@ -750,3 +750,5 @@ assert.equal(run("v33Edges.every(e=>byId.has(e.from)&&byId.has(e.to)&&e.refs.eve
 assert.equal(run("v33Records.every(r=>byId.get(r.id).status.includes('原語精査待ち'))"),true);
 run("go('quality');v31Click({dataset:{v31Tab:'overview'}})");assert.match(els.get('app').innerHTML,/v0.1.33 地方伝承/);
 assert.match(run('v33Panel()'),/重複・同名候補の保留/);
+
+assert.equal(run("v33Records.filter(r=>r.en==='Menaechmus sculptor'||r.en==='Soldas sculptor').every(r=>byId.get(r.id).type==='古代の歴史人物・伝承上の記録')"),true);
