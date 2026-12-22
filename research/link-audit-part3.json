@@ -1,0 +1,401 @@
+[
+  {
+    "id": "src-gr-epic-o15",
+    "url": "https://classics.mit.edu/Homer/odyssey.15.xv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.15.xv.html"
+  },
+  {
+    "id": "src-gr-epic-o16",
+    "url": "https://classics.mit.edu/Homer/odyssey.16.xvi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.16.xvi.html"
+  },
+  {
+    "id": "src-gr-epic-o17",
+    "url": "https://classics.mit.edu/Homer/odyssey.17.xvii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive: 441 searchable works of classical literature",
+    "finalUrl": "https://classics.mit.edu/"
+  },
+  {
+    "id": "src-gr-epic-o18",
+    "url": "https://classics.mit.edu/Homer/odyssey.18.xviii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.18.xviii.html"
+  },
+  {
+    "id": "src-gr-epic-o19",
+    "url": "https://classics.mit.edu/Homer/odyssey.19.xix.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.19.xix.html"
+  },
+  {
+    "id": "src-gr-epic-o20",
+    "url": "https://classics.mit.edu/Homer/odyssey.20.xx.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.20.xx.html"
+  },
+  {
+    "id": "src-gr-epic-o24",
+    "url": "https://classics.mit.edu/Homer/odyssey.24.xxiv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.24.xxiv.html"
+  },
+  {
+    "id": "src-gr-drama-a-agamemnon",
+    "url": "https://classics.mit.edu/Aeschylus/agamemnon.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Agamemnon by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/agamemnon.html"
+  },
+  {
+    "id": "src-gr-drama-a-choephori",
+    "url": "https://classics.mit.edu/Aeschylus/choephori.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Choephori by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/choephori.html"
+  },
+  {
+    "id": "src-gr-drama-a-eumendides",
+    "url": "https://classics.mit.edu/Aeschylus/eumendides.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Eumenides by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/eumendides.html"
+  },
+  {
+    "id": "src-gr-drama-a-persians",
+    "url": "https://classics.mit.edu/Aeschylus/persians.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Persians by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/persians.html"
+  },
+  {
+    "id": "src-gr-drama-a-prometheus",
+    "url": "https://classics.mit.edu/Aeschylus/prometheus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Prometheus Bound by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/prometheus.html"
+  },
+  {
+    "id": "src-gr-drama-a-seventhebes",
+    "url": "https://classics.mit.edu/Aeschylus/seventhebes.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Seven Against Thebes by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/seventhebes.html"
+  },
+  {
+    "id": "src-gr-drama-a-suppliant",
+    "url": "https://classics.mit.edu/Aeschylus/suppliant.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Suppliants by Aeschylus",
+    "finalUrl": "https://classics.mit.edu/Aeschylus/suppliant.html"
+  },
+  {
+    "id": "src-gr-drama-s-ajax",
+    "url": "https://classics.mit.edu/Sophocles/ajax.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Ajax by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/ajax.html"
+  },
+  {
+    "id": "src-gr-drama-s-electra",
+    "url": "https://classics.mit.edu/Sophocles/electra.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Electra by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/electra.html"
+  },
+  {
+    "id": "src-gr-drama-s-colonus",
+    "url": "https://classics.mit.edu/Sophocles/colonus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Oedipus at Colonus by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/colonus.html"
+  },
+  {
+    "id": "src-gr-drama-s-oedipus",
+    "url": "https://classics.mit.edu/Sophocles/oedipus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Oedipus the King by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/oedipus.html"
+  },
+  {
+    "id": "src-gr-drama-s-philoct",
+    "url": "https://classics.mit.edu/Sophocles/philoct.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Philoctetes by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/philoct.html"
+  },
+  {
+    "id": "src-gr-drama-s-trachinae",
+    "url": "https://classics.mit.edu/Sophocles/trachinae.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Trachiniae by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/trachinae.html"
+  },
+  {
+    "id": "src-gr-drama-e-andromache",
+    "url": "https://classics.mit.edu/Euripides/andromache.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Andromache by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/andromache.html"
+  },
+  {
+    "id": "src-gr-drama-e-bacchan",
+    "url": "https://classics.mit.edu/Euripides/bacchan.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Bacchantes by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/bacchan.html"
+  },
+  {
+    "id": "src-gr-drama-e-cyclops",
+    "url": "https://classics.mit.edu/Euripides/cyclops.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Cyclops by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/cyclops.html"
+  },
+  {
+    "id": "src-gr-drama-e-electra_eur",
+    "url": "https://classics.mit.edu/Euripides/electra_eur.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Electra by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/electra_eur.html"
+  },
+  {
+    "id": "src-gr-drama-e-hecuba",
+    "url": "https://classics.mit.edu/Euripides/hecuba.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Hecuba by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/hecuba.html"
+  },
+  {
+    "id": "src-gr-drama-e-helen",
+    "url": "https://classics.mit.edu/Euripides/helen.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Helen by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/helen.html"
+  },
+  {
+    "id": "src-gr-drama-e-heracleidae",
+    "url": "https://classics.mit.edu/Euripides/heracleidae.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Heracleidae by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/heracleidae.html"
+  },
+  {
+    "id": "src-gr-drama-e-heracles",
+    "url": "https://classics.mit.edu/Euripides/heracles.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Heracles by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/heracles.html"
+  },
+  {
+    "id": "src-gr-drama-e-hippolytus",
+    "url": "https://classics.mit.edu/Euripides/hippolytus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Hippolytus by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/hippolytus.html"
+  },
+  {
+    "id": "src-gr-drama-e-ion",
+    "url": "https://classics.mit.edu/Euripides/ion.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Ion by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/ion.html"
+  },
+  {
+    "id": "src-gr-drama-e-iphi_aul",
+    "url": "https://classics.mit.edu/Euripides/iphi_aul.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Iphigenia At Aulis by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/iphi_aul.html"
+  },
+  {
+    "id": "src-gr-drama-e-iph_taur",
+    "url": "https://classics.mit.edu/Euripides/iph_taur.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Iphigenia in Tauris by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/iph_taur.html"
+  },
+  {
+    "id": "src-gr-drama-e-medea",
+    "url": "https://classics.mit.edu/Euripides/medea.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Medea by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/medea.html"
+  },
+  {
+    "id": "src-gr-drama-e-orestes",
+    "url": "https://classics.mit.edu/Euripides/orestes.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Orestes by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/orestes.html"
+  },
+  {
+    "id": "src-gr-drama-e-phoenissae",
+    "url": "https://classics.mit.edu/Euripides/phoenissae.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Phoenissae by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/phoenissae.html"
+  },
+  {
+    "id": "src-gr-drama-e-rhesus",
+    "url": "https://classics.mit.edu/Euripides/rhesus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Rhesus by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/rhesus.html"
+  },
+  {
+    "id": "src-gr-drama-e-suppliants",
+    "url": "https://classics.mit.edu/Euripides/suppliants.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Suppliants by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/suppliants.html"
+  },
+  {
+    "id": "src-gr-drama-e-troj_women",
+    "url": "https://classics.mit.edu/Euripides/troj_women.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Trojan Women by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/troj_women.html"
+  },
+  {
+    "id": "src-gr-drama-r-acharnians",
+    "url": "https://classics.mit.edu/Aristophanes/acharnians.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Acharnians by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/acharnians.html"
+  },
+  {
+    "id": "src-gr-drama-r-birds",
+    "url": "https://classics.mit.edu/Aristophanes/birds.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Birds by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/birds.html"
+  },
+  {
+    "id": "src-gr-drama-r-clouds",
+    "url": "https://classics.mit.edu/Aristophanes/clouds.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Clouds by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/clouds.html"
+  },
+  {
+    "id": "src-gr-drama-r-eccles",
+    "url": "https://classics.mit.edu/Aristophanes/eccles.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Ecclesiazusae by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/eccles.html"
+  },
+  {
+    "id": "src-gr-drama-r-frogs",
+    "url": "https://classics.mit.edu/Aristophanes/frogs.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Frogs by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/frogs.html"
+  },
+  {
+    "id": "src-gr-drama-r-knights",
+    "url": "https://classics.mit.edu/Aristophanes/knights.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Knights by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/knights.html"
+  },
+  {
+    "id": "src-gr-drama-r-peace",
+    "url": "https://classics.mit.edu/Aristophanes/peace.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Peace by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/peace.html"
+  },
+  {
+    "id": "src-gr-drama-r-plutus",
+    "url": "https://classics.mit.edu/Aristophanes/plutus.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Plutus by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/plutus.html"
+  },
+  {
+    "id": "src-gr-drama-r-thesmoph",
+    "url": "https://classics.mit.edu/Aristophanes/thesmoph.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Thesmophoriazusae by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/thesmoph.html"
+  },
+  {
+    "id": "src-gr-drama-r-wasps",
+    "url": "https://classics.mit.edu/Aristophanes/wasps.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Wasps by Aristophanes",
+    "finalUrl": "https://classics.mit.edu/Aristophanes/wasps.html"
+  },
+  {
+    "id": "src-gr-drama-r-lysistrata",
+    "url": "https://www.gutenberg.org/cache/epub/7700/pg7700-images.html",
+    "status": "retrieved",
+    "title": "Lysistrata",
+    "finalUrl": "https://www.gutenberg.org/cache/epub/7700/pg7700-images.html"
+  },
+  {
+    "id": "src-gr-v27-argon",
+    "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+    "status": "retrieved",
+    "title": "The Argonautica",
+    "finalUrl": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html"
+  },
+  {
+    "id": "src-gr-v27-post",
+    "url": "https://www.gutenberg.org/ebooks/658",
+    "status": "retrieved",
+    "title": "The Fall of Troy by active 4th century Smyrnaeus Quintus",
+    "finalUrl": "https://www.gutenberg.org/ebooks/658"
+  },
+  {
+    "id": "src-gr-v27-ovid",
+    "url": "https://web.viu.ca/johnstoi/ovid/ovidtofc.htm",
+    "status": "retrieved",
+    "title": "Ovid, Metamorphoses, Table of Contents",
+    "finalUrl": "https://web.viu.ca/johnstoi/ovid/ovidtofc.htm"
+  },
+  {
+    "id": "src-gr-v27-cycle",
+    "url": "https://www.theoi.com/Text/EpicCycle.html",
+    "status": "retrieved",
+    "title": "EPIC CYCLE FRAGMENTS - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/EpicCycle.html"
+  },
+  {
+    "id": "src-gr-v27-nonnus",
+    "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca",
+    "status": "retrieved",
+    "title": "Nonnus of Panopolis, Dionysiaca: Full Text, Greek & English",
+    "finalUrl": "https://www.greekmythology.com/sources/nonnus/dionysiaca"
+  },
+  {
+    "id": "src-gr-v27-pausanias-complete",
+    "url": "https://www.greekmythology.com/sources/pausanias/description-of-greece",
+    "status": "retrieved",
+    "title": "Pausanias, Description of Greece: Full Text, Greek & English",
+    "finalUrl": "https://www.greekmythology.com/sources/pausanias/description-of-greece"
+  },
+  {
+    "id": "src-gr-v27-pausanias-reader",
+    "url": "https://www-current.chs.harvard.edu/description-of-greece-a-pausanias-reader/",
+    "status": "retrieved",
+    "title": "Description of Greece: A Pausanias Reader - The Center for Hellenic Studies",
+    "finalUrl": "https://www-current.chs.harvard.edu/description-of-greece-a-pausanias-reader/"
+  },
+  {
+    "id": "src-gr-v27-pausanias-tei",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+    "status": "retrieved",
+    "title": "canonical-greekLit/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml at master · PerseusDL/canonical-greekLit",
+    "finalUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml"
+  }
+]
