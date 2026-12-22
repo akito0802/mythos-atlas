@@ -353,3 +353,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - v0.1.36ユーザー評価A（実機確認0/12）。80項目の部分実装。追加159件、総3261件、原典索引674件、索引以外2587件。索引以外は固有人物数ではない。3500件目標未達。新規索引なし。
 - 偽アポロドロス『ビブリオテーケー』Frazer英訳TEI（Perseus Digital Library、https://www.perseus.tufts.edu/ 、https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml ）2.1.5および選定節の系譜を参照。母系集団の婚姻相手を推定しない。アントニヌス・リベラリス選定話（https://topostext.org/work/216）を参照。類似名・異説の個別精査、原語校合、全80分野網羅は未実施。
 - 既存本文・ID・旧系譜・資料の一致を検証。家系1466件、相関6939件。V8・DOM/Node API互換スタブ回帰検査618アサーション合格。実Node.js・実ブラウザ・Pages公開検証は未実施。
+
+
+## v0.1.38 — 王家・人物拡張 第6弾
+- v0.1.37ユーザー評価A（実機確認0/12）。100項目の部分実装。追加157件、総3418件、索引674件、索引以外2744件。原典索引の新規追加なし。3600件目標未達。
+- 偽アポロドロス『ビブリオテーケー』Frazer英訳TEI（Perseus Digital Library、https://www.perseus.tufts.edu/ 、https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml ）の選定17節とアントニヌス選定話（https://topostext.org/work/216）。同名候補111件を保留。前版159件の英訳名・章節照合を精査管理室に表示。全系譜・主張・原語の再検証は未完。
+- 既存本文・ID・旧系譜・資料の一致を検証。家系1577件、相関7050件。V8・DOM/Node API互換スタブ回帰検査626アサーション合格。全100項目、全原典調査、実Node.js・実ブラウザ・Pages公開検証は未実施。
