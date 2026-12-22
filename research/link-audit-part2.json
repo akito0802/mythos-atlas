@@ -1,0 +1,491 @@
+[
+  {
+    "id": "src-gr-world-iliad",
+    "url": "https://classics.mit.edu/Homer/iliad.15.xv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.15.xv.html"
+  },
+  {
+    "id": "src-gr-world-o10",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.butlernagy2020-eng2:10.503/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Odyssey,\n    \n        Samuel Butler (Translator),\n    \n    10.503",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.butlernagy2020-eng2:10.503/"
+  },
+  {
+    "id": "src-gr-world-o11",
+    "url": "https://classics.mit.edu/Homer/odyssey.11.xi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.11.xi.html"
+  },
+  {
+    "id": "src-gr-world-o4",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:4.554/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Odyssey,\n    \n        A. T. Murray (Translator),\n    \n    4.554",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:4.554/"
+  },
+  {
+    "id": "src-gr-world-wd",
+    "url": "https://adfonteslibrary.org/work-hesiod-works-days",
+    "status": "retrieved",
+    "title": "Hesiod, Works and Days — Greek Text and English Translation — Ad Fontes Library",
+    "finalUrl": "https://adfonteslibrary.org/work-hesiod-works-days"
+  },
+  {
+    "id": "src-gr-world-o5",
+    "url": "https://classics.mit.edu/Homer/odyssey.5.v.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.5.v.html"
+  },
+  {
+    "id": "src-gr-world-dem",
+    "url": "https://polyglotta.uio.no/index.php?cid=459521&level=2&mid=819447&page=fulltext&vid=492&view=fulltext",
+    "status": "retrieved",
+    "title": "Bibliotheca Polyglotta",
+    "finalUrl": "https://polyglotta.uio.no/index.php?cid=459521&level=2&mid=819447&page=fulltext&vid=492&view=fulltext"
+  },
+  {
+    "id": "src-gr-world-well",
+    "url": "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/",
+    "status": "retrieved",
+    "title": "Homeric Hymn to Demeter - The Center for Hellenic Studies",
+    "finalUrl": "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/"
+  },
+  {
+    "id": "src-gr-world-apo",
+    "url": "https://intertextual.bible/read/homeric-hymns/3",
+    "status": "retrieved",
+    "title": "Homeric Hymns 3 | intertextual.bible",
+    "finalUrl": "https://intertextual.bible/read/homeric-hymns/3"
+  },
+  {
+    "id": "src-gr-world-paus",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=324",
+    "status": "retrieved",
+    "title": "Chapter 5 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=324"
+  },
+  {
+    "id": "src-gr-world-paus2",
+    "url": "https://www.theoi.com/Text/Pausanias10A.html",
+    "status": "retrieved",
+    "title": "PAUSANIAS, DESCRIPTION OF GREECE 10.1-16 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/Pausanias10A.html"
+  },
+  {
+    "id": "src-gr-cult-p13",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=157",
+    "status": "retrieved",
+    "title": "Chapter 13 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=157"
+  },
+  {
+    "id": "src-gr-cult-p14",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=158",
+    "status": "retrieved",
+    "title": "Chapter 14 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=158"
+  },
+  {
+    "id": "src-gr-cult-p15",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=159",
+    "status": "retrieved",
+    "title": "Chapter 15 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=159"
+  },
+  {
+    "id": "src-gr-cult-p16",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=160",
+    "status": "retrieved",
+    "title": "Chapter 16 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=160"
+  },
+  {
+    "id": "src-gr-cult-p12",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=331",
+    "status": "retrieved",
+    "title": "Chapter 12 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=331"
+  },
+  {
+    "id": "src-gr-cult-p27",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=27",
+    "status": "retrieved",
+    "title": "Chapter 27 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=27"
+  },
+  {
+    "id": "src-gr-fate15-wd",
+    "url": "https://moderntranslationproject.com/hesiod/works-and-days/evelyn-white/poem/",
+    "status": "retrieved",
+    "title": "Works and Days · Hesiod · H. G. Evelyn-White (1914)",
+    "finalUrl": "https://moderntranslationproject.com/hesiod/works-and-days/evelyn-white/poem/"
+  },
+  {
+    "id": "src-gr-fate15-ap",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.7/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.7",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.7/"
+  },
+  {
+    "id": "src-gr-fate15-rep",
+    "url": "https://moderntranslationproject.com/plato/republic/davies-vaughan/book-10/",
+    "status": "retrieved",
+    "title": "Book 10 · Republic · Plato · J. Ll. Davies and D. J. Vaughan (1852)",
+    "finalUrl": "https://moderntranslationproject.com/plato/republic/davies-vaughan/book-10/"
+  },
+  {
+    "id": "src-gr-fate15-gor",
+    "url": "https://adfonteslibrary.org/work-plato-gorgias",
+    "status": "unavailable",
+    "reason": "timeout"
+  },
+  {
+    "id": "src-gr-family16-a11",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.11/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9.11",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.11/"
+  },
+  {
+    "id": "src-gr-family16-a12",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.12/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9.12",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.12/"
+  },
+  {
+    "id": "src-gr-family16-a13",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.13/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9.13",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.13/"
+  },
+  {
+    "id": "src-gr-family16-a14",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.14/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9.14",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.14/"
+  },
+  {
+    "id": "src-gr-family16-a15",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.15/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9.15",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.15/"
+  },
+  {
+    "id": "src-gr-family16-hym",
+    "url": "https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Hymn_V_(To_Aphrodite)",
+    "status": "retrieved",
+    "title": "Hesiod, the Homeric Hymns and Homerica/Hymn V (To Aphrodite) - Wikisource, the free online library",
+    "finalUrl": "https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Hymn_V_(To_Aphrodite)"
+  },
+  {
+    "id": "src-gr-family16-alc",
+    "url": "https://classics.mit.edu/Euripides/alcestis.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Alcestis by Euripides",
+    "finalUrl": "https://classics.mit.edu/Euripides/alcestis.html"
+  },
+  {
+    "id": "src-gr-family16-ant",
+    "url": "https://classics.mit.edu/Sophocles/antigone.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | Antigone by Sophocles",
+    "finalUrl": "https://classics.mit.edu/Sophocles/antigone.html"
+  },
+  {
+    "id": "src-gr-family16-med",
+    "url": "https://www-current.chs.harvard.edu/primary-source/euripides-medea/",
+    "status": "retrieved",
+    "title": "Euripides, Medea - The Center for Hellenic Studies",
+    "finalUrl": "https://www-current.chs.harvard.edu/primary-source/euripides-medea/"
+  },
+  {
+    "id": "src-gr-change17-a34",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.3/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.4.3",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.3/"
+  },
+  {
+    "id": "src-gr-change17-a35",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.5/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.5",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.5/"
+  },
+  {
+    "id": "src-gr-change17-a38",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.8/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.8",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.8/"
+  },
+  {
+    "id": "src-gr-change17-a37",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.7/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.7",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.7/"
+  },
+  {
+    "id": "src-gr-change17-a314",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.14.4/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.14.4",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.14.4/"
+  },
+  {
+    "id": "src-gr-change17-h7",
+    "url": "https://mythopedia.com/library/homeric-hymns-evelyn-white-1914/7-to-dionysus/",
+    "status": "retrieved",
+    "title": "Homeric Hymns: 7. To Dionysus (Full Text)",
+    "finalUrl": "https://mythopedia.com/library/homeric-hymns-evelyn-white-1914/7-to-dionysus/"
+  },
+  {
+    "id": "src-gr-change17-p82",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=226",
+    "status": "retrieved",
+    "title": "Chapter 2 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=226"
+  },
+  {
+    "id": "src-gr-change17-p931",
+    "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=309",
+    "status": "retrieved",
+    "title": "Chapter 31 - Pausanias´ Description of Greece",
+    "finalUrl": "https://periegesis.abm.uu.se/en/reports.php?reportid=309"
+  },
+  {
+    "id": "src-gr-change17-o10",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:10.388/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Odyssey,\n    \n        A. T. Murray (Translator),\n    \n    10.388",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:10.388/"
+  },
+  {
+    "id": "src-gr-sky18-a1",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/zeus-bears-and-dragon",
+    "status": "retrieved",
+    "title": "Phaenomena 1–115: Zeus and the northern sky | Aratus",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/zeus-bears-and-dragon"
+  },
+  {
+    "id": "src-gr-sky18-a2",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/justice-leaves-auriga-andromeda-perseus",
+    "status": "retrieved",
+    "title": "Phaenomena 116–265: Justice leaves the earth | Aratus",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/justice-leaves-auriga-andromeda-perseus"
+  },
+  {
+    "id": "src-gr-sky18-a3",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/lyre-orion-argo-southern-sky",
+    "status": "retrieved",
+    "title": "Phaenomena 266–420: The Lyre, Orion, Argo and the southern…",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/lyre-orion-argo-southern-sky"
+  },
+  {
+    "id": "src-gr-sky18-a4",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/hydra-circles-zodiac",
+    "status": "retrieved",
+    "title": "Phaenomena 421–570: The Hydra, the celestial circles and…",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/hydra-circles-zodiac"
+  },
+  {
+    "id": "src-gr-sky18-a6",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-moon-and-sun",
+    "status": "retrieved",
+    "title": "Phaenomena 738–891: Weather signs from the Moon and the Sun",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-moon-and-sun"
+  },
+  {
+    "id": "src-gr-sky18-a7",
+    "url": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-manger-birds-animals",
+    "status": "retrieved",
+    "title": "Phaenomena 892–1028: Weather signs from the Manger…",
+    "finalUrl": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-manger-birds-animals"
+  },
+  {
+    "id": "src-gr-sky18-wd",
+    "url": "https://www-current.chs.harvard.edu/primary-source/hesiod-works-and-days-sb/",
+    "status": "retrieved",
+    "title": "Hesiod, Works and Days - The Center for Hellenic Studies",
+    "finalUrl": "https://www-current.chs.harvard.edu/primary-source/hesiod-works-and-days-sb/"
+  },
+  {
+    "id": "src-gr-sky18-od",
+    "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.parrish2023-eng1/book%3A5/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Odyssey,\n    \n        ed. Amelia Parrish, ed. Gregory Crane,\n    \n    5",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.parrish2023-eng1/book%3A5/"
+  },
+  {
+    "id": "src-gr-review19-aratus",
+    "url": "https://topostext.org/work/551",
+    "status": "retrieved",
+    "title": "Work - ToposText",
+    "finalUrl": "https://topostext.org/work/551"
+  },
+  {
+    "id": "src-gr-review19-ap39",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.9.2/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.9.2",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.9.2/"
+  },
+  {
+    "id": "src-gr-epic-i3",
+    "url": "https://classics.mit.edu/Homer/iliad.3.iii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.3.iii.html"
+  },
+  {
+    "id": "src-gr-epic-i4",
+    "url": "https://classics.mit.edu/Homer/iliad.4.iv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive: 441 searchable works of classical literature",
+    "finalUrl": "https://classics.mit.edu/"
+  },
+  {
+    "id": "src-gr-epic-i5",
+    "url": "https://classics.mit.edu/Homer/iliad.5.v.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.5.v.html"
+  },
+  {
+    "id": "src-gr-epic-i6",
+    "url": "https://classics.mit.edu/Homer/iliad.6.vi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.6.vi.html"
+  },
+  {
+    "id": "src-gr-epic-i7",
+    "url": "https://classics.mit.edu/Homer/iliad.7.vii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.7.vii.html"
+  },
+  {
+    "id": "src-gr-epic-i8",
+    "url": "https://classics.mit.edu/Homer/iliad.8.viii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.8.viii.html"
+  },
+  {
+    "id": "src-gr-epic-i9",
+    "url": "https://classics.mit.edu/Homer/iliad.9.ix.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.9.ix.html"
+  },
+  {
+    "id": "src-gr-epic-i11",
+    "url": "https://classics.mit.edu/Homer/iliad.11.xi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.11.xi.html"
+  },
+  {
+    "id": "src-gr-epic-i12",
+    "url": "https://classics.mit.edu/Homer/iliad.12.xii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.12.xii.html"
+  },
+  {
+    "id": "src-gr-epic-i13",
+    "url": "https://classics.mit.edu/Homer/iliad.13.xiii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.13.xiii.html"
+  },
+  {
+    "id": "src-gr-epic-i14",
+    "url": "https://classics.mit.edu/Homer/iliad.14.xiv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.14.xiv.html"
+  },
+  {
+    "id": "src-gr-epic-i16",
+    "url": "https://classics.mit.edu/Homer/iliad.16.xvi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive: 441 searchable works of classical literature",
+    "finalUrl": "https://classics.mit.edu/"
+  },
+  {
+    "id": "src-gr-epic-i17",
+    "url": "https://classics.mit.edu/Homer/iliad.17.xvii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.17.xvii.html"
+  },
+  {
+    "id": "src-gr-epic-i19",
+    "url": "https://classics.mit.edu/Homer/iliad.19.xix.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.19.xix.html"
+  },
+  {
+    "id": "src-gr-epic-i20",
+    "url": "https://classics.mit.edu/Homer/iliad.20.xx.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.20.xx.html"
+  },
+  {
+    "id": "src-gr-epic-i21",
+    "url": "https://classics.mit.edu/Homer/iliad.21.xxi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.21.xxi.html"
+  },
+  {
+    "id": "src-gr-epic-i22",
+    "url": "https://classics.mit.edu/Homer/iliad.22.xxii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.22.xxii.html"
+  },
+  {
+    "id": "src-gr-epic-o2",
+    "url": "https://classics.mit.edu/Homer/odyssey.2.ii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.2.ii.html"
+  },
+  {
+    "id": "src-gr-epic-o3",
+    "url": "https://classics.mit.edu/Homer/odyssey.3.iii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.3.iii.html"
+  },
+  {
+    "id": "src-gr-epic-o13",
+    "url": "https://classics.mit.edu/Homer/odyssey.13.xiii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.13.xiii.html"
+  },
+  {
+    "id": "src-gr-epic-o14",
+    "url": "https://classics.mit.edu/Homer/odyssey.14.xiv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.14.xiv.html"
+  }
+]
