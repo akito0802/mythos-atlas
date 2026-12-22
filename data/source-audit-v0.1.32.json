@@ -1,0 +1,1826 @@
+{
+  "date": "2026-12-22",
+  "method": "TinyFish batch fetch: 197 unique URLs, mapped to 198 registered source IDs. Extracted text >100 characters is retrieval, not semantic validation; errors have no HTTP status confirmation. Redirect conflict for Iliad I documented.",
+  "totals": {
+    "records": 198,
+    "urls": 197,
+    "retrieved": 187,
+    "error": 6,
+    "redirect": 5,
+    "alternatives": 19,
+    "reviews": 16,
+    "original": 4,
+    "changes": 15
+  },
+  "ledger": [
+    {
+      "id": "src-gr-theogony-chs",
+      "url": "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-theoi",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+          "Evelyn-White英訳本文取得。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-theogony-perseus",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:104/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-intertextual",
+      "url": "https://intertextual.bible/read/hesiod-theogony",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-fordham",
+      "url": "https://sourcebooks.fordham.edu/ancient/hesiod-theogony-ex.asp",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-york",
+      "url": "https://www.yorku.ca/pswarney/Texts/hesiod-theog.htm",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-perseus-371",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:371/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-perseus-337",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:337/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-perseus-207",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:207/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-theogony-perseus-901",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2/card:901/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-apollodorus-2-4",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.4/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hesiod-adfontes",
+      "url": "https://adfonteslibrary.org/work-hesiod-theogony",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-apollodorus-1-3",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.3/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.greekmythology.com/sources/apollodorus/library",
+          "Frazer英訳・ギリシャ語版の索引を検索確認。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-apollodorus-3-10",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.10/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-apollodorus-3-15",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.15.8/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-pausanias-9-29",
+      "url": "https://periegesis.abm.uu.se/en/sx_PrintPage.php?reportid=307",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0525.tlg001.perseus-grc2%3A9.29/",
+          "Spiroギリシャ語版9.29・検索確認。英訳ではない。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-pausanias-1-23",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:1.23/",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0525.tlg001.perseus-eng2%3A1.23/",
+          "Jones/Ormerod英訳1.23・別経路の検索結果確認。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-iliad-2",
+      "url": "https://www.theoi.com/Text/HomerIliad2.html",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/2199",
+          "Butler英訳全巻の書誌ページを取得。第2歌を選択。原詩行番号対応は未確認。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-iliad-5",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:5.899/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hippocratic-oath",
+      "url": "https://www.nlm.nih.gov/hmd/greek/greek_about.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hymn-hermes",
+      "url": "https://www.theoi.com/Text/HomericHymns2.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-demeter-hymn",
+      "url": "https://intertextual.bible/read/homeric-hymns/13",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-pan-hymn",
+      "url": "https://topostext.org/work/372",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-aphrodite-hymn",
+      "url": "https://polyglotta.uio.no/index.php?cid=459750&level=2&mid=819676&page=fulltext&vid=492&view=fulltext",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-dionysus-hymn",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0013.tlg026.perseus-eng2:1/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-diodorus-4-81",
+      "url": "https://topostext.org/work.php?work_id=133",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-apollodorus-1-5-2",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.5.2/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-apollodorus-3-4-4",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.4/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-strabo-10-3-19",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-eng3/section:10.3.19/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-athenaeus-3-78",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Athenaeus/3A%2A.html",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://www.digitalathenaeus.org/tools/KaibelText/",
+          "Kaibelギリシャ語版索引の検索確認。78bの個別照合は未実施。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-hesiod-969",
+      "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+          "Evelyn-White英訳本文取得。969–974行の再精読は未実施。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-ovid-syrinx",
+      "url": "https://olympioi.com/ancient-texts/metamorphoses/book-1",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-2-5",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.5/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-1-9",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.9/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-3-15",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.15/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-3-16",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.16/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-E-1",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg002.perseus-eng2:1/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-3-12",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.12/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-hero-3-13",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.13/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i1",
+      "url": "https://classics.mit.edu/Homer/iliad.1.i.html",
+      "status": "redirect",
+      "finalUrl": "https://classics.mit.edu/",
+      "scope": "一括取得ではMITトップページに転送。個別作品到達を確認できず。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/2199",
+          "Butler英訳書誌ページ取得。MITの元URLも別取得で第1歌本文確認。取得結果が異なる。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-epic-i2",
+      "url": "https://classics.mit.edu/Homer/iliad.2.ii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i24",
+      "url": "https://classics.mit.edu/Homer/iliad.24.xxiv.html",
+      "status": "redirect",
+      "finalUrl": "https://classics.mit.edu/",
+      "scope": "一括取得ではMITトップページに転送。個別作品到達を確認できず。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/2199",
+          "Butler英訳書誌ページ取得。第24歌へ。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-epic-o1",
+      "url": "https://classics.mit.edu/Homer/odyssey.1.i.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o6",
+      "url": "https://classics.mit.edu/Homer/odyssey.6.vi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o7",
+      "url": "https://classics.mit.edu/Homer/odyssey.7.vii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o8",
+      "url": "https://classics.mit.edu/Homer/odyssey.8.viii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o9",
+      "url": "https://classics.mit.edu/Homer/odyssey.9.ix.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o10",
+      "url": "https://classics.mit.edu/Homer/odyssey.10.x.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o11",
+      "url": "https://ftp.theoi.com/Text/HomerOdyssey11.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o12",
+      "url": "https://classics.mit.edu/Homer/odyssey.12.xii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o22",
+      "url": "https://classics.mit.edu/Homer/odyssey.22.xxii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o23",
+      "url": "https://classics.mit.edu/Homer/odyssey.23.xxiii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-royal-book3",
+      "url": "https://moderntranslationproject.com/apollodorus/library/frazer/book-3/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-royal-epitome",
+      "url": "https://moderntranslationproject.com/apollodorus/library/frazer/epitome/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-a",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.2/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-b",
+      "url": "https://classics.mit.edu/Homer/iliad.18.xviii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-c",
+      "url": "https://classics.mit.edu/Homer/iliad.10.x.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-d",
+      "url": "https://classics.mit.edu/Homer/iliad.23.xxiii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-e",
+      "url": "https://classics.mit.edu/Homer/odyssey.21.xxi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-f",
+      "url": "https://classics.mit.edu/Homer/odyssey.4.iv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-g",
+      "url": "https://www.theoi.com/Text/HesiodWorksDays.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+          "Evelyn-White英訳の仕事と日々を取得。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-art-h",
+      "url": "https://www.theoi.com/Text/HomerIliad5.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-i",
+      "url": "https://ftp.theoi.com/Text/HomericHymns2.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-j",
+      "url": "https://www.theoi.com/Text/HomericHymns1.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-k",
+      "url": "https://www.theoi.com/Text/Apollodorus2.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-m",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.4/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-n",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-o",
+      "url": "https://www.theoi.com/Text/HomerOdyssey10.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-art-p",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:23.181/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-theo1",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:687/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-theo2",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:729/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-iliad",
+      "url": "https://classics.mit.edu/Homer/iliad.15.xv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-o10",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.butlernagy2020-eng2:10.503/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-o11",
+      "url": "https://classics.mit.edu/Homer/odyssey.11.xi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-o4",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:4.554/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-wd",
+      "url": "https://adfonteslibrary.org/work-hesiod-works-days",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-o5",
+      "url": "https://classics.mit.edu/Homer/odyssey.5.v.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-dem",
+      "url": "https://polyglotta.uio.no/index.php?cid=459521&level=2&mid=819447&page=fulltext&vid=492&view=fulltext",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-well",
+      "url": "https://chs.harvard.edu/primary-source/homeric-hymn-to-demeter-sb/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-apo",
+      "url": "https://intertextual.bible/read/homeric-hymns/3",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-paus",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=324",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-world-paus2",
+      "url": "https://www.theoi.com/Text/Pausanias10A.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p13",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=157",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p14",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=158",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p15",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=159",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p16",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=160",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p12",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=331",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-cult-p27",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=27",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-fate15-wd",
+      "url": "https://moderntranslationproject.com/hesiod/works-and-days/evelyn-white/poem/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-fate15-ap",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.7/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-fate15-rep",
+      "url": "https://moderntranslationproject.com/plato/republic/davies-vaughan/book-10/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-fate15-gor",
+      "url": "https://adfonteslibrary.org/work-plato-gorgias",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://www.platonicfoundation.org/translation/gorgias/",
+          "David Horan英訳の参照候補。523a–524cの掲載検索確認、全範囲未照合。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-family16-a11",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.11/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-a12",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.12/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-a13",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.13/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-a14",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.14/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-a15",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.9.15/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-hym",
+      "url": "https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Hymn_V_(To_Aphrodite)",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-alc",
+      "url": "https://classics.mit.edu/Euripides/alcestis.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-ant",
+      "url": "https://classics.mit.edu/Sophocles/antigone.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-family16-med",
+      "url": "https://www-current.chs.harvard.edu/primary-source/euripides-medea/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-a34",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.3/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-a35",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.5/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-a38",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.8/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-a37",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.7/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-a314",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.14.4/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-h7",
+      "url": "https://mythopedia.com/library/homeric-hymns-evelyn-white-1914/7-to-dionysus/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-p82",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=226",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-p931",
+      "url": "https://periegesis.abm.uu.se/en/reports.php?reportid=309",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-change17-o10",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:10.388/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a1",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/zeus-bears-and-dragon",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a2",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/justice-leaves-auriga-andromeda-perseus",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a3",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/lyre-orion-argo-southern-sky",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a4",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/hydra-circles-zodiac",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a6",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-moon-and-sun",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-a7",
+      "url": "https://www.greekmythology.com/sources/aratus/phaenomena/weather-signs-manger-birds-animals",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-wd",
+      "url": "https://www-current.chs.harvard.edu/primary-source/hesiod-works-and-days-sb/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-sky18-od",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.parrish2023-eng1/book%3A5/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-review19-aratus",
+      "url": "https://topostext.org/work/551",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-review19-ap39",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.9.2/",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i3",
+      "url": "https://classics.mit.edu/Homer/iliad.3.iii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i4",
+      "url": "https://classics.mit.edu/Homer/iliad.4.iv.html",
+      "status": "redirect",
+      "finalUrl": "https://classics.mit.edu/",
+      "scope": "一括取得ではMITトップページに転送。個別作品到達を確認できず。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/2199",
+          "Butler英訳書誌ページ取得。第4歌へ。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-epic-i5",
+      "url": "https://classics.mit.edu/Homer/iliad.5.v.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i6",
+      "url": "https://classics.mit.edu/Homer/iliad.6.vi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i7",
+      "url": "https://classics.mit.edu/Homer/iliad.7.vii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i8",
+      "url": "https://classics.mit.edu/Homer/iliad.8.viii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i9",
+      "url": "https://classics.mit.edu/Homer/iliad.9.ix.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i11",
+      "url": "https://classics.mit.edu/Homer/iliad.11.xi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i12",
+      "url": "https://classics.mit.edu/Homer/iliad.12.xii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i13",
+      "url": "https://classics.mit.edu/Homer/iliad.13.xiii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i14",
+      "url": "https://classics.mit.edu/Homer/iliad.14.xiv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i16",
+      "url": "https://classics.mit.edu/Homer/iliad.16.xvi.html",
+      "status": "redirect",
+      "finalUrl": "https://classics.mit.edu/",
+      "scope": "一括取得ではMITトップページに転送。個別作品到達を確認できず。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/2199",
+          "Butler英訳書誌ページ取得。第16歌へ。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-epic-i17",
+      "url": "https://classics.mit.edu/Homer/iliad.17.xvii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i19",
+      "url": "https://classics.mit.edu/Homer/iliad.19.xix.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i20",
+      "url": "https://classics.mit.edu/Homer/iliad.20.xx.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i21",
+      "url": "https://classics.mit.edu/Homer/iliad.21.xxi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-i22",
+      "url": "https://classics.mit.edu/Homer/iliad.22.xxii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o2",
+      "url": "https://classics.mit.edu/Homer/odyssey.2.ii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o3",
+      "url": "https://classics.mit.edu/Homer/odyssey.3.iii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o13",
+      "url": "https://classics.mit.edu/Homer/odyssey.13.xiii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o14",
+      "url": "https://classics.mit.edu/Homer/odyssey.14.xiv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o15",
+      "url": "https://classics.mit.edu/Homer/odyssey.15.xv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o16",
+      "url": "https://classics.mit.edu/Homer/odyssey.16.xvi.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o17",
+      "url": "https://classics.mit.edu/Homer/odyssey.17.xvii.html",
+      "status": "redirect",
+      "finalUrl": "https://classics.mit.edu/",
+      "scope": "一括取得ではMITトップページに転送。個別作品到達を確認できず。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/ebooks/1727",
+          "Butler英訳書誌ページ取得。第17歌へ。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-epic-o18",
+      "url": "https://classics.mit.edu/Homer/odyssey.18.xviii.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o19",
+      "url": "https://classics.mit.edu/Homer/odyssey.19.xix.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o20",
+      "url": "https://classics.mit.edu/Homer/odyssey.20.xx.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-epic-o24",
+      "url": "https://classics.mit.edu/Homer/odyssey.24.xxiv.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-agamemnon",
+      "url": "https://classics.mit.edu/Aeschylus/agamemnon.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-choephori",
+      "url": "https://classics.mit.edu/Aeschylus/choephori.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-eumendides",
+      "url": "https://classics.mit.edu/Aeschylus/eumendides.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-persians",
+      "url": "https://classics.mit.edu/Aeschylus/persians.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-prometheus",
+      "url": "https://classics.mit.edu/Aeschylus/prometheus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-seventhebes",
+      "url": "https://classics.mit.edu/Aeschylus/seventhebes.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-a-suppliant",
+      "url": "https://classics.mit.edu/Aeschylus/suppliant.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-ajax",
+      "url": "https://classics.mit.edu/Sophocles/ajax.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-electra",
+      "url": "https://classics.mit.edu/Sophocles/electra.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-colonus",
+      "url": "https://classics.mit.edu/Sophocles/colonus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-oedipus",
+      "url": "https://classics.mit.edu/Sophocles/oedipus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-philoct",
+      "url": "https://classics.mit.edu/Sophocles/philoct.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-s-trachinae",
+      "url": "https://classics.mit.edu/Sophocles/trachinae.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-andromache",
+      "url": "https://classics.mit.edu/Euripides/andromache.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-bacchan",
+      "url": "https://classics.mit.edu/Euripides/bacchan.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-cyclops",
+      "url": "https://classics.mit.edu/Euripides/cyclops.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-electra_eur",
+      "url": "https://classics.mit.edu/Euripides/electra_eur.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-hecuba",
+      "url": "https://classics.mit.edu/Euripides/hecuba.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-helen",
+      "url": "https://classics.mit.edu/Euripides/helen.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-heracleidae",
+      "url": "https://classics.mit.edu/Euripides/heracleidae.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-heracles",
+      "url": "https://classics.mit.edu/Euripides/heracles.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-hippolytus",
+      "url": "https://classics.mit.edu/Euripides/hippolytus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-ion",
+      "url": "https://classics.mit.edu/Euripides/ion.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-iphi_aul",
+      "url": "https://classics.mit.edu/Euripides/iphi_aul.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-iph_taur",
+      "url": "https://classics.mit.edu/Euripides/iph_taur.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-medea",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-orestes",
+      "url": "https://classics.mit.edu/Euripides/orestes.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-phoenissae",
+      "url": "https://classics.mit.edu/Euripides/phoenissae.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-rhesus",
+      "url": "https://classics.mit.edu/Euripides/rhesus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-suppliants",
+      "url": "https://classics.mit.edu/Euripides/suppliants.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-e-troj_women",
+      "url": "https://classics.mit.edu/Euripides/troj_women.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-acharnians",
+      "url": "https://classics.mit.edu/Aristophanes/acharnians.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-birds",
+      "url": "https://classics.mit.edu/Aristophanes/birds.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-clouds",
+      "url": "https://classics.mit.edu/Aristophanes/clouds.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-eccles",
+      "url": "https://classics.mit.edu/Aristophanes/eccles.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-frogs",
+      "url": "https://classics.mit.edu/Aristophanes/frogs.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-knights",
+      "url": "https://classics.mit.edu/Aristophanes/knights.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-peace",
+      "url": "https://classics.mit.edu/Aristophanes/peace.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-plutus",
+      "url": "https://classics.mit.edu/Aristophanes/plutus.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-thesmoph",
+      "url": "https://classics.mit.edu/Aristophanes/thesmoph.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-wasps",
+      "url": "https://classics.mit.edu/Aristophanes/wasps.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-drama-r-lysistrata",
+      "url": "https://www.gutenberg.org/cache/epub/7700/pg7700-images.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-v27-argon",
+      "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-v27-post",
+      "url": "https://www.gutenberg.org/ebooks/658",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/cache/epub/658/pg658-images.html",
+          "A. S. Way英訳の本文ページ取得。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-v27-ovid",
+      "url": "https://web.viu.ca/johnstoi/ovid/ovidtofc.htm",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://ovid.lib.virginia.edu/trans/Ovhome.htm",
+          "Kline英訳・ラテン語行番号対応の目次（検索確認）。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-v27-cycle",
+      "url": "https://www.theoi.com/Text/EpicCycle.html",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+          "Homericaに断片・梗概を収録。散逸した全文ではない。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-v27-nonnus",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": [
+        [
+          "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-1-5",
+          "第1巻409–534行の本文取得。全巻本文の精査ではない。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-v27-pausanias-complete",
+      "url": "https://www.greekmythology.com/sources/pausanias/description-of-greece",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    },
+    {
+      "id": "src-gr-v27-pausanias-reader",
+      "url": "https://www-current.chs.harvard.edu/description-of-greece-a-pausanias-reader/",
+      "status": "error",
+      "finalUrl": null,
+      "scope": "一括取得でエラー。HTTPの詳細・恒久的なリンク切れは未確定。",
+      "alternatives": [
+        [
+          "https://www.greekmythology.com/sources/pausanias/description-of-greece",
+          "Frazer版の全巻索引を取得。Jones版との訳文・章区分の相違に注意。"
+        ]
+      ]
+    },
+    {
+      "id": "src-gr-v27-pausanias-tei",
+      "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+      "status": "retrieved",
+      "finalUrl": null,
+      "scope": "抽出本文または目次・書誌ページが100文字超取得された。作品・参照箇所の完全照合は未実施。",
+      "alternatives": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": "gr-chaos",
+      "work": "theogony",
+      "level": "本文選定範囲",
+      "loc": "神統記116–138行（Evelyn-White）",
+      "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+      "note": "カオスが最初に生じ、続いて大地・タルタロス・エロスが記される。カオスからエレボスと夜が生まれる。現存する本文の記述に沿う。"
+    },
+    {
+      "id": "gr-eris",
+      "work": "works",
+      "level": "本文選定範囲",
+      "loc": "仕事と日々11–24行（Evelyn-White）",
+      "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+      "note": "神統記のエリスと、仕事と日々における二種類の争いの説明を区別。"
+    },
+    {
+      "id": "gr-v25-i1",
+      "work": "iliad",
+      "level": "本文冒頭",
+      "loc": "第1歌冒頭・クリュセスの嘆願と疫病（Butler）",
+      "url": "https://classics.mit.edu/Homer/iliad.1.i.html",
+      "note": "司祭の嘆願をアガメムノンが拒否し、アポロンが疫病をもたらす。冒頭の因果を補足。"
+    },
+    {
+      "id": "gr-v25-o1",
+      "work": "odyssey",
+      "level": "本文冒頭",
+      "loc": "第1歌冒頭・神々の会議（Butler）",
+      "url": "https://classics.mit.edu/Homer/odyssey.1.i.html",
+      "note": "カリュプソによる引き留めと、ポセイドン以外の神々の帰還への関与を確認。"
+    },
+    {
+      "id": "gr-linus-calliope",
+      "work": "library",
+      "level": "本文選定範囲",
+      "loc": "1.3.2（Frazer）",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.3/",
+      "note": "カリオペとオイアグロス、または名目上アポロンの子という記述を補足。"
+    },
+    {
+      "id": "gr-drama-a-eumendides",
+      "work": "drama",
+      "level": "本文冒頭",
+      "loc": "冒頭のピュティアの祈り（Morshead）",
+      "url": "https://classics.mit.edu/Aeschylus/eumendides.html",
+      "note": "デルポイ神託の継承順はガイア、テミス、ポイベ、アポロン。後半の裁判場面は今回未精読。"
+    },
+    {
+      "id": "gr-v27-argon-1",
+      "work": "argon",
+      "level": "訳者梗概・本文冒頭",
+      "loc": "第1巻1–233行ほか（Seaton）",
+      "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+      "note": "ペリアスの命令・片方の履物・乗組員一覧を確認。"
+    },
+    {
+      "id": "gr-v27-argon-2",
+      "work": "argon",
+      "level": "訳者梗概",
+      "loc": "第2巻1–1285行の区分（Seaton）",
+      "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+      "note": "アミュコス、ピネウス、衝突する岩、イドモンとティピュスの死、コルキス到着の順を確認。"
+    },
+    {
+      "id": "gr-v27-argon-3",
+      "work": "argon",
+      "level": "訳者梗概",
+      "loc": "第3巻1–1162行の区分（Seaton）",
+      "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+      "note": "女神たちの相談、メデイアとカルキオペ、ヘカテの神殿での会合、試練へ続く構成を確認。"
+    },
+    {
+      "id": "gr-v27-argon-4",
+      "work": "argon",
+      "level": "訳者梗概・本文冒頭",
+      "loc": "第4巻6–1781行（Seaton）",
+      "url": "https://www.gutenberg.org/cache/epub/13977/pg13977-images.html",
+      "note": "訳者梗概で旅程、メデイアの逃亡、アプシュルトス、タロス、帰着港を確認。"
+    },
+    {
+      "id": "gr-v27-post-8",
+      "work": "post",
+      "level": "巻見出し・本文冒頭",
+      "loc": "第8巻（Way）",
+      "url": "https://www.gutenberg.org/cache/epub/658/pg658-images.html",
+      "note": "アキレウスの子とヘラクレスの孫が対峙する巻であることを確認。"
+    },
+    {
+      "id": "gr-v27-post-9",
+      "work": "post",
+      "level": "巻見出し・本文冒頭",
+      "loc": "第9巻（Way）",
+      "url": "https://www.gutenberg.org/cache/epub/658/pg658-images.html",
+      "note": "ピロクテテスの帰還を扱う巻と確認。"
+    },
+    {
+      "id": "gr-v27-post-10",
+      "work": "post",
+      "level": "本文選定範囲",
+      "loc": "第10巻・オイノネ訪問と終盤（Way）",
+      "url": "https://www.gutenberg.org/cache/epub/658/pg658-images.html",
+      "note": "パリスを助けられるのはオイノネだけとされ、拒絶・死・オイノネの後悔が続く。"
+    },
+    {
+      "id": "gr-v27-ovid-1",
+      "work": "ovid",
+      "level": "目次・本文検索抜粋",
+      "loc": "第1巻（Johnston目次・More訳検索）",
+      "url": "https://web.viu.ca/johnstoi/ovid/ovidtofc.htm",
+      "note": "ダプネ、イオ、アルゴス、シュリンクス、パエトンの導入を確認。"
+    },
+    {
+      "id": "gr-v28-nonnus-1",
+      "work": "nonnus",
+      "level": "原語・英訳選定範囲",
+      "loc": "1.507–534（Rouse・ギリシャ語併記）",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-1-5",
+      "note": "カドモスが竪琴の弦を口実にゼウスの腱を受け取り岩に隠す場面を確認。"
+    },
+    {
+      "id": "gr-v29-paus-1-1",
+      "work": "periegesis",
+      "level": "原語・英訳選定範囲",
+      "loc": "1.1.1–5（Frazer・Spiro）",
+      "url": "https://www.greekmythology.com/sources/pausanias/description-of-greece/1-1",
+      "note": "スニオン、ラウリオン、港の変遷、ピレウスとファレロンの聖域を区別。"
+    }
+  ]
+}
