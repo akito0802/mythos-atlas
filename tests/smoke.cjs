@@ -727,3 +727,15 @@ run("v32Click({dataset:{v32Tab:'translations'}})");assert.match(els.get('app').i
 run("v32Click({dataset:{v32Tab:'history'}})");assert.match(els.get('app').innerHTML,/変更後/);
 run("showRecord('gr-v28-nonnus-1')");assert.match(els.get('app').innerHTML,/腱/);assert.match(els.get('app').innerHTML,/v0.1.32 本文精査の範囲/);
 run("v22Open('v27-argon',3)");assert.match(els.get('app').innerHTML,/パガサイ/);assert.match(els.get('app').innerHTML,/v0.1.32 本文精査の範囲/);
+
+assert.equal(run('v32ExtraStats.count'),198);
+assert.equal(run('v32ExtraStats.retrieved'),196);
+assert.equal(run('v32ExtraStats.unavailable'),2);
+assert.equal(run('v32ExtraStats.redirect'),5);
+assert.equal(run('v32ExtraStats.rechecked'),7);
+assert.equal(run('v32Extra.booksI.length+v32Extra.booksO.length'),48);
+assert.equal(run('v32ExtraCorrections.length'),6);
+assert.equal(run("byId.get('gr-achilles').original"),'Ἀχιλλεύς');
+assert.match(run("v32SourceLine('src-gr-fate15-gor')"),/Jowett/);
+run("go('quality32');v32Click({dataset:{v32Tab:'overview'}})");assert.match(els.get('app').innerHTML,/独立したタイトル取得検査/);
+run("showRecord('gr-achilles')");assert.match(els.get('app').innerHTML,/v0.1.32 追加精査/);
