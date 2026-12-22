@@ -324,3 +324,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 精査管理室に追加項目・保留候補の索引。模擬DOM回帰検査572項目。
 
 - 神像制作者2件を古代の歴史人物・伝承上の記録に分類し、神話上の人物と区別。最終模擬DOM検査573項目。
+
+
+## v0.1.34 — 地方伝承・未収録人物 第2弾
+- v0.1.33評価A（ユーザー承認、実ブラウザ合格を意味しない）。36項目採用のうち選定節に基づく部分実装。追加35件、計2643件、系譜1204件、追加相関70件。既存ID・資料ID・保存キー維持。
+- パウサニアス『ギリシア案内記』Jones/Ormerod英訳の選定節を確認。パウサニアス英訳選定節（3.15.8–11、3.16.1、7.19.2–7、8.44.1–8、8.47.1–5、8.48.4–7）。全36項目網羅・原語校合は未実施。 出典URL: https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:3.15/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2/section:3.16.1/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:7.19/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.44/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.47/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.48/。
+- 『キュプリア』の出生異説はパウサニアスによる引用伝承として分離。原語・他資料との校合は未実施。完全網羅、変身伝承等の未着手分、実Node・ブラウザ・公開Pages確認は未完了。
+- V8実行＋DOM/Node API互換スタブ回帰検査581項目合格。再検証: node tests/smoke.cjs。
