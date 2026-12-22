@@ -340,3 +340,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - v0.1.34 ユーザー評価A（確認0/12、実ブラウザ合格とは別）。48項目採用の部分実装。選定英訳から70件追加、計2744件、資料202件、系譜1246件、追加資料別関連106件。既存本文・ID・出典・系譜・保存キーを保持。
 - アントニヌス・リベラリス『変身物語集』選定話（https://topostext.org/work/216）とパウサニアス2.21–22（https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/ 、https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/）の英訳を参照。古代伝承の編集要約、同名人物を区別。イピゲネイアの出生異説は独立項目として保持。
 - 原語校合・全48分野網羅・実Node.js・実ブラウザ・Pages公開検証は未実施。V8・DOM/Node API互換スタブによる回帰検査597アサーション合格。既存レコード本文・資料・旧系譜比較一致。
+
+
+## v0.1.36 — 地方伝承・原典記録 第4弾
+- v0.1.35ユーザー評価A（実機確認0/12）。60項目採用の部分実装。追加358件（人物・神格等51件、祭祀・奉納品の章節別原典記録307件）。総3102件のうち新規原典記録は独立した遺構・神格・伝承の数ではない。従前の収録目標との内訳を区別。
+- パウサニアス英訳TEI全3170節の明示的語句抽出、既存専用項目のある48章を除外し、章・神名・種別・節・本文の重複候補を抑制。文脈・同一施設・称号の精査未完。抽出した原典記録は精査管理室で地域別に閲覧でき、章節・英訳抜粋・出典を表示。英訳：Pausanias, Description of Greece, W.H.S. Jones and H.A. Ormerod, Perseus Digital Library, Tufts University, CC BY-SA 4.0. https://www.perseus.tufts.edu/ ; https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml。抜粋と抽出記録はCC BY-SA 4.0。
+- アントニヌス・リベラリス選定話（https://topostext.org/work/216）を参照した短い編集概要。原語校合・全60分野網羅は未実施。系譜1279件、相関6714件、資料202件。既存レコード本文・ID・旧系譜・資料比較一致。
+- V8・DOM/Node API互換スタブの回帰検査610アサーション合格。実Node.js・実ブラウザ・Pages公開検証は未実施。
