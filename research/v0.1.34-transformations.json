@@ -1,0 +1,471 @@
+{
+  "sources": [
+    [
+      "o13",
+      "オウィディウス『変身物語』第13巻",
+      "https://www.poetryintranslation.com/PITBR/Latin/Metamorph13.php",
+      "A. S. Kline / Poetry in Translation",
+      "623–674行、705–737行の選定箇所。"
+    ],
+    [
+      "o14",
+      "オウィディウス『変身物語』第14巻",
+      "https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php",
+      "A. S. Kline / Poetry in Translation",
+      "483–580行の選定箇所。"
+    ],
+    [
+      "al",
+      "アントニヌス・リベラリス『変身物語集』",
+      "https://topostext.org/work/216",
+      "Francis Celoria / ToposText",
+      "第14・17・19話の英訳。"
+    ]
+  ],
+  "rows": [
+    {
+      "id": "gr-v34b-acmon",
+      "en": "Acmon",
+      "name": "アクモン（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "プレウロン出身。ウェヌスへの不敬な発言ののち鳥に変えられる。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-aphrodite"
+      ]
+    },
+    {
+      "id": "gr-v34b-lycus-diomedes",
+      "en": "Lycus",
+      "name": "リュコス（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-idas-diomedes",
+      "en": "Idas",
+      "name": "イダス（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-rhexenor-diomedes",
+      "en": "Rhexenor",
+      "name": "レクセノル（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-nycteus-diomedes",
+      "en": "Nycteus",
+      "name": "ニュクテウス（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-abas-diomedes",
+      "en": "Abas",
+      "name": "アバス（ディオメデスの仲間）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-diomede-birds",
+      "en": "Birds of Diomedes",
+      "name": "ディオメデスの仲間の鳥への変身",
+      "type": "変身伝承",
+      "source": "o14",
+      "loc": "14.483–511",
+      "summary": "帰還の途上、白鳥に似た鳥に変わった仲間たちの伝承。",
+      "links": [
+        "gr-diomedes-argive",
+        "gr-v34b-acmon"
+      ]
+    },
+    {
+      "id": "gr-v34b-apulian-shepherd",
+      "en": "Apulian shepherd",
+      "name": "アプリアの羊飼い（野生オリーブ伝承）",
+      "type": "神話上の人物",
+      "source": "o14",
+      "loc": "14.512–526",
+      "summary": "洞窟のニンフを侮辱して野生のオリーブに変わる。個人名は不明。",
+      "links": [
+        "gr-pan"
+      ]
+    },
+    {
+      "id": "gr-v34b-trojan-ship-nymphs",
+      "en": "Nymphs of the Trojan ships",
+      "name": "トロイア船から生まれた水の精霊",
+      "type": "水の精霊・関連存在",
+      "source": "o14",
+      "loc": "14.527–565",
+      "summary": "母神の介入でトロイア船が水の精霊となったとされる集団。",
+      "links": [
+        "gr-aeneas"
+      ]
+    },
+    {
+      "id": "gr-v34b-ardea-heron",
+      "en": "Heron of Ardea",
+      "name": "アルデアの廃墟から生まれた鳥",
+      "type": "変身伝承",
+      "source": "o14",
+      "loc": "14.566–580",
+      "summary": "都市の灰からサギが生まれる地名由来譚。",
+      "links": []
+    },
+    {
+      "id": "gr-v34b-anius",
+      "en": "Anius",
+      "name": "アニオス（デロスの王・神官）",
+      "type": "神官・巫女",
+      "source": "o13",
+      "loc": "13.623–674",
+      "summary": "デロスの王でアポロンの神官。アイネイアスを迎える。",
+      "links": [
+        "gr-apollo",
+        "gr-aeneas",
+        "gr-anchises"
+      ]
+    },
+    {
+      "id": "gr-v34b-andros-son",
+      "en": "Son of Anius",
+      "name": "アニオスの息子（アンドロス島の王）",
+      "type": "伝説上の王族",
+      "source": "o13",
+      "loc": "13.640–674",
+      "summary": "島を治める予言能力を授けられた息子。島の名の由来とされる。",
+      "links": [
+        "gr-apollo",
+        "gr-v34b-anius"
+      ]
+    },
+    {
+      "id": "gr-v34b-anius-daughters",
+      "en": "Daughters of Anius",
+      "name": "アニオスの四人の娘（オウィディウス版）",
+      "type": "神話上の人物集団",
+      "source": "o13",
+      "loc": "13.640–674",
+      "summary": "作物を生み出す力をもち、捕縛の危機に鳩となる四姉妹。個人名は当該箇所にない。",
+      "links": [
+        "gr-v34b-anius",
+        "gr-dionysus",
+        "gr-aphrodite"
+      ]
+    },
+    {
+      "id": "gr-v34b-munichus",
+      "en": "Munichus",
+      "name": "ムニコス（モロッソイの王）",
+      "type": "伝説上の王族",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "ドリュアスの子で予言者でもある王。家族と鳥に変えられる。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-dryas-munichus",
+      "en": "Dryas",
+      "name": "ドリュアス（ムニコスの父）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "ムニコスの父。同名人物の同一性は未確定。",
+      "links": []
+    },
+    {
+      "id": "gr-v34b-lelante",
+      "en": "Lelante",
+      "name": "レランテ（ムニコスの妻）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "四人の子の母。襲撃を受け鳥となる。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-alcander-munichus",
+      "en": "Alcander",
+      "name": "アルカンドロス（ムニコスの子）",
+      "type": "予言者",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "父を上回る予言者。家族と鳥になる。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-megaletor",
+      "en": "Megaletor",
+      "name": "メガレトル（ムニコスの子）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "襲撃から逃れて鳥になる息子。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-philaeus-munichus",
+      "en": "Philaeus",
+      "name": "ピライオス（ムニコスの子）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "襲撃から逃れて鳥になる息子。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-hyperippe",
+      "en": "Hyperippe",
+      "name": "ヒュペリッペ（ムニコスの子）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "水中に逃れ、海辺に生息する鳥になる娘。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v34b-munichus-family",
+      "en": "Transformation of Munichus family",
+      "name": "ムニコス一家の鳥への変身",
+      "type": "変身伝承",
+      "source": "al",
+      "loc": "第14話",
+      "summary": "危機にゼウスが一家を鳥に変える。オウィディウス第13巻にも子らへの短い言及。",
+      "links": [
+        "gr-v34b-munichus",
+        "gr-v34b-lelante",
+        "gr-v34b-alcander-munichus",
+        "gr-v34b-megaletor",
+        "gr-v34b-philaeus-munichus",
+        "gr-v34b-hyperippe",
+        "gr-v27-ovid-13"
+      ]
+    },
+    {
+      "id": "gr-v34b-galatea-phaestus",
+      "en": "Galatea",
+      "name": "ガラテイア（パイストスの母）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第17話",
+      "summary": "エウリュティオスの娘。子を守るためレトに祈る。海の精霊とは別人。",
+      "links": [
+        "gr-leto"
+      ]
+    },
+    {
+      "id": "gr-v34b-lamprus",
+      "en": "Lamprus",
+      "name": "ランプロス（パイストス）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第17話",
+      "summary": "ガラテイアの夫、レウキッポスの父。",
+      "links": []
+    },
+    {
+      "id": "gr-v34b-leucippus-phaestus",
+      "en": "Leucippus",
+      "name": "レウキッポス（パイストスの変身伝承）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第17話",
+      "summary": "母の祈りによってレトが性別を変えたとされる子。",
+      "links": [
+        "gr-leto"
+      ]
+    },
+    {
+      "id": "gr-v34b-leto-phyte",
+      "en": "Leto the Grafter",
+      "name": "レト（パイストスの接合者の称号）",
+      "type": "神々の地方称号",
+      "source": "al",
+      "loc": "第17話",
+      "summary": "レウキッポス伝承に関連する地方祭祀の称号。",
+      "links": [
+        "gr-leto",
+        "gr-v34b-leucippus-phaestus"
+      ]
+    },
+    {
+      "id": "gr-v34b-ecdysia",
+      "en": "Ecdysia",
+      "name": "エクデュシア祭（パイストス）",
+      "type": "地方伝承",
+      "source": "al",
+      "loc": "第17話",
+      "summary": "レウキッポスの変身を記念するとされる祭。伝承はニカンドロス第2巻に帰される。",
+      "links": [
+        "gr-v34b-leto-phyte",
+        "gr-v34b-leucippus-phaestus"
+      ]
+    },
+    {
+      "id": "gr-v34b-cretan-sacred-bees",
+      "en": "Sacred bees of Crete",
+      "name": "クレタの洞窟の聖なる蜜蜂",
+      "type": "神聖な動物・神話動物",
+      "source": "al",
+      "loc": "第19話",
+      "summary": "ゼウスの出生を伝える洞窟で幼い神を養ったとされる蜜蜂。",
+      "links": [
+        "gr-zeus",
+        "gr-rhea"
+      ]
+    },
+    {
+      "id": "gr-v34b-laius-honey",
+      "en": "Laius",
+      "name": "ライオス（クレタの採蜜者）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第19話",
+      "summary": "禁じられた洞窟で採蜜し、鳥に変えられた四人の一人。同名の別伝承とは区別。",
+      "links": [
+        "gr-v34b-cretan-sacred-bees"
+      ]
+    },
+    {
+      "id": "gr-v34b-celeus-honey",
+      "en": "Celeus",
+      "name": "ケレウス（クレタの採蜜者）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第19話",
+      "summary": "禁じられた洞窟で採蜜し、鳥に変えられた四人の一人。同名の別伝承とは区別。",
+      "links": [
+        "gr-v34b-cretan-sacred-bees"
+      ]
+    },
+    {
+      "id": "gr-v34b-cerberus-honey",
+      "en": "Cerberus",
+      "name": "ケルベロス（クレタの採蜜者）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第19話",
+      "summary": "禁じられた洞窟で採蜜し、鳥に変えられた四人の一人。同名の別伝承とは区別。",
+      "links": [
+        "gr-v34b-cretan-sacred-bees"
+      ]
+    },
+    {
+      "id": "gr-v34b-aegolius",
+      "en": "Aegolius",
+      "name": "アイゴリオス（クレタの採蜜者）",
+      "type": "神話上の人物",
+      "source": "al",
+      "loc": "第19話",
+      "summary": "禁じられた洞窟で採蜜し、鳥に変えられた四人の一人。同名の別伝承とは区別。",
+      "links": [
+        "gr-v34b-cretan-sacred-bees"
+      ]
+    }
+  ],
+  "family": [
+    [
+      "anius",
+      "andros-son"
+    ],
+    [
+      "dryas-munichus",
+      "munichus"
+    ],
+    [
+      "munichus",
+      "alcander-munichus"
+    ],
+    [
+      "lelante",
+      "alcander-munichus"
+    ],
+    [
+      "munichus",
+      "megaletor"
+    ],
+    [
+      "lelante",
+      "megaletor"
+    ],
+    [
+      "munichus",
+      "philaeus-munichus"
+    ],
+    [
+      "lelante",
+      "philaeus-munichus"
+    ],
+    [
+      "munichus",
+      "hyperippe"
+    ],
+    [
+      "lelante",
+      "hyperippe"
+    ],
+    [
+      "galatea-phaestus",
+      "leucippus-phaestus"
+    ],
+    [
+      "lamprus",
+      "leucippus-phaestus"
+    ]
+  ],
+  "scope": "選定英訳のみ部分確認。オウィディウスはローマ時代のラテン文学。原語校合・全異説比較は未実施。",
+  "status": "アプリ本体への未統合・研究資料",
+  "base": "ac555c66f87b17f798a2b09cbc6deb3c6ddde2f9",
+  "verification": {
+    "candidateV8DomStubAssertionsPassed": 589,
+    "applicationPublished": false
+  }
+}
