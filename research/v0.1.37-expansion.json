@@ -1,0 +1,2576 @@
+{
+  "scope": "80採用項目の部分実装。偽アポロドロス本編2.1.5と選定系譜節、アントニヌス・リベラリス2・26・27・34–36話。索引項目を追加しない。",
+  "rows": [
+    {
+      "id": "gr-v37-aegyptus",
+      "en": "Aegyptus",
+      "name": "アイギュプトス（ダナオスの兄弟）",
+      "type": "伝説上の王族",
+      "loc": "2.1.4",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ベロスの子。五十人の息子の父とされる。"
+    },
+    {
+      "id": "gr-v37-mother-europe",
+      "en": "Europe",
+      "name": "エウロペ（ダナオスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-atlantia",
+      "en": "Atlantia",
+      "name": "アトランティア（ダナオスの妻・ハマドリュアス）",
+      "type": "精霊",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻・ハマドリュアスとして列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-phoebe",
+      "en": "Phoebe",
+      "name": "ポイベ（ダナオスの妻・ハマドリュアス）",
+      "type": "精霊",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻・ハマドリュアスとして列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-tyria",
+      "en": "Tyria",
+      "name": "テュリア（アイギュプトスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-memphis",
+      "en": "Memphis",
+      "name": "メンピス（ダナオスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-caliadne",
+      "en": "Caliadne",
+      "name": "カリアドネ（アイギュプトスの妻・水の精霊）",
+      "type": "精霊",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの妻・水の精霊として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-polyxo",
+      "en": "Polyxo",
+      "name": "ポリュクソ（ダナオスの妻・水の精霊）",
+      "type": "精霊",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻・水の精霊として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-gorgo",
+      "en": "Gorgo",
+      "name": "ゴルゴ（アイギュプトスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-pieria",
+      "en": "Pieria",
+      "name": "ピエリア（ダナオスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-herse",
+      "en": "Herse",
+      "name": "ヘルセ（ダナオスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-hephaestine",
+      "en": "Hephaestine",
+      "name": "ヘパイスティネ（アイギュプトスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-mother-crino",
+      "en": "Crino",
+      "name": "クリノ（ダナオスの妻）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの妻として列挙される。"
+    },
+    {
+      "id": "gr-v37-son-lynceus-1",
+      "en": "Lynceus",
+      "name": "リンケウス（アイギュプトスの子・ヒュペルムネストラとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒュペルムネストラとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hypermnestra-1",
+      "en": "Hypermnestra",
+      "name": "ヒュペルムネストラ（ダナオスの娘・リンケウスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。リンケウスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-proteus-2",
+      "en": "Proteus",
+      "name": "プロテウス（アイギュプトスの子・ゴルゴポネとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ゴルゴポネとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-gorgophone-2",
+      "en": "Gorgophone",
+      "name": "ゴルゴポネ（ダナオスの娘・プロテウスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。プロテウスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-busiris-3",
+      "en": "Busiris",
+      "name": "ブシリス（アイギュプトスの子・アウトマテとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アウトマテとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-automate-3",
+      "en": "Automate",
+      "name": "アウトマテ（ダナオスの娘・ブシリスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ブシリスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-enceladus-4",
+      "en": "Enceladus",
+      "name": "エンケラドス（アイギュプトスの子・アミュモネとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アミュモネとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-amymone-4",
+      "en": "Amymone",
+      "name": "アミュモネ（ダナオスの娘・エンケラドスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。エンケラドスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-lycus-5",
+      "en": "Lycus",
+      "name": "リュコス（アイギュプトスの子・アガウェとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アガウェとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-agave-5",
+      "en": "Agave",
+      "name": "アガウェ（ダナオスの娘・リュコスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。リュコスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-daiphron-6",
+      "en": "Daiphron",
+      "name": "ダイプロン（アイギュプトスの子・スカイアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。スカイアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-scaea-6",
+      "en": "Scaea",
+      "name": "スカイア（ダナオスの娘・ダイプロンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ダイプロンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-istrus-7",
+      "en": "Istrus",
+      "name": "イストロス（アイギュプトスの子・ヒッポダメイアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒッポダメイアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hippodamia-7",
+      "en": "Hippodamia",
+      "name": "ヒッポダメイア（ダナオスの娘・イストロスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。イストロスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-chalcodon-8",
+      "en": "Chalcodon",
+      "name": "カルコドン（アイギュプトスの子・ロディアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ロディアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-rhodia-8",
+      "en": "Rhodia",
+      "name": "ロディア（ダナオスの娘・カルコドンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。カルコドンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-agenor-9",
+      "en": "Agenor",
+      "name": "アゲノル（アイギュプトスの子・クレオパトラとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。クレオパトラとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-cleopatra-9",
+      "en": "Cleopatra",
+      "name": "クレオパトラ（ダナオスの娘・アゲノルとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アゲノルとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-chaetus-10",
+      "en": "Chaetus",
+      "name": "カイトス（アイギュプトスの子・アステリアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アステリアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-asteria-10",
+      "en": "Asteria",
+      "name": "アステリア（ダナオスの娘・カイトスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。カイトスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-diocorystes-11",
+      "en": "Diocorystes",
+      "name": "ディオコリュステス（アイギュプトスの子・ヒッポダメイアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒッポダメイアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hippodamia-11",
+      "en": "Hippodamia",
+      "name": "ヒッポダメイア（ダナオスの娘・ディオコリュステスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ディオコリュステスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-alces-12",
+      "en": "Alces",
+      "name": "アルケス（アイギュプトスの子・グラウケとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。グラウケとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-glauce-12",
+      "en": "Glauce",
+      "name": "グラウケ（ダナオスの娘・アルケスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アルケスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-alcmenor-13",
+      "en": "Alcmenor",
+      "name": "アルクメノル（アイギュプトスの子・ヒッポメドゥサとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒッポメドゥサとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hippomedusa-13",
+      "en": "Hippomedusa",
+      "name": "ヒッポメドゥサ（ダナオスの娘・アルクメノルとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アルクメノルとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-hippothous-14",
+      "en": "Hippothous",
+      "name": "ヒッポトオス（アイギュプトスの子・ゴルゲとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ゴルゲとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-gorge-14",
+      "en": "Gorge",
+      "name": "ゴルゲ（ダナオスの娘・ヒッポトオスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ヒッポトオスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-euchenor-15",
+      "en": "Euchenor",
+      "name": "エウケノル（アイギュプトスの子・イピメドゥサとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。イピメドゥサとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-iphimedusa-15",
+      "en": "Iphimedusa",
+      "name": "イピメドゥサ（ダナオスの娘・エウケノルとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。エウケノルとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-hippolytus-16",
+      "en": "Hippolytus",
+      "name": "ヒッポリュトス（アイギュプトスの子・ロデとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ロデとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-rhode-16",
+      "en": "Rhode",
+      "name": "ロデ（ダナオスの娘・ヒッポリュトスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ヒッポリュトスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-agaptolemus-17",
+      "en": "Agaptolemus",
+      "name": "アガプトレモス（アイギュプトスの子・ピレネとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ピレネとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-pirene-17",
+      "en": "Pirene",
+      "name": "ピレネ（ダナオスの娘・アガプトレモスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アガプトレモスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-cercetes-18",
+      "en": "Cercetes",
+      "name": "ケルケテス（アイギュプトスの子・ドリオンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ドリオンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-dorium-18",
+      "en": "Dorium",
+      "name": "ドリオン（ダナオスの娘・ケルケテスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ケルケテスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-eurydamas-19",
+      "en": "Eurydamas",
+      "name": "エウリュダマス（アイギュプトスの子・パルティスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。パルティスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-phartis-19",
+      "en": "Phartis",
+      "name": "パルティス（ダナオスの娘・エウリュダマスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。エウリュダマスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-aegius-20",
+      "en": "Aegius",
+      "name": "アイギオス（アイギュプトスの子・ムネストラとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ムネストラとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-mnestra-20",
+      "en": "Mnestra",
+      "name": "ムネストラ（ダナオスの娘・アイギオスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アイギオスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-argius-21",
+      "en": "Argius",
+      "name": "アルギオス（アイギュプトスの子・エウイッペとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。エウイッペとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-evippe-21",
+      "en": "Evippe",
+      "name": "エウイッペ（ダナオスの娘・アルギオスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アルギオスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-archelaus-22",
+      "en": "Archelaus",
+      "name": "アルケラオス（アイギュプトスの子・アナクシビアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アナクシビアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-anaxibia-22",
+      "en": "Anaxibia",
+      "name": "アナクシビア（ダナオスの娘・アルケラオスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アルケラオスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-menemachus-23",
+      "en": "Menemachus",
+      "name": "メネマコス（アイギュプトスの子・ネロとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ネロとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-nelo-23",
+      "en": "Nelo",
+      "name": "ネロ（ダナオスの娘・メネマコスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。メネマコスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-clitus-24",
+      "en": "Clitus",
+      "name": "クリトス（アイギュプトスの子・クリテとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。クリテとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-clite-24",
+      "en": "Clite",
+      "name": "クリテ（ダナオスの娘・クリトスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。クリトスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-sthenelus-25",
+      "en": "Sthenelus",
+      "name": "ステネロス（アイギュプトスの子・ステネレとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ステネレとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-sthenele-25",
+      "en": "Sthenele",
+      "name": "ステネレ（ダナオスの娘・ステネロスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ステネロスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-chrysippus-26",
+      "en": "Chrysippus",
+      "name": "クリュシッポス（アイギュプトスの子・クリュシッペとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。クリュシッペとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-chrysippe-26",
+      "en": "Chrysippe",
+      "name": "クリュシッペ（ダナオスの娘・クリュシッポスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。クリュシッポスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-periphas-27",
+      "en": "Periphas",
+      "name": "ペリパス（アイギュプトスの子・アクタイアとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アクタイアとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-actaea-27",
+      "en": "Actaea",
+      "name": "アクタイア（ダナオスの娘・ペリパスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ペリパスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-oeneus-28",
+      "en": "Oeneus",
+      "name": "オイネウス（アイギュプトスの子・ポダルケとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ポダルケとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-podarce-28",
+      "en": "Podarce",
+      "name": "ポダルケ（ダナオスの娘・オイネウスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。オイネウスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-egyptus-29",
+      "en": "Egyptus",
+      "name": "アイギュプトス（アイギュプトスの子・ディオクシッペとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ディオクシッペとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-dioxippe-29",
+      "en": "Dioxippe",
+      "name": "ディオクシッペ（ダナオスの娘・アイギュプトスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アイギュプトスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-menalces-30",
+      "en": "Menalces",
+      "name": "メナルケス（アイギュプトスの子・アディテとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アディテとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-adite-30",
+      "en": "Adite",
+      "name": "アディテ（ダナオスの娘・メナルケスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。メナルケスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-lampus-31",
+      "en": "Lampus",
+      "name": "ランポス（アイギュプトスの子・オキュペテとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。オキュペテとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-ocypete-31",
+      "en": "Ocypete",
+      "name": "オキュペテ（ダナオスの娘・ランポスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ランポスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-idmon-32",
+      "en": "Idmon",
+      "name": "イドモン（アイギュプトスの子・ピュラルゲとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ピュラルゲとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-pylarge-32",
+      "en": "Pylarge",
+      "name": "ピュラルゲ（ダナオスの娘・イドモンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。イドモンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-idas-33",
+      "en": "Idas",
+      "name": "イダス（アイギュプトスの子・ヒッポディケとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒッポディケとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hippodice-33",
+      "en": "Hippodice",
+      "name": "ヒッポディケ（ダナオスの娘・イダスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。イダスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-daiphron-34",
+      "en": "Daiphron",
+      "name": "ダイプロン（アイギュプトスの子・アディアンテとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。アディアンテとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-adiante-34",
+      "en": "Adiante",
+      "name": "アディアンテ（ダナオスの娘・ダイプロンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ダイプロンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-pandion-35",
+      "en": "Pandion",
+      "name": "パンディオン（アイギュプトスの子・カリディケとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。カリディケとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-callidice-35",
+      "en": "Callidice",
+      "name": "カリディケ（ダナオスの娘・パンディオンとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。パンディオンとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-arbelus-36",
+      "en": "Arbelus",
+      "name": "アルベロス（アイギュプトスの子・オエメとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。オエメとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-oeme-36",
+      "en": "Oeme",
+      "name": "オエメ（ダナオスの娘・アルベロスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。アルベロスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-hyperbius-37",
+      "en": "Hyperbius",
+      "name": "ヒュペルビオス（アイギュプトスの子・ケライノとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ケライノとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-celaeno-37",
+      "en": "Celaeno",
+      "name": "ケライノ（ダナオスの娘・ヒュペルビオスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ヒュペルビオスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-hippocorystes-38",
+      "en": "Hippocorystes",
+      "name": "ヒッポコリュステス（アイギュプトスの子・ヒュペリッペとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。ヒュペリッペとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-daughter-hyperippe-38",
+      "en": "Hyperippe",
+      "name": "ヒュペリッペ（ダナオスの娘・ヒッポコリュステスとの婚姻伝承）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。ヒッポコリュステスとの婚姻組に属する。"
+    },
+    {
+      "id": "gr-v37-son-eurylochus-39",
+      "en": "Eurylochus",
+      "name": "エウリュロコス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-phantes-40",
+      "en": "Phantes",
+      "name": "パンテス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-peristhenes-41",
+      "en": "Peristhenes",
+      "name": "ペリステネス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-hermus-42",
+      "en": "Hermus",
+      "name": "ヘルモス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-dryas-43",
+      "en": "Dryas",
+      "name": "ドリュアス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-potamon-44",
+      "en": "Potamon",
+      "name": "ポタモン（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-cisseus-45",
+      "en": "Cisseus",
+      "name": "キッセウス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-lixus-46",
+      "en": "Lixus",
+      "name": "リクソス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-imbrus-47",
+      "en": "Imbrus",
+      "name": "インブロス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-bromius-48",
+      "en": "Bromius",
+      "name": "ブロミオス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-polyctor-49",
+      "en": "Polyctor",
+      "name": "ポリュクトル（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-son-chthonius-50",
+      "en": "Chthonius",
+      "name": "クトニオス（アイギュプトスの子）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイギュプトスの子として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-autonoe-51",
+      "en": "Autonoe",
+      "name": "アウトノエ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-theano-52",
+      "en": "Theano",
+      "name": "テアノ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-electra-53",
+      "en": "Electra",
+      "name": "エレクトラ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-cleopatra-54",
+      "en": "Cleopatra",
+      "name": "クレオパトラ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-eurydice-55",
+      "en": "Eurydice",
+      "name": "エウリュディケ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-glaucippe-56",
+      "en": "Glaucippe",
+      "name": "グラウキッペ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-anthelia-57",
+      "en": "Anthelia",
+      "name": "アンテリア（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-cleodore-58",
+      "en": "Cleodore",
+      "name": "クレオドレ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-evippe-59",
+      "en": "Evippe",
+      "name": "エウイッペ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-erato-60",
+      "en": "Erato",
+      "name": "エラト（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-stygne-61",
+      "en": "Stygne",
+      "name": "ステュグネ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-daughter-bryce-62",
+      "en": "Bryce",
+      "name": "ブリュケ（ダナオスの娘）",
+      "type": "神話上の人物",
+      "loc": "2.1.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+    },
+    {
+      "id": "gr-v37-genealogy-aetolus-pleuron",
+      "en": "Pleuron",
+      "name": "プレウロン（アイトロスの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイトロスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-aetolus-calydon",
+      "en": "Calydon",
+      "name": "カリュドン（アイトロスの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アイトロスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-pleuron-agenor",
+      "en": "Agenor",
+      "name": "アゲノル（プレウロンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "プレウロンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-pleuron-stratonice",
+      "en": "Stratonice",
+      "name": "ストラトニケ（プレウロンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "プレウロンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-pleuron-laophonte",
+      "en": "Laophonte",
+      "name": "ラオポンテ（プレウロンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "プレウロンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-calydon-epicaste",
+      "en": "Epicaste",
+      "name": "エピカステ（カリュドンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.7",
+      "source": "src-gr-v33-library-tei",
+      "summary": "カリュドンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-thestius-evippus",
+      "en": "Evippus",
+      "name": "エウイッポス（テスティオスの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.10",
+      "source": "src-gr-v33-library-tei",
+      "summary": "テスティオスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-porthaon-alcathous",
+      "en": "Alcathous",
+      "name": "アルカトオス（ポルタオンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.10",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ポルタオンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-porthaon-melas",
+      "en": "Melas",
+      "name": "メラス（ポルタオンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.10",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ポルタオンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-porthaon-leucopeus",
+      "en": "Leucopeus",
+      "name": "レウコペウス（ポルタオンの子）",
+      "type": "神話上の人物",
+      "loc": "1.7.10",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ポルタオンの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-melas-antiochus",
+      "en": "Antiochus",
+      "name": "アンティオコス（メラスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+    },
+    {
+      "id": "gr-v37-genealogy-melas-eumedes",
+      "en": "Eumedes",
+      "name": "エウメデス（メラスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+    },
+    {
+      "id": "gr-v37-genealogy-melas-sternops",
+      "en": "Sternops",
+      "name": "ステルノプス（メラスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+    },
+    {
+      "id": "gr-v37-genealogy-melas-xanthippus",
+      "en": "Xanthippus",
+      "name": "クサンティッポス（メラスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+    },
+    {
+      "id": "gr-v37-genealogy-melas-sthenelaus",
+      "en": "Sthenelaus",
+      "name": "ステネラオス（メラスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.5",
+      "source": "src-gr-v33-library-tei",
+      "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+    },
+    {
+      "id": "gr-v37-genealogy-agrius-melanippus",
+      "en": "Melanippus",
+      "name": "メラニッポス（アグリオスの子）",
+      "type": "神話上の人物",
+      "loc": "1.8.6",
+      "source": "src-gr-v33-library-tei",
+      "summary": "アグリオスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-taurus",
+      "en": "Taurus",
+      "name": "タウロス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-asterius",
+      "en": "Asterius",
+      "name": "アステリオス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-pylaon",
+      "en": "Pylaon",
+      "name": "ピュラオン（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-eurybius",
+      "en": "Eurybius",
+      "name": "エウリュビオス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-epilaus",
+      "en": "Epilaus",
+      "name": "エピラオス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-phrasius",
+      "en": "Phrasius",
+      "name": "プラシオス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-eurymenes",
+      "en": "Eurymenes",
+      "name": "エウリュメネス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-evagoras",
+      "en": "Evagoras",
+      "name": "エウアゴラス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-alastor",
+      "en": "Alastor",
+      "name": "アラストル（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-neleus-periclymenus",
+      "en": "Periclymenus",
+      "name": "ペリクリュメノス（ネレウスの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネレウスの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-polycaste",
+      "en": "Polycaste",
+      "name": "ポリュカステ（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-stratichus",
+      "en": "Stratichus",
+      "name": "ストラティコス（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-aretus",
+      "en": "Aretus",
+      "name": "アレトス（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-echephron",
+      "en": "Echephron",
+      "name": "エケプロン（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-pisistratus",
+      "en": "Pisistratus",
+      "name": "ペイシストラトス（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-genealogy-nestor-thrasymedes",
+      "en": "Thrasymedes",
+      "name": "トラシュメデス（ネストルの子）",
+      "type": "神話上の人物",
+      "loc": "1.9.9",
+      "source": "src-gr-v33-library-tei",
+      "summary": "ネストルの子として列挙される。"
+    },
+    {
+      "id": "gr-v37-al-phereus",
+      "en": "Phereus",
+      "name": "ペレウス（オイネウスの子）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "オイネウスとアルタイアの子。"
+    },
+    {
+      "id": "gr-v37-al-ageleos",
+      "en": "Ageleos",
+      "name": "アゲレオス（オイネウスの子）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "オイネウスとアルタイアの子。"
+    },
+    {
+      "id": "gr-v37-al-periphas",
+      "en": "Periphas",
+      "name": "ペリパス（オイネウスの子）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "オイネウスとアルタイアの子。アッティカの古王とは区別。"
+    },
+    {
+      "id": "gr-v37-al-eurymede",
+      "en": "Eurymede",
+      "name": "エウリュメデ（オイネウスの娘）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "アルタイアの娘。鳥に変化した姉妹の伝承に属する。"
+    },
+    {
+      "id": "gr-v37-al-melanippe",
+      "en": "Melanippe",
+      "name": "メラニッペ（オイネウスの娘）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "アルタイアの娘。鳥に変化した姉妹の伝承に属する。"
+    },
+    {
+      "id": "gr-v37-al-cleopatra",
+      "en": "Cleopatra",
+      "name": "クレオパトラ（メレアグロスの妻）",
+      "type": "神話上の人物",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "夫にカリュドンの防衛を促した。"
+    },
+    {
+      "id": "gr-v37-al-meleagrides",
+      "en": "Meleagrides",
+      "name": "メレアグリデス",
+      "type": "神話上の人物集団",
+      "loc": "第2話",
+      "source": "src-gr-v34b-al",
+      "summary": "アルテミスによって鳥に変えられたメレアグロスの姉妹。"
+    },
+    {
+      "id": "gr-v37-al-ascanius",
+      "en": "Ascanius",
+      "name": "アスカニオス（ヒュラス伝承の河川神）",
+      "type": "河川神",
+      "loc": "第26話",
+      "source": "src-gr-v34b-al",
+      "summary": "ヒュラスを迎えたニンフたちの父とされる。"
+    },
+    {
+      "id": "gr-v37-al-ascanius-nymphs",
+      "en": "Ascanius nymphs",
+      "name": "アスカニオス川のニンフたち",
+      "type": "水の精霊・関連存在",
+      "loc": "第26話",
+      "source": "src-gr-v34b-al",
+      "summary": "ヒュラスを泉に引き入れ、こだまへ変えた集団。"
+    },
+    {
+      "id": "gr-v37-al-orsilochia",
+      "en": "Orsilochia",
+      "name": "オルシロキア（イピゲネイアの神名）",
+      "type": "変身形態・神名",
+      "loc": "第27話",
+      "source": "src-gr-v34b-al",
+      "summary": "不死となったイピゲネイアの名。独立した女神とは断定しない。"
+    },
+    {
+      "id": "gr-v37-al-melite-spring",
+      "en": "Melite spring",
+      "name": "メリテの泉（リュキア）",
+      "type": "聖地・地名伝承",
+      "loc": "第35話",
+      "source": "src-gr-v34b-al",
+      "summary": "レトと牧人の変身譚の舞台。"
+    },
+    {
+      "id": "gr-v37-al-lycian-herdsmen",
+      "en": "Lycian herdsmen",
+      "name": "リュキアの牧人たち",
+      "type": "神話上の人物集団",
+      "loc": "第35話",
+      "source": "src-gr-v34b-al",
+      "summary": "レトに水を拒み、カエルに変えられた集団。"
+    },
+    {
+      "id": "gr-v37-al-golden-dog-of-crete",
+      "en": "Golden dog of Crete",
+      "name": "クレタの黄金の犬",
+      "type": "神聖な動物・神話動物",
+      "loc": "第36話",
+      "source": "src-gr-v34b-al",
+      "summary": "幼いゼウスを養う山羊の守護者。"
+    },
+    {
+      "id": "gr-v37-al-orithyia",
+      "en": "Orithyia",
+      "name": "オリテュイア（ティアスの母）",
+      "type": "精霊",
+      "loc": "第34話",
+      "source": "src-gr-v34b-al",
+      "summary": "ニンフ。ベロスとの子はティアス。アテナイの王女との同一性は未確定。"
+    }
+  ],
+  "family": [
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-lynceus-1"
+    ],
+    [
+      "gr-v33-a-077",
+      "gr-v37-son-lynceus-1"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hypermnestra-1"
+    ],
+    [
+      "gr-v33-a-078",
+      "gr-v37-daughter-hypermnestra-1"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-proteus-2"
+    ],
+    [
+      "gr-v33-a-077",
+      "gr-v37-son-proteus-2"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-gorgophone-2"
+    ],
+    [
+      "gr-v33-a-078",
+      "gr-v37-daughter-gorgophone-2"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-busiris-3"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-automate-3"
+    ],
+    [
+      "gr-v37-mother-europe",
+      "gr-v37-daughter-automate-3"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-enceladus-4"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-amymone-4"
+    ],
+    [
+      "gr-v37-mother-europe",
+      "gr-v37-daughter-amymone-4"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-lycus-5"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-agave-5"
+    ],
+    [
+      "gr-v37-mother-europe",
+      "gr-v37-daughter-agave-5"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-daiphron-6"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-scaea-6"
+    ],
+    [
+      "gr-v37-mother-europe",
+      "gr-v37-daughter-scaea-6"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-istrus-7"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hippodamia-7"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-chalcodon-8"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-rhodia-8"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-agenor-9"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-cleopatra-9"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-chaetus-10"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-asteria-10"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-diocorystes-11"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hippodamia-11"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-alces-12"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-glauce-12"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-alcmenor-13"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hippomedusa-13"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-hippothous-14"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-gorge-14"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-euchenor-15"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-iphimedusa-15"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-hippolytus-16"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-rhode-16"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-agaptolemus-17"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-pirene-17"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-cercetes-18"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-dorium-18"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-eurydamas-19"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-phartis-19"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-aegius-20"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-mnestra-20"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-argius-21"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-evippe-21"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-archelaus-22"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-anaxibia-22"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-menemachus-23"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-nelo-23"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-clitus-24"
+    ],
+    [
+      "gr-v37-mother-tyria",
+      "gr-v37-son-clitus-24"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-clite-24"
+    ],
+    [
+      "gr-v37-mother-memphis",
+      "gr-v37-daughter-clite-24"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-sthenelus-25"
+    ],
+    [
+      "gr-v37-mother-tyria",
+      "gr-v37-son-sthenelus-25"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-sthenele-25"
+    ],
+    [
+      "gr-v37-mother-memphis",
+      "gr-v37-daughter-sthenele-25"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-chrysippus-26"
+    ],
+    [
+      "gr-v37-mother-tyria",
+      "gr-v37-son-chrysippus-26"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-chrysippe-26"
+    ],
+    [
+      "gr-v37-mother-memphis",
+      "gr-v37-daughter-chrysippe-26"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-periphas-27"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-periphas-27"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-actaea-27"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-actaea-27"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-oeneus-28"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-oeneus-28"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-podarce-28"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-podarce-28"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-egyptus-29"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-egyptus-29"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-dioxippe-29"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-dioxippe-29"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-menalces-30"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-menalces-30"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-adite-30"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-adite-30"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-lampus-31"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-lampus-31"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-ocypete-31"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-ocypete-31"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-idmon-32"
+    ],
+    [
+      "gr-v37-mother-gorgo",
+      "gr-v37-son-idmon-32"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-pylarge-32"
+    ],
+    [
+      "gr-v37-mother-pieria",
+      "gr-v37-daughter-pylarge-32"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-idas-33"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hippodice-33"
+    ],
+    [
+      "gr-v37-mother-herse",
+      "gr-v37-daughter-hippodice-33"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-daiphron-34"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-adiante-34"
+    ],
+    [
+      "gr-v37-mother-herse",
+      "gr-v37-daughter-adiante-34"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-pandion-35"
+    ],
+    [
+      "gr-v37-mother-hephaestine",
+      "gr-v37-son-pandion-35"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-callidice-35"
+    ],
+    [
+      "gr-v37-mother-crino",
+      "gr-v37-daughter-callidice-35"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-arbelus-36"
+    ],
+    [
+      "gr-v37-mother-hephaestine",
+      "gr-v37-son-arbelus-36"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-oeme-36"
+    ],
+    [
+      "gr-v37-mother-crino",
+      "gr-v37-daughter-oeme-36"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-hyperbius-37"
+    ],
+    [
+      "gr-v37-mother-hephaestine",
+      "gr-v37-son-hyperbius-37"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-celaeno-37"
+    ],
+    [
+      "gr-v37-mother-crino",
+      "gr-v37-daughter-celaeno-37"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-hippocorystes-38"
+    ],
+    [
+      "gr-v37-mother-hephaestine",
+      "gr-v37-son-hippocorystes-38"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-hyperippe-38"
+    ],
+    [
+      "gr-v37-mother-crino",
+      "gr-v37-daughter-hyperippe-38"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-eurylochus-39"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-eurylochus-39"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-phantes-40"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-phantes-40"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-peristhenes-41"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-peristhenes-41"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-hermus-42"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-hermus-42"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-dryas-43"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-dryas-43"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-potamon-44"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-potamon-44"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-cisseus-45"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-cisseus-45"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-lixus-46"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-lixus-46"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-imbrus-47"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-imbrus-47"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-bromius-48"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-bromius-48"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-polyctor-49"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-polyctor-49"
+    ],
+    [
+      "gr-v37-aegyptus",
+      "gr-v37-son-chthonius-50"
+    ],
+    [
+      "gr-v37-mother-caliadne",
+      "gr-v37-son-chthonius-50"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-autonoe-51"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-autonoe-51"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-theano-52"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-theano-52"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-electra-53"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-electra-53"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-cleopatra-54"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-cleopatra-54"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-eurydice-55"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-eurydice-55"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-glaucippe-56"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-glaucippe-56"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-anthelia-57"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-anthelia-57"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-cleodore-58"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-cleodore-58"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-evippe-59"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-evippe-59"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-erato-60"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-erato-60"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-stygne-61"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-stygne-61"
+    ],
+    [
+      "gr-drama-cast-danaus",
+      "gr-v37-daughter-bryce-62"
+    ],
+    [
+      "gr-v37-mother-polyxo",
+      "gr-v37-daughter-bryce-62"
+    ],
+    [
+      "gr-v37-genealogy-aetolus-pleuron",
+      "gr-v37-genealogy-pleuron-agenor"
+    ],
+    [
+      "gr-v37-genealogy-aetolus-pleuron",
+      "gr-v37-genealogy-pleuron-stratonice"
+    ],
+    [
+      "gr-v37-genealogy-aetolus-pleuron",
+      "gr-v37-genealogy-pleuron-laophonte"
+    ],
+    [
+      "gr-v37-genealogy-aetolus-calydon",
+      "gr-v37-genealogy-calydon-epicaste"
+    ],
+    [
+      "gr-thestius",
+      "gr-v37-genealogy-thestius-evippus"
+    ],
+    [
+      "gr-v37-genealogy-porthaon-melas",
+      "gr-v37-genealogy-melas-antiochus"
+    ],
+    [
+      "gr-v37-genealogy-porthaon-melas",
+      "gr-v37-genealogy-melas-eumedes"
+    ],
+    [
+      "gr-v37-genealogy-porthaon-melas",
+      "gr-v37-genealogy-melas-sternops"
+    ],
+    [
+      "gr-v37-genealogy-porthaon-melas",
+      "gr-v37-genealogy-melas-xanthippus"
+    ],
+    [
+      "gr-v37-genealogy-porthaon-melas",
+      "gr-v37-genealogy-melas-sthenelaus"
+    ],
+    [
+      "gr-v36-agrius-polyphonte",
+      "gr-v37-genealogy-agrius-melanippus"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-taurus"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-asterius"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-pylaon"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-eurybius"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-epilaus"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-phrasius"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-eurymenes"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-evagoras"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-alastor"
+    ],
+    [
+      "gr-neleus",
+      "gr-v37-genealogy-neleus-periclymenus"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-polycaste"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-stratichus"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-aretus"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-echephron"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-pisistratus"
+    ],
+    [
+      "gr-nestor",
+      "gr-v37-genealogy-nestor-thrasymedes"
+    ]
+  ],
+  "relations": [
+    [
+      "gr-v37-son-lynceus-1",
+      "gr-v37-daughter-hypermnestra-1",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-proteus-2",
+      "gr-v37-daughter-gorgophone-2",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-busiris-3",
+      "gr-v37-daughter-automate-3",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-enceladus-4",
+      "gr-v37-daughter-amymone-4",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-lycus-5",
+      "gr-v37-daughter-agave-5",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-daiphron-6",
+      "gr-v37-daughter-scaea-6",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-istrus-7",
+      "gr-v37-daughter-hippodamia-7",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-chalcodon-8",
+      "gr-v37-daughter-rhodia-8",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-agenor-9",
+      "gr-v37-daughter-cleopatra-9",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-chaetus-10",
+      "gr-v37-daughter-asteria-10",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-diocorystes-11",
+      "gr-v37-daughter-hippodamia-11",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-alces-12",
+      "gr-v37-daughter-glauce-12",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-alcmenor-13",
+      "gr-v37-daughter-hippomedusa-13",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-hippothous-14",
+      "gr-v37-daughter-gorge-14",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-euchenor-15",
+      "gr-v37-daughter-iphimedusa-15",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-hippolytus-16",
+      "gr-v37-daughter-rhode-16",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-agaptolemus-17",
+      "gr-v37-daughter-pirene-17",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-cercetes-18",
+      "gr-v37-daughter-dorium-18",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-eurydamas-19",
+      "gr-v37-daughter-phartis-19",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-aegius-20",
+      "gr-v37-daughter-mnestra-20",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-argius-21",
+      "gr-v37-daughter-evippe-21",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-archelaus-22",
+      "gr-v37-daughter-anaxibia-22",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-menemachus-23",
+      "gr-v37-daughter-nelo-23",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-clitus-24",
+      "gr-v37-daughter-clite-24",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-sthenelus-25",
+      "gr-v37-daughter-sthenele-25",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-chrysippus-26",
+      "gr-v37-daughter-chrysippe-26",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-periphas-27",
+      "gr-v37-daughter-actaea-27",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-oeneus-28",
+      "gr-v37-daughter-podarce-28",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-egyptus-29",
+      "gr-v37-daughter-dioxippe-29",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-menalces-30",
+      "gr-v37-daughter-adite-30",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-lampus-31",
+      "gr-v37-daughter-ocypete-31",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-idmon-32",
+      "gr-v37-daughter-pylarge-32",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-idas-33",
+      "gr-v37-daughter-hippodice-33",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-daiphron-34",
+      "gr-v37-daughter-adiante-34",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-pandion-35",
+      "gr-v37-daughter-callidice-35",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-arbelus-36",
+      "gr-v37-daughter-oeme-36",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-hyperbius-37",
+      "gr-v37-daughter-celaeno-37",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ],
+    [
+      "gr-v37-son-hippocorystes-38",
+      "gr-v37-daughter-hyperippe-38",
+      "婚姻（偽アポロドロスの組合せ）",
+      "2.1.5",
+      "src-gr-v33-library-tei",
+      "family"
+    ]
+  ],
+  "skip": [
+    {
+      "name": "Sterope（プレウロンの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Protogenia（カリュドンの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Plexippus（テスティオスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Eurypylus（テスティオスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Agrius（ポルタオンの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Sterope（ポルタオンの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "ペネウス（メラスの子）",
+      "reason": "既存名称一致"
+    },
+    {
+      "name": "Euryalus（メラスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "ヒュペルラオス（メラスの子）",
+      "reason": "既存名称一致"
+    },
+    {
+      "name": "Thersites（アグリオスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Onchestus（アグリオスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Prothous（アグリオスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "ケレウトル",
+      "reason": "親の記述が一致する既存候補"
+    },
+    {
+      "name": "リュコペウス",
+      "reason": "親の記述が一致する既存候補"
+    },
+    {
+      "name": "Deimachus（ネレウスの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Pisidice（ネストルの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Perseus（ネストルの子）",
+      "reason": "同名候補の個別確認待ち"
+    },
+    {
+      "name": "Antilochus（ネストルの子）",
+      "reason": "同名候補の個別確認待ち"
+    }
+  ],
+  "sourceSections": [
+    "2.1.4",
+    "2.1.5",
+    "1.7.7",
+    "1.7.10",
+    "1.8.5",
+    "1.8.6",
+    "1.9.9"
+  ],
+  "countPolicy": "原典索引は祭祀・奉納品の原典記録、地域・原典巻案内、地域・原典章案内。その他も物語章要約や異説等を含み、固有人物数とは異なる。"
+}
