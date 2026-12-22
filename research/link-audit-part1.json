@@ -1,0 +1,498 @@
+[
+  {
+    "id": "src-gr-theogony-chs",
+    "url": "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/",
+    "status": "retrieved",
+    "title": "Hesiod, Theogony - The Center for Hellenic Studies",
+    "finalUrl": "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+  },
+  {
+    "id": "src-gr-theogony-theoi",
+    "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+    "status": "retrieved",
+    "title": "HESIOD, THEOGONY - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HesiodTheogony.html"
+  },
+  {
+    "id": "src-gr-theogony-perseus",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:104/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    104",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:104/"
+  },
+  {
+    "id": "src-gr-theogony-intertextual",
+    "url": "https://intertextual.bible/read/hesiod-theogony",
+    "status": "retrieved",
+    "title": "Hesiod, Theogony | intertextual.bible",
+    "finalUrl": "https://intertextual.bible/read/hesiod-theogony"
+  },
+  {
+    "id": "src-gr-theogony-fordham",
+    "url": "https://sourcebooks.fordham.edu/ancient/hesiod-theogony-ex.asp",
+    "status": "retrieved",
+    "title": "Internet History Sourcebooks Project: Ancient History",
+    "finalUrl": "https://sourcebooks.fordham.edu/ancient/hesiod-theogony-ex.asp"
+  },
+  {
+    "id": "src-gr-theogony-york",
+    "url": "https://www.yorku.ca/pswarney/Texts/hesiod-theog.htm",
+    "status": "retrieved",
+    "title": "Sacred",
+    "finalUrl": "https://www.yorku.ca/pswarney/Texts/hesiod-theog.htm"
+  },
+  {
+    "id": "src-gr-theogony-perseus-371",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:371/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    371",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:371/"
+  },
+  {
+    "id": "src-gr-theogony-perseus-337",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:337/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    337",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:337/"
+  },
+  {
+    "id": "src-gr-theogony-perseus-207",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:207/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    207",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:207/"
+  },
+  {
+    "id": "src-gr-theogony-perseus-901",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2/card:901/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    901",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2/card:901/"
+  },
+  {
+    "id": "src-gr-apollodorus-2-4",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.4/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    2.4",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.4/"
+  },
+  {
+    "id": "src-gr-hesiod-adfontes",
+    "url": "https://adfonteslibrary.org/work-hesiod-theogony",
+    "status": "retrieved",
+    "title": "Hesiod, Theogony — Greek Text and English Translation — Ad Fontes Library",
+    "finalUrl": "https://adfonteslibrary.org/work-hesiod-theogony"
+  },
+  {
+    "id": "src-gr-apollodorus-1-3",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.3/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.3",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.3/"
+  },
+  {
+    "id": "src-gr-apollodorus-3-10",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.10/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.10",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.10/"
+  },
+  {
+    "id": "src-gr-apollodorus-3-15",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.15.8/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.15.8",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.15.8/"
+  },
+  {
+    "id": "src-gr-pausanias-9-29",
+    "url": "https://periegesis.abm.uu.se/en/sx_PrintPage.php?reportid=307",
+    "status": "retrieved",
+    "title": "Digital Periegesis",
+    "finalUrl": "https://periegesis.abm.uu.se/en/sx_PrintPage.php?reportid=307"
+  },
+  {
+    "id": "src-gr-pausanias-1-23",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:1.23/",
+    "status": "retrieved",
+    "title": "Pausanias,\n    \n    Description of Greece,\n    \n        W.H.S. Jones (Translator), H.A. Ormerod (Translator),\n    \n    1.23",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:1.23/"
+  },
+  {
+    "id": "src-gr-iliad-2",
+    "url": "https://www.theoi.com/Text/HomerIliad2.html",
+    "status": "retrieved",
+    "title": "HOMER, ILIAD BOOK 2 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HomerIliad2.html"
+  },
+  {
+    "id": "src-gr-iliad-5",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:5.899/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Iliad,\n    \n        A. T. Murray (Translator),\n    \n    5.899",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg001.perseus-eng3:5.899/"
+  },
+  {
+    "id": "src-gr-hippocratic-oath",
+    "url": "https://www.nlm.nih.gov/hmd/greek/greek_about.html",
+    "status": "retrieved",
+    "title": "Ancient Greek Medicine",
+    "finalUrl": "https://www.nlm.nih.gov/hmd/greek/greek_about.html"
+  },
+  {
+    "id": "src-gr-hymn-hermes",
+    "url": "https://www.theoi.com/Text/HomericHymns2.html",
+    "status": "retrieved",
+    "title": "HOMERIC HYMNS 4 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HomericHymns2.html"
+  },
+  {
+    "id": "src-gr-demeter-hymn",
+    "url": "https://intertextual.bible/read/homeric-hymns/13",
+    "status": "retrieved",
+    "title": "Homeric Hymns | intertextual.bible",
+    "finalUrl": "https://intertextual.bible/read/homeric-hymns/13"
+  },
+  {
+    "id": "src-gr-pan-hymn",
+    "url": "https://topostext.org/work/372",
+    "status": "retrieved",
+    "title": "Work - ToposText",
+    "finalUrl": "https://topostext.org/work/372"
+  },
+  {
+    "id": "src-gr-aphrodite-hymn",
+    "url": "https://polyglotta.uio.no/index.php?cid=459750&level=2&mid=819676&page=fulltext&vid=492&view=fulltext",
+    "status": "retrieved",
+    "title": "Bibliotheca Polyglotta",
+    "finalUrl": "https://polyglotta.uio.no/index.php?cid=459750&level=2&mid=819676&page=fulltext&vid=492&view=fulltext"
+  },
+  {
+    "id": "src-gr-dionysus-hymn",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0013.tlg026.perseus-eng2:1/",
+    "status": "retrieved",
+    "title": "Anonymous,\n    \n    Hymn 26 To Dionysus,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    1",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0013.tlg026.perseus-eng2:1/"
+  },
+  {
+    "id": "src-gr-diodorus-4-81",
+    "url": "https://topostext.org/work.php?work_id=133",
+    "status": "retrieved",
+    "title": "Work - ToposText",
+    "finalUrl": "https://topostext.org/work.php?work_id=133"
+  },
+  {
+    "id": "src-gr-apollodorus-1-5-2",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.5.2/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.5.2",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:1.5.2/"
+  },
+  {
+    "id": "src-gr-apollodorus-3-4-4",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.4/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.4.4",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2/section:3.4.4/"
+  },
+  {
+    "id": "src-gr-strabo-10-3-19",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-eng3/section:10.3.19/",
+    "status": "retrieved",
+    "title": "Strabo,\n    \n    Geography,\n    \n        Horace Leonard Jones (Translator),\n    \n    10.3.19",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0099.tlg001.perseus-eng3/section:10.3.19/"
+  },
+  {
+    "id": "src-gr-athenaeus-3-78",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Athenaeus/3A%2A.html",
+    "status": "unavailable",
+    "reason": "target_unreachable"
+  },
+  {
+    "id": "src-gr-hesiod-969",
+    "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+    "status": "retrieved",
+    "title": "HESIOD, THEOGONY - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HesiodTheogony.html"
+  },
+  {
+    "id": "src-gr-ovid-syrinx",
+    "url": "https://olympioi.com/ancient-texts/metamorphoses/book-1",
+    "status": "retrieved",
+    "title": "Metamorphoses Book 1 | Ovid, Translated by H. T. Riley",
+    "finalUrl": "https://olympioi.com/ancient-texts/metamorphoses/book-1"
+  },
+  {
+    "id": "src-gr-hero-2-5",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.5/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    2.5",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.5/"
+  },
+  {
+    "id": "src-gr-hero-1-9",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.9/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.9",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.9/"
+  },
+  {
+    "id": "src-gr-hero-3-15",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.15/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.15",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.15/"
+  },
+  {
+    "id": "src-gr-hero-3-16",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.16/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.16",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.16/"
+  },
+  {
+    "id": "src-gr-hero-E-1",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg002.perseus-eng2:1/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Epitome,\n    \n        ed. Sir James George Frazer,\n    \n    1",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg002.perseus-eng2:1/"
+  },
+  {
+    "id": "src-gr-hero-3-12",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.12/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.12",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.12/"
+  },
+  {
+    "id": "src-gr-hero-3-13",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.13/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.13",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.13/"
+  },
+  {
+    "id": "src-gr-epic-i1",
+    "url": "https://classics.mit.edu/Homer/iliad.1.i.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive: 441 searchable works of classical literature",
+    "finalUrl": "https://classics.mit.edu/"
+  },
+  {
+    "id": "src-gr-epic-i2",
+    "url": "https://classics.mit.edu/Homer/iliad.2.ii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.2.ii.html"
+  },
+  {
+    "id": "src-gr-epic-i24",
+    "url": "https://classics.mit.edu/Homer/iliad.24.xxiv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive: 441 searchable works of classical literature",
+    "finalUrl": "https://classics.mit.edu/"
+  },
+  {
+    "id": "src-gr-epic-o1",
+    "url": "https://classics.mit.edu/Homer/odyssey.1.i.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.1.i.html"
+  },
+  {
+    "id": "src-gr-epic-o6",
+    "url": "https://classics.mit.edu/Homer/odyssey.6.vi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.6.vi.html"
+  },
+  {
+    "id": "src-gr-epic-o7",
+    "url": "https://classics.mit.edu/Homer/odyssey.7.vii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.7.vii.html"
+  },
+  {
+    "id": "src-gr-epic-o8",
+    "url": "https://classics.mit.edu/Homer/odyssey.8.viii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.8.viii.html"
+  },
+  {
+    "id": "src-gr-epic-o9",
+    "url": "https://classics.mit.edu/Homer/odyssey.9.ix.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.9.ix.html"
+  },
+  {
+    "id": "src-gr-epic-o10",
+    "url": "https://classics.mit.edu/Homer/odyssey.10.x.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.10.x.html"
+  },
+  {
+    "id": "src-gr-epic-o11",
+    "url": "https://ftp.theoi.com/Text/HomerOdyssey11.html",
+    "status": "retrieved",
+    "title": "HOMER, ODYSSEY BOOK 11 - Theoi Classical Texts Library",
+    "finalUrl": "https://ftp.theoi.com/Text/HomerOdyssey11.html"
+  },
+  {
+    "id": "src-gr-epic-o12",
+    "url": "https://classics.mit.edu/Homer/odyssey.12.xii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.12.xii.html"
+  },
+  {
+    "id": "src-gr-epic-o22",
+    "url": "https://classics.mit.edu/Homer/odyssey.22.xxii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.22.xxii.html"
+  },
+  {
+    "id": "src-gr-epic-o23",
+    "url": "https://classics.mit.edu/Homer/odyssey.23.xxiii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.23.xxiii.html"
+  },
+  {
+    "id": "src-gr-royal-book3",
+    "url": "https://moderntranslationproject.com/apollodorus/library/frazer/book-3/",
+    "status": "retrieved",
+    "title": "Book 3 · The Library · Apollodorus · Sir James George Frazer (1921)",
+    "finalUrl": "https://moderntranslationproject.com/apollodorus/library/frazer/book-3/"
+  },
+  {
+    "id": "src-gr-royal-epitome",
+    "url": "https://moderntranslationproject.com/apollodorus/library/frazer/epitome/",
+    "status": "retrieved",
+    "title": "Epitome · The Library · Apollodorus · Sir James George Frazer (1921)",
+    "finalUrl": "https://moderntranslationproject.com/apollodorus/library/frazer/epitome/"
+  },
+  {
+    "id": "src-gr-art-a",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.2/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    1.2",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:1.2/"
+  },
+  {
+    "id": "src-gr-art-b",
+    "url": "https://classics.mit.edu/Homer/iliad.18.xviii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.18.xviii.html"
+  },
+  {
+    "id": "src-gr-art-c",
+    "url": "https://classics.mit.edu/Homer/iliad.10.x.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.10.x.html"
+  },
+  {
+    "id": "src-gr-art-d",
+    "url": "https://classics.mit.edu/Homer/iliad.23.xxiii.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Iliad by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/iliad.23.xxiii.html"
+  },
+  {
+    "id": "src-gr-art-e",
+    "url": "https://classics.mit.edu/Homer/odyssey.21.xxi.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.21.xxi.html"
+  },
+  {
+    "id": "src-gr-art-f",
+    "url": "https://classics.mit.edu/Homer/odyssey.4.iv.html",
+    "status": "retrieved",
+    "title": "The Internet Classics Archive | The Odyssey by Homer",
+    "finalUrl": "https://classics.mit.edu/Homer/odyssey.4.iv.html"
+  },
+  {
+    "id": "src-gr-art-g",
+    "url": "https://www.theoi.com/Text/HesiodWorksDays.html",
+    "status": "retrieved",
+    "title": "HESIOD, WORKS AND DAYS - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HesiodWorksDays.html"
+  },
+  {
+    "id": "src-gr-art-h",
+    "url": "https://www.theoi.com/Text/HomerIliad5.html",
+    "status": "retrieved",
+    "title": "HOMER, ILIAD BOOK 5 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HomerIliad5.html"
+  },
+  {
+    "id": "src-gr-art-i",
+    "url": "https://ftp.theoi.com/Text/HomericHymns2.html",
+    "status": "retrieved",
+    "title": "HOMERIC HYMNS 4 - Theoi Classical Texts Library",
+    "finalUrl": "https://ftp.theoi.com/Text/HomericHymns2.html"
+  },
+  {
+    "id": "src-gr-art-j",
+    "url": "https://www.theoi.com/Text/HomericHymns1.html",
+    "status": "retrieved",
+    "title": "HOMERIC HYMNS 1-3 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HomericHymns1.html"
+  },
+  {
+    "id": "src-gr-art-k",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "status": "retrieved",
+    "title": "APOLLODORUS, THE LIBRARY BOOK 2 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/Apollodorus2.html"
+  },
+  {
+    "id": "src-gr-art-m",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.4/",
+    "status": "retrieved",
+    "title": "Apollodorus,\n    \n    Library,\n    \n        ed. Sir James George Frazer,\n    \n    3.4",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.4/"
+  },
+  {
+    "id": "src-gr-art-n",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "status": "retrieved",
+    "title": "APOLLODORUS, THE LIBRARY BOOK 3 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/Apollodorus3.html"
+  },
+  {
+    "id": "src-gr-art-o",
+    "url": "https://www.theoi.com/Text/HomerOdyssey10.html",
+    "status": "retrieved",
+    "title": "HOMER, ODYSSEY BOOK 10 - Theoi Classical Texts Library",
+    "finalUrl": "https://www.theoi.com/Text/HomerOdyssey10.html"
+  },
+  {
+    "id": "src-gr-art-p",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:23.181/",
+    "status": "retrieved",
+    "title": "Homer,\n    \n    Odyssey,\n    \n        A. T. Murray (Translator),\n    \n    23.181",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:23.181/"
+  },
+  {
+    "id": "src-gr-world-theo1",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:687/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    687",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:687/"
+  },
+  {
+    "id": "src-gr-world-theo2",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:729/",
+    "status": "retrieved",
+    "title": "Hesiod,\n    \n    Theogony,\n    \n        Hugh G. Evelyn-White (Translator),\n    \n    729",
+    "finalUrl": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0020.tlg001.perseus-eng2:729/"
+  }
+]
