@@ -1,0 +1,1097 @@
+{
+  "accepted": [
+    {
+      "group": "P",
+      "loc": "8.38.3",
+      "en": "Theisoa",
+      "name": "テイソア（ゼウスの養育精霊）",
+      "type": "精霊",
+      "summary": "アルカディアの伝承でゼウスを育てた三精霊の一人。同名の集落の由来とされる。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Theisoa"
+    },
+    {
+      "group": "P",
+      "loc": "8.38.3",
+      "en": "Neda",
+      "name": "ネダ（ゼウスの養育精霊）",
+      "type": "精霊",
+      "summary": "ゼウスの養育者。ネダ川の名の由来とされる。メッセニアにも養育伝承がある。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Neda"
+    },
+    {
+      "group": "P",
+      "loc": "8.38.3",
+      "en": "Hagno",
+      "name": "ハグノ（ゼウスの養育精霊）",
+      "type": "精霊",
+      "summary": "リュカイオン山の泉に名を与えたとされる養育精霊。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Hagno"
+    },
+    {
+      "group": "P",
+      "loc": "8.31.4",
+      "en": "Anthracia",
+      "name": "アントラキア",
+      "type": "精霊",
+      "summary": "メガロポリスの祭具に松明を持つ姿で表されたアルカディアのニンフ。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Anthracia"
+    },
+    {
+      "group": "P",
+      "loc": "8.31.4",
+      "en": "Anchirhoe",
+      "name": "アンキロエ（アルカディアのニンフ）",
+      "type": "精霊",
+      "summary": "祭具の図像で水瓶を持つニンフ。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Anchirhoe"
+    },
+    {
+      "group": "P",
+      "loc": "8.31.4",
+      "en": "Myrtoessa",
+      "name": "ミュルトエッサ",
+      "type": "精霊",
+      "summary": "祭具の図像で水瓶から水を注ぐ姿を描かれたニンフ。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Myrtoessa"
+    },
+    {
+      "group": "P",
+      "loc": "8.36.2",
+      "en": "Hopladamus",
+      "name": "ホプラダモス",
+      "type": "神話生物",
+      "summary": "レアがクロノスの攻撃に備えて味方に引き入れた巨人。メテュドリオンの伝承。",
+      "links": [
+        "gr-rhea",
+        "gr-cronus"
+      ],
+      "needle": "Hopladamus"
+    },
+    {
+      "group": "P",
+      "loc": "8.36.2",
+      "en": "Mylaon",
+      "name": "ミュラオン川（アルカディア）",
+      "type": "神話地理",
+      "summary": "馬のポセイドンの神殿がある川。河川の神格化はこの節からは確定しない。",
+      "links": [
+        "gr-poseidon"
+      ],
+      "needle": "Mylaon"
+    },
+    {
+      "group": "P",
+      "loc": "8.36.2",
+      "en": "Maloetas",
+      "name": "マロエタス川",
+      "type": "神話地理",
+      "summary": "タウマシオス山に至る地理に登場する川。",
+      "links": [
+        "gr-rhea"
+      ],
+      "needle": "Maloetas"
+    },
+    {
+      "group": "P",
+      "loc": "8.41.5",
+      "en": "Eurynome Phigalia",
+      "name": "ピガレイアのエウリュノメ異説",
+      "type": "伝承の解釈・異説",
+      "summary": "アルテミスの称号とする説とオケアノスの娘とする説が並記される。",
+      "links": [
+        "gr-artemis",
+        "gr-oceanid-eurynome"
+      ],
+      "needle": "Eurynome"
+    },
+    {
+      "group": "P",
+      "loc": "9.39.2",
+      "en": "Hercyna",
+      "name": "ヘルキュナ",
+      "type": "神格",
+      "summary": "コレと遊んだという地方伝承の女性。川の名の由来となり、川岸に神殿がある。",
+      "links": [
+        "gr-persephone"
+      ],
+      "needle": "Hercyna"
+    },
+    {
+      "group": "P",
+      "loc": "9.39.2",
+      "en": "Hercyna goose",
+      "name": "ヘルキュナのガチョウ",
+      "type": "神聖な動物・神話動物",
+      "summary": "逃げ出して洞窟の石の下に隠れ、コレが石を動かした場所から水が湧いたとされる。",
+      "links": [
+        "gr-persephone"
+      ],
+      "needle": "goose"
+    },
+    {
+      "group": "P",
+      "loc": "9.39.2",
+      "en": "Hercyna spring",
+      "name": "ヘルキュナ川の起源伝承",
+      "type": "地方伝承",
+      "summary": "ガチョウを追ったコレが石を動かし、水が湧いたとするレバデイアの伝承。",
+      "links": [
+        "gr-persephone"
+      ],
+      "needle": "river Hercyna"
+    },
+    {
+      "group": "P",
+      "loc": "9.39.3",
+      "en": "Arcesilaus",
+      "name": "アルケシラオス（レバデイアの墓の伝承）",
+      "type": "英雄",
+      "summary": "トロイアから骨が持ち帰られたとされる人物。",
+      "links": [],
+      "needle": "Arcesilaus"
+    },
+    {
+      "group": "P",
+      "loc": "9.39.3",
+      "en": "Leitus",
+      "name": "レイトス",
+      "type": "英雄",
+      "summary": "アルケシラオスの遺骨をトロイアから持ち帰ったとされる。",
+      "links": [],
+      "needle": "Leitus"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Apollo Dionysodotus",
+      "name": "アポロン・ディオニュソドトス",
+      "type": "神々の地方称号",
+      "summary": "アッティカのプリュアとミュリヌスにおける祭壇の称号。",
+      "links": [
+        "gr-apollo"
+      ],
+      "needle": "Dionysodotus"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Dionysus Flower-god",
+      "name": "ディオニュソス（花の神の称号）",
+      "type": "神々の地方称号",
+      "summary": "プリュアとミュリヌスの祭壇に記された花の神としての称号。",
+      "links": [
+        "gr-dionysus"
+      ],
+      "needle": "Flower-god"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Ismenian nymphs",
+      "name": "イスメニアのニンフたち",
+      "type": "水の精霊・関連存在",
+      "summary": "アッティカの祭壇の列挙に登場する精霊集団。",
+      "links": [],
+      "needle": "Ismenian nymphs"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Demeter Anesidora",
+      "name": "デメテル・アネシドラ",
+      "type": "神々の地方称号",
+      "summary": "贈り物を送り上げる者と説明される地方称号。",
+      "links": [
+        "gr-demeter"
+      ],
+      "needle": "Anesidora"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Zeus Ctesius",
+      "name": "ゼウス・クテシオス",
+      "type": "神々の地方称号",
+      "summary": "財産・獲得に関わる称号で祭壇が記録される。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Ctesius"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Athena Tithrone",
+      "name": "アテナ・ティトロネ",
+      "type": "神々の地方称号",
+      "summary": "アッティカの神殿に祭壇が記録される地方称号。",
+      "links": [
+        "gr-athena"
+      ],
+      "needle": "Tithrone"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.4",
+      "en": "Colaenis",
+      "name": "コライニス（ミュリヌスの神像）",
+      "type": "神々の地方称号",
+      "summary": "ミュリヌスの木像の呼称。次節では著者が地元王コライノスとの関係を推測する。",
+      "links": [
+        "gr-artemis"
+      ],
+      "needle": "Colaenis"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.5",
+      "en": "Artemis Amarysia",
+      "name": "アルテミス・アマリュシア",
+      "type": "神々の地方称号",
+      "summary": "アトモニアとエウボイアのアマリュントスの祭祀に関わる称号。",
+      "links": [
+        "gr-artemis"
+      ],
+      "needle": "Amarysia"
+    },
+    {
+      "group": "P",
+      "loc": "1.31.5",
+      "en": "Colaenus",
+      "name": "コライノス",
+      "type": "伝説上の王族",
+      "summary": "ミュリヌスの住民がケクロプス以前に統治したと語る人物。",
+      "links": [],
+      "needle": "Colaenus"
+    },
+    {
+      "group": "P",
+      "loc": "2.10.3",
+      "en": "Nicagora",
+      "name": "ニカゴラ（シキュオン）",
+      "type": "神話上の人物",
+      "summary": "蛇の姿のアスクレピオスをエピダウロスからシキュオンへ運んだと伝えられる女性。",
+      "links": [
+        "gr-asclepius"
+      ],
+      "needle": "Nicagora"
+    },
+    {
+      "group": "P",
+      "loc": "2.10.3",
+      "en": "Agasicles",
+      "name": "アガシクレス（ニカゴラの子）",
+      "type": "神話上の人物",
+      "summary": "ニカゴラの子として医神の伝来記事に登場する。",
+      "links": [],
+      "needle": "Agasicles"
+    },
+    {
+      "group": "P",
+      "loc": "2.10.3",
+      "en": "Echetimus",
+      "name": "エケティモス",
+      "type": "神話上の人物",
+      "summary": "ニカゴラの夫としてシキュオンの伝承に登場する。",
+      "links": [],
+      "needle": "Echetimus"
+    },
+    {
+      "group": "P",
+      "loc": "2.10.3",
+      "en": "Aristodama",
+      "name": "アリストダマ",
+      "type": "神話上の人物",
+      "summary": "アスクレピオスの子とされるアラトスの母。蛇に乗る姿の小像が伝えられる。",
+      "links": [
+        "gr-asclepius"
+      ],
+      "needle": "Aristodama"
+    },
+    {
+      "group": "P",
+      "loc": "2.10.3",
+      "en": "Aratus son of Asclepius",
+      "name": "アラトス（医神の子とされる伝承）",
+      "type": "神話上の人物",
+      "summary": "アリストダマの子。シキュオンの信仰ではアスクレピオスの子とされる。歴史人物との同一性は保留。",
+      "links": [
+        "gr-asclepius"
+      ],
+      "needle": "Aratus"
+    },
+    {
+      "group": "P",
+      "loc": "2.11.5",
+      "en": "Titan of Titane",
+      "name": "ティタン（ティタネの地名伝承）",
+      "type": "神話上の人物",
+      "summary": "ヘリオスの兄弟で当地に住んだとされる。著者は季節の観察に巧みだった人物という解釈を示す。",
+      "links": [
+        "gr-helios"
+      ],
+      "needle": "Titan"
+    },
+    {
+      "group": "P",
+      "loc": "2.11.5",
+      "en": "Alexanor",
+      "name": "アレクサノル",
+      "type": "神話上の人物",
+      "summary": "マカオンの子、アスクレピオスの孫としてティタネに医神の聖域を建てたとされる。",
+      "links": [
+        "gr-asclepius",
+        "gr-machaon"
+      ],
+      "needle": "Alexanor"
+    },
+    {
+      "group": "P",
+      "loc": "2.12.1",
+      "en": "Altar of the Winds Titane",
+      "name": "ティタネの風の祭壇",
+      "type": "聖域・祭祀施設",
+      "summary": "年に一夜、祭司が風に供犠を行う祭壇。メデイアの呪文を唱えるという伝承も記録される。",
+      "links": [
+        "gr-medea"
+      ],
+      "needle": "Altar of the Winds"
+    },
+    {
+      "group": "P",
+      "loc": "2.32.1",
+      "en": "Hippolytus hair dedication",
+      "name": "ヒッポリュトスへの婚前の髪の奉納",
+      "type": "祭典・宗教儀礼",
+      "summary": "トロイゼンの娘が結婚前に髪の一房を神殿へ奉納すると記録される。",
+      "links": [
+        "gr-drama-cast-hippolytus"
+      ],
+      "needle": "lock"
+    },
+    {
+      "group": "P",
+      "loc": "3.13.3",
+      "en": "Carneus of the House",
+      "name": "カルネイオス（家の神の称号）",
+      "type": "神々の地方称号",
+      "summary": "ヘラクレスの子孫の帰還以前からスパルタの予言者の家で崇敬されたという記述。",
+      "links": [
+        "gr-apollo"
+      ],
+      "needle": "Carneus"
+    },
+    {
+      "group": "P",
+      "loc": "3.13.3",
+      "en": "Theocles father of Crius",
+      "name": "テオクレス（予言者クリオスの父）",
+      "type": "神話上の人物",
+      "summary": "スパルタの予言者クリオスの父として言及される。",
+      "links": [],
+      "needle": "Theocles"
+    },
+    {
+      "group": "P",
+      "loc": "4.33.1",
+      "en": "Ithome nymph",
+      "name": "イトメ（養育精霊）",
+      "type": "精霊",
+      "summary": "メッセニアの伝承でネダとともにゼウスを育てたとされ、山の名の由来となる。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Ithome"
+    },
+    {
+      "group": "P",
+      "loc": "4.33.1",
+      "en": "Clepsydra Ithome",
+      "name": "イトメ山のクレプシュドラ泉",
+      "type": "聖地・地名伝承",
+      "summary": "養育精霊がゼウスを洗ったとされる泉。ゼウス聖域に水を運ぶ習俗が記される。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Clepsydra"
+    },
+    {
+      "group": "P",
+      "loc": "5.14.8",
+      "en": "Zeus Purifier Olympia",
+      "name": "オリュンピアの浄めのゼウス",
+      "type": "神々の地方称号",
+      "summary": "オリュンピアの祭壇巡拝の記録で紹介される称号。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Zeus Purifier"
+    },
+    {
+      "group": "P",
+      "loc": "5.14.8",
+      "en": "Zeus Underground Olympia",
+      "name": "オリュンピアの地下のゼウス",
+      "type": "神々の地方称号",
+      "summary": "地下に関わるゼウスの祭壇が大祭壇の近くに記録される。",
+      "links": [
+        "gr-zeus"
+      ],
+      "needle": "Underground"
+    },
+    {
+      "group": "P",
+      "loc": "6.20.2",
+      "en": "Eileithyia Olympian",
+      "name": "エイレイテュイア・オリュンピア",
+      "type": "神々の地方称号",
+      "summary": "オリュンピアで毎年巫女が選ばれると記された女神の称号。",
+      "links": [
+        "gr-eileithyia"
+      ],
+      "needle": "Olympian"
+    },
+    {
+      "group": "P",
+      "loc": "7.18.10",
+      "en": "Menaechmus sculptor",
+      "name": "メナイクモス（神像制作者）",
+      "type": "神話上の人物",
+      "summary": "パトライのアルテミス神像の制作者として記録される古代人物。神話人物と史実を区別する。",
+      "links": [
+        "gr-artemis"
+      ],
+      "needle": "Menaechmus"
+    },
+    {
+      "group": "P",
+      "loc": "7.18.10",
+      "en": "Soldas sculptor",
+      "name": "ソルダス（神像制作者）",
+      "type": "神話上の人物",
+      "summary": "メナイクモスとともにアルテミス神像を制作したと記録される古代人物。",
+      "links": [
+        "gr-artemis"
+      ],
+      "needle": "Soldas"
+    },
+    {
+      "group": "P",
+      "loc": "7.22.8",
+      "en": "Celbidas",
+      "name": "ケルビダス",
+      "type": "神話上の人物",
+      "summary": "トリテイアを創建したとする一説の人物。",
+      "links": [],
+      "needle": "Celbidas"
+    },
+    {
+      "group": "P",
+      "loc": "7.22.8",
+      "en": "Triteia",
+      "name": "トリテイア（トリトンの娘）",
+      "type": "祭司・祭祀奉仕者",
+      "summary": "アテナの巫女とされるトリトンの娘。アレスとの子が都市を創建したという地方説。",
+      "links": [
+        "gr-triton",
+        "gr-athena",
+        "gr-ares"
+      ],
+      "needle": "Triteia"
+    },
+    {
+      "group": "P",
+      "loc": "7.22.8",
+      "en": "Melanippus son of Ares",
+      "name": "メラニッポス（アレスとトリテイアの子）",
+      "type": "英雄",
+      "summary": "トリテイアを創建して母の名を与えたとされる。別説ではケルビダスが創建者。",
+      "links": [
+        "gr-ares"
+      ],
+      "needle": "Melanippus"
+    },
+    {
+      "group": "P",
+      "loc": "7.22.8",
+      "en": "Triteia foundation variants",
+      "name": "トリテイア創建の二説",
+      "type": "地方伝承",
+      "summary": "ケルビダスによる創建説とメラニッポスによる創建説が並記される。",
+      "links": [],
+      "needle": "founder"
+    },
+    {
+      "group": "P",
+      "loc": "9.22.1",
+      "en": "Hermes Ram-bearer Tanagra",
+      "name": "タナグラの羊を担うヘルメス",
+      "type": "神々の地方称号",
+      "summary": "疫病を退けたという地方の由来譚と結びつく称号。",
+      "links": [
+        "gr-hermes"
+      ],
+      "needle": "Ram-bearer"
+    },
+    {
+      "group": "P",
+      "loc": "9.22.1",
+      "en": "Hermes Champion Tanagra",
+      "name": "タナグラの競技のヘルメス",
+      "type": "神々の地方称号",
+      "summary": "羊を担うヘルメスと並んで聖域が記録される称号。",
+      "links": [
+        "gr-hermes"
+      ],
+      "needle": "Champion"
+    },
+    {
+      "group": "P",
+      "loc": "9.22.1",
+      "en": "Tanagra lamb procession",
+      "name": "タナグラの羊を担ぐ祭礼",
+      "type": "祭典・宗教儀礼",
+      "summary": "祭りで選ばれた若者が子羊を担ぎ城壁を巡る習俗。",
+      "links": [
+        "gr-hermes"
+      ],
+      "needle": "lamb"
+    },
+    {
+      "group": "P",
+      "loc": "9.29.1",
+      "en": "Oeoclus",
+      "name": "オイオクロス",
+      "type": "英雄",
+      "summary": "ヘゲシノスの散逸詩『アッティス』の引用でポセイドンとアスクラの子とされ、アスクラ創建に関わる。",
+      "links": [
+        "gr-poseidon"
+      ],
+      "needle": "Oeoclus"
+    },
+    {
+      "group": "P",
+      "loc": "9.29.1",
+      "en": "Ascra mother of Oeoclus",
+      "name": "アスクラ（オイオクロスの母）",
+      "type": "神話上の人物",
+      "summary": "ヘゲシノスの引用詩でポセイドンとの間にオイオクロスを生む女性。",
+      "links": [
+        "gr-poseidon"
+      ],
+      "needle": "Ascra"
+    },
+    {
+      "group": "P",
+      "loc": "9.29.1",
+      "en": "Hegesinus Atthis fragment",
+      "name": "ヘゲシノス『アッティス』のアスクラ創建断片",
+      "type": "地方伝承",
+      "summary": "パウサニアスが引用する散逸詩の一節。作品全体はここでは復元しない。",
+      "links": [
+        "gr-poseidon"
+      ],
+      "needle": "Hegesinus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.1",
+      "en": "Toxeus",
+      "name": "トクセウス（オイネウスの子）",
+      "type": "伝説上の王族",
+      "summary": "オイネウスとアルタイアの子。父によって殺されたとされる。",
+      "links": [
+        "gr-oeneus"
+      ],
+      "needle": "Toxeus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.1",
+      "en": "Thyreus",
+      "name": "テュレウス",
+      "type": "伝説上の王族",
+      "summary": "オイネウスの子として列挙される。",
+      "links": [
+        "gr-oeneus"
+      ],
+      "needle": "Thyreus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.1",
+      "en": "Clymenus son of Oeneus",
+      "name": "クリュメノス（オイネウスの子）",
+      "type": "伝説上の王族",
+      "summary": "オイネウスの子として列挙される。同名人物とは区別。",
+      "links": [
+        "gr-oeneus"
+      ],
+      "needle": "Clymenus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.1",
+      "en": "Gorge",
+      "name": "ゴルゲ（オイネウスの娘）",
+      "type": "伝説上の王族",
+      "summary": "オイネウスとアルタイアの娘。アンドライモンと結婚する。",
+      "links": [
+        "gr-oeneus",
+        "gr-andraemon"
+      ],
+      "needle": "Gorge"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.4",
+      "en": "Hippostratus",
+      "name": "ヒッポストラトス",
+      "type": "神話上の人物",
+      "summary": "ヘシオドス説として引用されるペリボイアの伝承に登場する。",
+      "links": [],
+      "needle": "Hippostratus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.5",
+      "en": "Pheneus son of Melas",
+      "name": "ペネウス（メラスの子）",
+      "type": "神話上の人物",
+      "summary": "散逸詩『アルクマイオニス』に帰されるテュデウス追放の異説に列挙される。",
+      "links": [
+        "gr-tydeus"
+      ],
+      "needle": "Pheneus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.5",
+      "en": "Hyperlaus son of Melas",
+      "name": "ヒュペルラオス（メラスの子）",
+      "type": "神話上の人物",
+      "summary": "『アルクマイオニス』由来のテュデウス追放異説に登場する。",
+      "links": [
+        "gr-tydeus"
+      ],
+      "needle": "Hyperlaus"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.5",
+      "en": "Sternops son of Melas",
+      "name": "ステルノプス",
+      "type": "神話上の人物",
+      "summary": "『アルクマイオニス』由来のメラスの息子の一人。",
+      "links": [
+        "gr-tydeus"
+      ],
+      "needle": "Sternops"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.5",
+      "en": "Olenias",
+      "name": "オレニアス",
+      "type": "神話上の人物",
+      "summary": "ペレキュデス説ではテュデウスが殺した兄弟とされる。",
+      "links": [
+        "gr-tydeus"
+      ],
+      "needle": "Olenias"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.5",
+      "en": "Alcmaeonid Tydeus fragment",
+      "name": "『アルクマイオニス』のテュデウス追放異説",
+      "type": "地方伝承",
+      "summary": "偽アポロドロスが伝える散逸詩の異説。メラスの息子たちを殺したとする。",
+      "links": [
+        "gr-tydeus"
+      ],
+      "needle": "Alcmaeonid"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.6",
+      "en": "Celeutor",
+      "name": "ケレウトル",
+      "type": "神話上の人物",
+      "summary": "アグリオスの子。オイネウスの王位を奪ったとされる兄弟の一人。",
+      "links": [
+        "gr-oeneus"
+      ],
+      "needle": "Celeutor"
+    },
+    {
+      "group": "A",
+      "loc": "1.8.6",
+      "en": "Lycopeus",
+      "name": "リュコペウス",
+      "type": "神話上の人物",
+      "summary": "アグリオスの子。王位奪取伝承に列挙される。",
+      "links": [
+        "gr-oeneus"
+      ],
+      "needle": "Lycopeus"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.1",
+      "en": "Melia wife of Inachus",
+      "name": "メリア（イナコスの妻）",
+      "type": "水の精霊・オケアニデス",
+      "summary": "オケアノスの娘でフォロネウスとアイギアレウスの母とされる。",
+      "links": [],
+      "needle": "Melia"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.1",
+      "en": "Teledice",
+      "name": "テレディケ",
+      "type": "精霊",
+      "summary": "フォロネウスとの間にアピスとニオベを生んだとされるニンフ。",
+      "links": [
+        "gr-phoroneus"
+      ],
+      "needle": "Teledice"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.1",
+      "en": "Thelxion",
+      "name": "テルクシオン",
+      "type": "神話上の人物",
+      "summary": "アピスの圧政に対しテルキスとともにアピスを殺したとされる。",
+      "links": [],
+      "needle": "Thelxion"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.1",
+      "en": "Telchis",
+      "name": "テルキス",
+      "type": "神話上の人物",
+      "summary": "テルクシオンとともにアピスを殺したとされる。",
+      "links": [],
+      "needle": "Telchis"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.2",
+      "en": "Ecbasus",
+      "name": "エクバソス",
+      "type": "伝説上の王族",
+      "summary": "アルゴスとエウアドネの子。アゲノルの父として系譜に記される。",
+      "links": [],
+      "needle": "Ecbasus"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.2",
+      "en": "Piras",
+      "name": "ピラス",
+      "type": "伝説上の王族",
+      "summary": "アルゴスとエウアドネの子として列挙される。",
+      "links": [],
+      "needle": "Piras"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.2",
+      "en": "Criasus",
+      "name": "クリアソス",
+      "type": "伝説上の王族",
+      "summary": "アルゴスとエウアドネの子で、王位を継いだと記される。",
+      "links": [],
+      "needle": "Criasus"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.2",
+      "en": "Arcadian bull of Argus",
+      "name": "アルゴスが倒したアルカディアの牛",
+      "type": "神話生物",
+      "summary": "百眼のアルゴスが退治し、その皮を身にまとったと記される牛。",
+      "links": [],
+      "needle": "bull"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.2",
+      "en": "Arcadian satyr of Argus",
+      "name": "アルゴスが倒したアルカディアのサテュロス",
+      "type": "神話生物",
+      "summary": "家畜を奪うサテュロスを百眼のアルゴスが倒したという個別伝承。",
+      "links": [],
+      "needle": "satyr"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.3",
+      "en": "Iasus father of Io",
+      "name": "イアソス（イオの父とする説）",
+      "type": "神話上の人物",
+      "summary": "アルゴスとイスメネの子でイオの父とする一説。イナコスの娘とする説もある。",
+      "links": [],
+      "needle": "Iasus"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.3",
+      "en": "Piren father of Io",
+      "name": "ピレン（イオの父とする説）",
+      "type": "神話上の人物",
+      "summary": "ヘシオドスとアクシラオスがイオの父としたと記される。",
+      "links": [],
+      "needle": "Piren"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.4",
+      "en": "Anchinoe",
+      "name": "アンキノエ（ナイルの娘）",
+      "type": "水の精霊・関連存在",
+      "summary": "ナイルの娘でベロスの妻。アイギュプトスとダナオスの母とされる。",
+      "links": [],
+      "needle": "Anchinoe"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.5",
+      "en": "Argyphia",
+      "name": "アルギュピア",
+      "type": "伝説上の王族",
+      "summary": "王族の女性でアイギュプトスとの間にリュンケウスとプロテウスを生んだとされる。",
+      "links": [],
+      "needle": "Argyphia"
+    },
+    {
+      "group": "A",
+      "loc": "2.1.5",
+      "en": "Elephantis",
+      "name": "エレパンティス",
+      "type": "伝説上の王族",
+      "summary": "ダナオスとの間にゴルゴポネとヒュペルムネストラを生んだとされる。",
+      "links": [],
+      "needle": "Elephantis"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.1",
+      "en": "Dryas son of Lycurgus",
+      "name": "ドリュアス（リュクルゴスの子）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスによって狂乱したエドノイ王リュクルゴスに殺された息子。",
+      "links": [
+        "gr-dionysus"
+      ],
+      "needle": "Dryas"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.5",
+      "en": "Dotis",
+      "name": "ドティス",
+      "type": "神話上の人物",
+      "summary": "アレスとの間にプレギュアスを生んだと記されるボイオティアの女性。",
+      "links": [
+        "gr-ares"
+      ],
+      "needle": "Dotis"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Sipylus son of Niobe",
+      "name": "シピュロス（ニオベの子）",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの子として偽アポロドロスが列挙する人物。子の人数には異説がある。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Sipylus"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Eupinytus",
+      "name": "エウピニュトス",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの子として列挙される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Eupinytus"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Damasichthon son of Niobe",
+      "name": "ダマシクトン（ニオベの子）",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの子として列挙される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Damasichthon"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Phaedimus son of Niobe",
+      "name": "パイディモス（ニオベの子）",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの子として列挙される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Phaedimus"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Ethodaia",
+      "name": "エトダイア（ニオベの娘）",
+      "type": "神話上の人物",
+      "summary": "ニオベの娘として列挙され、ネアイラともいう異説が記される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Ethodaia"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Cleodoxa",
+      "name": "クレオドクサ",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの娘として列挙される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Cleodoxa"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Astycratia",
+      "name": "アステュクラティア",
+      "type": "神話上の人物",
+      "summary": "ニオベとアンピオンの娘として列挙される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Astycratia"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.6",
+      "en": "Niobids number variants",
+      "name": "ニオベの子の人数異説",
+      "type": "伝承の解釈・異説",
+      "summary": "偽アポロドロスの七男七女の列挙に対し、ヘシオドス・ヘロドロス・ホメロスの人数異説が併記される。",
+      "links": [
+        "gr-niobe-tantalus"
+      ],
+      "needle": "Herodorus"
+    },
+    {
+      "group": "A",
+      "loc": "3.5.3",
+      "en": "Dionysus mast snakes",
+      "name": "ディオニュソスによる帆柱と櫂の蛇への変化",
+      "type": "変身形態・神名",
+      "summary": "海賊船の帆柱と櫂が蛇に変わったとする偽アポロドロスの叙述。海賊のイルカへの変身と区別。",
+      "links": [
+        "gr-dionysus"
+      ],
+      "needle": "snakes"
+    }
+  ],
+  "skip": [
+    {
+      "en": "Despoina",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-v29-site-despoina"
+      ]
+    },
+    {
+      "en": "Crius son of Theocles",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-crius"
+      ]
+    },
+    {
+      "en": "Sosipolis",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-v29-site-sosipolis"
+      ]
+    },
+    {
+      "en": "Periboea wife of Oeneus",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-periboea-ajax",
+        "gr-periboea-phaeacia",
+        "gr-periboea-oedipus",
+        "gr-periboea-icarius"
+      ]
+    },
+    {
+      "en": "Hipponous father of Periboea",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-hipponous-capaneus"
+      ]
+    },
+    {
+      "en": "Onchestus son of Agrius",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-onchestus"
+      ]
+    },
+    {
+      "en": "Illyrius",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-illyrius"
+      ]
+    },
+    {
+      "en": "Ogygia daughter of Niobe",
+      "reason": "既存名・同名候補",
+      "ids": [
+        "gr-ogygia"
+      ]
+    }
+  ],
+  "sourceBlobs": {
+    "P": "cbb3662c99f0b714c74af197b168f2430d5a062f",
+    "A": "26621994b8ca5a96467286fc9226aa74e514fae6"
+  }
+}
