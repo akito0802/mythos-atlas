@@ -1,0 +1,1072 @@
+{
+  "scope": "アントニヌス・リベラリス第1・3–13・15–16・18話の選定記述とパウサニアス2.21–22の英訳。固有名・関係を個別に編集要約。原語校合・全48分野網羅未実施。",
+  "rows": [
+    {
+      "id": "gr-v35-ctesylla",
+      "en": "Ctesylla",
+      "name": "クテシュラ",
+      "type": "神話上の人物",
+      "loc": "第1話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ケオス島出身。婚姻の誓約にまつわる変身・祭祀の伝承。",
+      "links": [
+        "gr-v35-alci",
+        "gr-v35-hermo",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-alci",
+      "en": "Alcidamas",
+      "name": "アルキダマス（クテシュラの父）",
+      "type": "神話上の人物",
+      "loc": "第1話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アポロンへの誓約を破った父。",
+      "links": [
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-hermo",
+      "en": "Hermochares",
+      "name": "ヘルモカレス",
+      "type": "神話上の人物",
+      "loc": "第1話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アテナイ人。クテシュラと結婚した。",
+      "links": [
+        "gr-v35-ctesylla"
+      ]
+    },
+    {
+      "id": "gr-v35-ctesylla-cult",
+      "en": "Aphrodite Ctesylla",
+      "name": "アプロディテ・クテシュラ（イウリス）",
+      "type": "神々の地方称号",
+      "loc": "第1話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "イウリスで伝えられる祭祀名。",
+      "links": [
+        "gr-v35-ctesylla",
+        "gr-aphrodite"
+      ]
+    },
+    {
+      "id": "gr-v35-hierax",
+      "en": "Hierax",
+      "name": "ヒエラクス（マリアンデュノイ）",
+      "type": "神話上の人物",
+      "loc": "第3話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "飢饉への援助をした人物。鷹への変身譚。",
+      "links": [
+        "gr-demeter",
+        "gr-poseidon"
+      ]
+    },
+    {
+      "id": "gr-v35-cragaleus",
+      "en": "Cragaleus",
+      "name": "クラガレウス",
+      "type": "神話上の人物",
+      "loc": "第4話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アンブラキアの帰属争いの裁定者。",
+      "links": [
+        "gr-apollo",
+        "gr-artemis",
+        "gr-heracles"
+      ]
+    },
+    {
+      "id": "gr-v35-dryops-crag",
+      "en": "Dryops",
+      "name": "ドリュオプス（クラガレウスの父）",
+      "type": "神話上の人物",
+      "loc": "第4話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "クラガレウスの父として言及される。同名の祖先との同一性は保留。",
+      "links": [
+        "gr-v35-cragaleus"
+      ]
+    },
+    {
+      "id": "gr-v35-ambracia-hero",
+      "en": "Ambracia",
+      "name": "アンブラキア（メラネウスの子）",
+      "type": "神話上の人物",
+      "loc": "第4話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "都市アンブラキアの名の由来とされる人物。",
+      "links": [
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-ambracia-cult",
+      "en": "Apollo Soter at Ambracia",
+      "name": "アポロン・ソテル（アンブラキア）",
+      "type": "神々の地方称号",
+      "loc": "第4話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アンブラキアの救済神としての称号。",
+      "links": [
+        "gr-apollo",
+        "gr-v35-cragaleus"
+      ]
+    },
+    {
+      "id": "gr-v35-ambracia-artemis",
+      "en": "Artemis Queen at Ambracia",
+      "name": "アルテミス女王（アンブラキア）",
+      "type": "神々の地方称号",
+      "loc": "第4話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "同地の祭祀で女王として祀られる。",
+      "links": [
+        "gr-artemis"
+      ]
+    },
+    {
+      "id": "gr-v35-aegypius",
+      "en": "Aegypius",
+      "name": "アイギュピオス",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "テッサリア境域の人物。鳥への変身譚の主人公。",
+      "links": [
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v35-antheus",
+      "en": "Antheus",
+      "name": "アンテウス（アイギュピオスの父）",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ノミオンの子、アイギュピオスの父。",
+      "links": [
+        "gr-v35-aegypius"
+      ]
+    },
+    {
+      "id": "gr-v35-nomion",
+      "en": "Nomion",
+      "name": "ノミオン（アンテウスの父）",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アンテウスの父。同名の叙事詩人物と区別して扱う。",
+      "links": [
+        "gr-v35-antheus"
+      ]
+    },
+    {
+      "id": "gr-v35-neophron",
+      "en": "Neophron",
+      "name": "ネオプロン",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アイギュピオスと対立し、鳥になる。",
+      "links": [
+        "gr-v35-aegypius",
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v35-timandre",
+      "en": "Timandre",
+      "name": "ティマンドレ（ネオプロンの母）",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ネオプロンの母。鳥への変身が語られる。",
+      "links": [
+        "gr-v35-neophron"
+      ]
+    },
+    {
+      "id": "gr-v35-bulis",
+      "en": "Bulis",
+      "name": "ブリス（アイギュピオスの母）",
+      "type": "神話上の人物",
+      "loc": "第5話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アイギュピオスの母。サギへの変身譚。",
+      "links": [
+        "gr-v35-aegypius"
+      ]
+    },
+    {
+      "id": "gr-v35-periphas",
+      "en": "Periphas",
+      "name": "ペリパス（アッティカの古王）",
+      "type": "伝説上の王族",
+      "loc": "第6話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ケクロプス以前の王とされる。鷲への変身譚。",
+      "links": [
+        "gr-zeus",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-periphas-wife",
+      "en": "Wife of Periphas",
+      "name": "ペリパスの妻（名不詳）",
+      "type": "神話上の人物",
+      "loc": "第6話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "夫とともに鳥へ変じる。",
+      "links": [
+        "gr-v35-periphas"
+      ]
+    },
+    {
+      "id": "gr-v35-anthus",
+      "en": "Anthus",
+      "name": "アントス（アウトノオスの子）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "馬に襲われた青年。鳥に変えられる。",
+      "links": [
+        "gr-zeus",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-autonous",
+      "en": "Autonous",
+      "name": "アウトノオス（アントスの父）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アントスの父。ウズラへの変身譚。",
+      "links": [
+        "gr-v35-anthus"
+      ]
+    },
+    {
+      "id": "gr-v35-erodius",
+      "en": "Erodius",
+      "name": "エロディオス（アントスの兄弟）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アントスの兄弟。サギへの変身譚。",
+      "links": [
+        "gr-v35-anthus"
+      ]
+    },
+    {
+      "id": "gr-v35-schoeneus",
+      "en": "Schoeneus",
+      "name": "スコイネウス（アントスの兄弟）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アントスの兄弟として変身する。",
+      "links": [
+        "gr-v35-anthus"
+      ]
+    },
+    {
+      "id": "gr-v35-acanthus",
+      "en": "Acanthus",
+      "name": "アカントス（アントスの兄弟）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アントスの兄弟として変身する。",
+      "links": [
+        "gr-v35-anthus"
+      ]
+    },
+    {
+      "id": "gr-v35-acanthis",
+      "en": "Acanthis",
+      "name": "アカンティス（アントスの姉妹）",
+      "type": "神話上の人物",
+      "loc": "第7話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アントスの姉妹として変身する。",
+      "links": [
+        "gr-v35-anthus"
+      ]
+    },
+    {
+      "id": "gr-v35-sybaris",
+      "en": "Sybaris",
+      "name": "シュバリス（キルピス山の怪物）",
+      "type": "神話生物",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "デルポイ近郊の洞窟の怪物。ラミアとも呼ばれる。",
+      "links": [
+        "gr-v35-eurybarus"
+      ]
+    },
+    {
+      "id": "gr-v35-eurybarus",
+      "en": "Eurybarus",
+      "name": "エウリュバロス",
+      "type": "英雄",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アルキュオネウスを救う英雄。",
+      "links": [
+        "gr-v35-sybaris",
+        "gr-v35-alcyoneus"
+      ]
+    },
+    {
+      "id": "gr-v35-alcyoneus",
+      "en": "Alcyoneus",
+      "name": "アルキュオネウス（デルポイの青年）",
+      "type": "神話上の人物",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "怪物への供犠に選ばれた青年。",
+      "links": [
+        "gr-v35-eurybarus"
+      ]
+    },
+    {
+      "id": "gr-v35-diomus",
+      "en": "Diomus",
+      "name": "ディオモス（デルポイの青年の父）",
+      "type": "神話上の人物",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アルキュオネウスの父。",
+      "links": [
+        "gr-v35-alcyoneus"
+      ]
+    },
+    {
+      "id": "gr-v35-meganira",
+      "en": "Meganira",
+      "name": "メガニラ（デルポイの青年の母）",
+      "type": "神話上の人物",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アルキュオネウスの母。",
+      "links": [
+        "gr-v35-alcyoneus"
+      ]
+    },
+    {
+      "id": "gr-v35-sybaris-spring",
+      "en": "Spring of Sybaris",
+      "name": "シュバリスの泉（クリサ）",
+      "type": "聖地・地名伝承",
+      "loc": "第8話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "怪物の消失と関連する泉の由来譚。",
+      "links": [
+        "gr-v35-sybaris"
+      ]
+    },
+    {
+      "id": "gr-v35-minyas-daughters",
+      "en": "Minyades",
+      "name": "ミニュアスの娘たち（変身物語集版）",
+      "type": "神話上の人物集団",
+      "loc": "第10話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ディオニュソス祭祀を拒む三姉妹の伝承。",
+      "links": [
+        "gr-dionysus",
+        "gr-hermes"
+      ]
+    },
+    {
+      "id": "gr-v35-arsippe",
+      "en": "Arsippe",
+      "name": "アルシッペ（ミニュアスの娘）",
+      "type": "神話上の人物",
+      "loc": "第10話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "三姉妹の一人。個別の鳥種との対応は保留。",
+      "links": [
+        "gr-v35-minyas-daughters"
+      ]
+    },
+    {
+      "id": "gr-v35-alcathoe",
+      "en": "Alcathoe",
+      "name": "アルカトエ（ミニュアスの娘）",
+      "type": "神話上の人物",
+      "loc": "第10話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "三姉妹の一人。",
+      "links": [
+        "gr-v35-minyas-daughters"
+      ]
+    },
+    {
+      "id": "gr-v35-leucippe",
+      "en": "Leucippe",
+      "name": "レウキッペ（ミニュアスの娘）",
+      "type": "神話上の人物",
+      "loc": "第10話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "三姉妹の一人。ヒッパソスの母。",
+      "links": [
+        "gr-v35-minyas-daughters"
+      ]
+    },
+    {
+      "id": "gr-v35-hippasus",
+      "en": "Hippasus",
+      "name": "ヒッパソス（レウキッペの子）",
+      "type": "神話上の人物",
+      "loc": "第10話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "レウキッペの子。ディオニュソス伝承に登場。",
+      "links": [
+        "gr-v35-leucippe"
+      ]
+    },
+    {
+      "id": "gr-v35-polytechnus",
+      "en": "Polytechnus",
+      "name": "ポリュテクノス",
+      "type": "神話上の人物",
+      "loc": "第11話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "コロポンの木工職人。アエドンの夫。",
+      "links": [
+        "gr-hephaestus"
+      ]
+    },
+    {
+      "id": "gr-v35-aedon",
+      "en": "Aedon",
+      "name": "アエドン（パンダレオスの娘）",
+      "type": "神話上の人物",
+      "loc": "第11話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "小アジアを舞台とする鳥への変身譚の人物。",
+      "links": [
+        "gr-v35-polytechnus"
+      ]
+    },
+    {
+      "id": "gr-v35-chelidon",
+      "en": "Chelidon",
+      "name": "ケリドン（アエドンの妹）",
+      "type": "神話上の人物",
+      "loc": "第11話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アエドンの妹。ツバメに関わる伝承。",
+      "links": [
+        "gr-v35-aedon",
+        "gr-artemis"
+      ]
+    },
+    {
+      "id": "gr-v35-thyrie",
+      "en": "Thyrie",
+      "name": "テュリエ",
+      "type": "神話上の人物",
+      "loc": "第12話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "キュクノスの母。息子と水鳥に変わる。",
+      "links": [
+        "gr-apollo",
+        "gr-v35-cycnus"
+      ]
+    },
+    {
+      "id": "gr-v35-cycnus",
+      "en": "Cycnus",
+      "name": "キュクノス（アポロンとテュリエの子）",
+      "type": "神話上の人物",
+      "loc": "第12話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アイトリアの狩人。白鳥伝承に登場。",
+      "links": [
+        "gr-v35-thyrie",
+        "gr-v35-phylius",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-phylius",
+      "en": "Phylius",
+      "name": "ピュリオス",
+      "type": "英雄",
+      "loc": "第12話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "キュクノスの求める難題を成し遂げる。",
+      "links": [
+        "gr-v35-cycnus",
+        "gr-heracles"
+      ]
+    },
+    {
+      "id": "gr-v35-othreis",
+      "en": "Othreis",
+      "name": "オトレイス（ニンフ）",
+      "type": "精霊",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "メリテウスとパグロスの母。",
+      "links": [
+        "gr-zeus",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-meliteus",
+      "en": "Meliteus",
+      "name": "メリテウス",
+      "type": "伝説上の王族",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "蜂に養われたとされるメリテの建設者。",
+      "links": [
+        "gr-v35-othreis",
+        "gr-v35-phagrus",
+        "gr-zeus"
+      ]
+    },
+    {
+      "id": "gr-v35-phagrus",
+      "en": "Phagrus",
+      "name": "パグロス",
+      "type": "神話上の人物",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アポロンとオトレイスの子。メリテウスを養育。",
+      "links": [
+        "gr-v35-othreis",
+        "gr-v35-meliteus",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-aspalis",
+      "en": "Aspalis",
+      "name": "アスパリス",
+      "type": "神話上の人物",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "メリテの地方祭祀に結びつく女性。",
+      "links": [
+        "gr-artemis",
+        "gr-v35-astygites"
+      ]
+    },
+    {
+      "id": "gr-v35-astygites",
+      "en": "Astygites",
+      "name": "アステュギテス",
+      "type": "英雄",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アスパリスの兄弟。メリテの僭主を倒す。",
+      "links": [
+        "gr-v35-aspalis"
+      ]
+    },
+    {
+      "id": "gr-v35-argaeus",
+      "en": "Argaeus",
+      "name": "アルガイオス（アスパリスの父）",
+      "type": "神話上の人物",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "アスパリスの父。",
+      "links": [
+        "gr-v35-aspalis"
+      ]
+    },
+    {
+      "id": "gr-v35-aspalis-image",
+      "en": "Aspalis Ameilete Hecaerge",
+      "name": "アスパリス・アメイレテ・ヘカエルゲ像",
+      "type": "神像・奉納品",
+      "loc": "第13話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "メリテでアルテミス像のそばに現れたとされる像。",
+      "links": [
+        "gr-v35-aspalis",
+        "gr-artemis"
+      ]
+    },
+    {
+      "id": "gr-v35-eumelus-cos",
+      "en": "Eumelus",
+      "name": "エウメロス（コス島のメロプスの子）",
+      "type": "神話上の人物",
+      "loc": "第15話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "コス島の一家の父。鳥への変身譚。",
+      "links": [
+        "gr-hermes"
+      ]
+    },
+    {
+      "id": "gr-v35-meropis",
+      "en": "Meropis",
+      "name": "メロピス",
+      "type": "神話上の人物",
+      "loc": "第15話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "エウメロスの娘。フクロウへの変身譚。",
+      "links": [
+        "gr-v35-eumelus-cos",
+        "gr-athena"
+      ]
+    },
+    {
+      "id": "gr-v35-byssa",
+      "en": "Byssa",
+      "name": "ビュッサ",
+      "type": "神話上の人物",
+      "loc": "第15話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "エウメロスの娘。鳥への変身譚。",
+      "links": [
+        "gr-v35-eumelus-cos"
+      ]
+    },
+    {
+      "id": "gr-v35-agron",
+      "en": "Agron",
+      "name": "アグロン",
+      "type": "神話上の人物",
+      "loc": "第15話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "エウメロスの息子。鳥への変身譚。",
+      "links": [
+        "gr-v35-eumelus-cos",
+        "gr-hermes"
+      ]
+    },
+    {
+      "id": "gr-v35-oenoe",
+      "en": "Oenoe",
+      "name": "オイノエ（ピュグマイオイの女性）",
+      "type": "神話上の人物",
+      "loc": "第16話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "ヘラによって鶴に変えられる伝承。",
+      "links": [
+        "gr-hera"
+      ]
+    },
+    {
+      "id": "gr-v35-nicodamas",
+      "en": "Nicodamas",
+      "name": "ニコダマス",
+      "type": "神話上の人物",
+      "loc": "第16話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "オイノエの夫。",
+      "links": [
+        "gr-v35-oenoe"
+      ]
+    },
+    {
+      "id": "gr-v35-mopsus",
+      "en": "Mopsus",
+      "name": "モプソス（オイノエの子）",
+      "type": "神話上の人物",
+      "loc": "第16話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "オイノエとニコダマスの子。予言者の同名人物とは区別。",
+      "links": [
+        "gr-v35-oenoe",
+        "gr-v35-nicodamas"
+      ]
+    },
+    {
+      "id": "gr-v35-eumelus-thebes",
+      "en": "Eumelus",
+      "name": "エウメロス（テバイのボトレスの父）",
+      "type": "神話上の人物",
+      "loc": "第18話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "エウグノトスの子。アポロン祭祀に関わる。",
+      "links": [
+        "gr-apollo",
+        "gr-v35-botres"
+      ]
+    },
+    {
+      "id": "gr-v35-eugnotus",
+      "en": "Eugnotus",
+      "name": "エウグノトス",
+      "type": "神話上の人物",
+      "loc": "第18話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "テバイのエウメロスの父。",
+      "links": [
+        "gr-v35-eumelus-thebes"
+      ]
+    },
+    {
+      "id": "gr-v35-botres",
+      "en": "Botres",
+      "name": "ボトレス",
+      "type": "神話上の人物",
+      "loc": "第18話",
+      "source": "src-gr-v34b-al",
+      "url": "https://topostext.org/work/216",
+      "summary": "エウメロスの子。鳥への変身譚。",
+      "links": [
+        "gr-v35-eumelus-thebes",
+        "gr-apollo"
+      ]
+    },
+    {
+      "id": "gr-v35-hegeleos",
+      "en": "Hegeleos",
+      "name": "ヘゲレオス",
+      "type": "神話上の人物",
+      "loc": "2.21.3",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/",
+      "summary": "アルゴスのアテナ祭祀とラッパの伝承に登場。",
+      "links": [
+        "gr-athena",
+        "gr-v35-tyrsenus"
+      ]
+    },
+    {
+      "id": "gr-v35-tyrsenus",
+      "en": "Tyrsenus",
+      "name": "テュルセノス（ヘラクレスの子）",
+      "type": "神話上の人物",
+      "loc": "2.21.3",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/",
+      "summary": "ラッパの発明者とされる。",
+      "links": [
+        "gr-heracles"
+      ]
+    },
+    {
+      "id": "gr-v35-athena-trumpet",
+      "en": "Athena Salpinx",
+      "name": "アテナ・サルピンクス（アルゴス）",
+      "type": "神々の地方称号",
+      "loc": "2.21.3",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/",
+      "summary": "ラッパにちなむアテナの称号。",
+      "links": [
+        "gr-athena",
+        "gr-v35-hegeleos"
+      ]
+    },
+    {
+      "id": "gr-v35-niobe-survival",
+      "en": "Survivors of Niobe's children at Argos",
+      "name": "ニオベの子の生存説（アルゴス）",
+      "type": "伝承の解釈・異説",
+      "loc": "2.21.9–10",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/",
+      "summary": "アルゴス伝承ではクロリスとアミュクラスが生存。著者はホメロスを根拠に否定する。",
+      "links": [
+        "gr-niobe-tantalus",
+        "gr-leto"
+      ]
+    },
+    {
+      "id": "gr-v35-hera-anthea",
+      "en": "Hera Anthea at Argos",
+      "name": "ヘラ・アンテイア（アルゴス）",
+      "type": "神々の地方称号",
+      "loc": "2.22.1",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "花にちなむヘラの称号。",
+      "links": [
+        "gr-hera"
+      ]
+    },
+    {
+      "id": "gr-v35-haliae",
+      "en": "Haliae",
+      "name": "ハリアイ（ディオニュソスの海の女たち）",
+      "type": "神話上の人物集団",
+      "loc": "2.22.1",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "エーゲ海の島々から来た援軍の女性たち。",
+      "links": [
+        "gr-dionysus",
+        "gr-perseus"
+      ]
+    },
+    {
+      "id": "gr-v35-demeter-pelasgian",
+      "en": "Demeter Pelasgis at Argos",
+      "name": "デメテル・ペラスギス（アルゴス）",
+      "type": "神々の地方称号",
+      "loc": "2.22.1",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "ペラスゴスにちなむ祭祀名。",
+      "links": [
+        "gr-demeter"
+      ]
+    },
+    {
+      "id": "gr-v35-poseidon-flooder",
+      "en": "Poseidon Prosclystius",
+      "name": "ポセイドン・プロスクリュスティオス（アルゴス）",
+      "type": "神々の地方称号",
+      "loc": "2.22.4",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "洪水伝承に結びつくポセイドンの称号。",
+      "links": [
+        "gr-poseidon",
+        "gr-hera"
+      ]
+    },
+    {
+      "id": "gr-v35-iphigenia-birth",
+      "en": "Iphigenia daughter of Theseus",
+      "name": "イピゲネイアの出生異説（テセウス説）",
+      "type": "伝承の解釈・異説",
+      "loc": "2.22.6–7",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "アルゴス伝承と詩人の証言ではテセウスが父、ヘレネが母。通常の親子関係と統合しない。",
+      "links": [
+        "gr-iphigenia",
+        "gr-theseus",
+        "gr-helen",
+        "gr-clytemnestra"
+      ]
+    },
+    {
+      "id": "gr-v35-anaxis",
+      "en": "Anaxis",
+      "name": "アナクシス（ディオスクロイの子）",
+      "type": "神話上の人物",
+      "loc": "2.22.5",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "ディオスクロイの子の一人として神像に表される。個別の父子対応は保留。",
+      "links": []
+    },
+    {
+      "id": "gr-v35-mnasinous",
+      "en": "Mnasinous",
+      "name": "ムナシヌス（ディオスクロイの子）",
+      "type": "神話上の人物",
+      "loc": "2.22.5",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "ディオスクロイの子の一人として神像に表される。",
+      "links": [
+        "gr-v35-anaxis"
+      ]
+    },
+    {
+      "id": "gr-v35-athena-pania",
+      "en": "Athena Pania",
+      "name": "アテナ・パニア（アルゴス）",
+      "type": "神々の地方称号",
+      "loc": "2.22.9",
+      "source": "src-gr-v27-pausanias-tei",
+      "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/",
+      "summary": "キュララベスの体育場にあったアテナ像の名。",
+      "links": [
+        "gr-athena"
+      ]
+    }
+  ],
+  "family": [
+    [
+      "gr-v35-alci",
+      "gr-v35-ctesylla"
+    ],
+    [
+      "gr-v35-dryops-crag",
+      "gr-v35-cragaleus"
+    ],
+    [
+      "gr-v35-nomion",
+      "gr-v35-antheus"
+    ],
+    [
+      "gr-v35-antheus",
+      "gr-v35-aegypius"
+    ],
+    [
+      "gr-v35-bulis",
+      "gr-v35-aegypius"
+    ],
+    [
+      "gr-v35-timandre",
+      "gr-v35-neophron"
+    ],
+    [
+      "gr-v35-autonous",
+      "gr-v35-anthus"
+    ],
+    [
+      "gr-v35-autonous",
+      "gr-v35-erodius"
+    ],
+    [
+      "gr-v35-autonous",
+      "gr-v35-schoeneus"
+    ],
+    [
+      "gr-v35-autonous",
+      "gr-v35-acanthus"
+    ],
+    [
+      "gr-v35-autonous",
+      "gr-v35-acanthis"
+    ],
+    [
+      "gr-v35-diomus",
+      "gr-v35-alcyoneus"
+    ],
+    [
+      "gr-v35-meganira",
+      "gr-v35-alcyoneus"
+    ],
+    [
+      "gr-v35-leucippe",
+      "gr-v35-hippasus"
+    ],
+    [
+      "gr-v35-thyrie",
+      "gr-v35-cycnus"
+    ],
+    [
+      "gr-apollo",
+      "gr-v35-cycnus"
+    ],
+    [
+      "gr-v35-othreis",
+      "gr-v35-meliteus"
+    ],
+    [
+      "gr-zeus",
+      "gr-v35-meliteus"
+    ],
+    [
+      "gr-v35-othreis",
+      "gr-v35-phagrus"
+    ],
+    [
+      "gr-apollo",
+      "gr-v35-phagrus"
+    ],
+    [
+      "gr-v35-argaeus",
+      "gr-v35-aspalis"
+    ],
+    [
+      "gr-v35-eumelus-cos",
+      "gr-v35-meropis"
+    ],
+    [
+      "gr-v35-eumelus-cos",
+      "gr-v35-byssa"
+    ],
+    [
+      "gr-v35-eumelus-cos",
+      "gr-v35-agron"
+    ],
+    [
+      "gr-v35-oenoe",
+      "gr-v35-mopsus"
+    ],
+    [
+      "gr-v35-nicodamas",
+      "gr-v35-mopsus"
+    ],
+    [
+      "gr-v35-eugnotus",
+      "gr-v35-eumelus-thebes"
+    ],
+    [
+      "gr-v35-eumelus-thebes",
+      "gr-v35-botres"
+    ],
+    [
+      "gr-v35-tyrsenus",
+      "gr-v35-hegeleos"
+    ],
+    [
+      "gr-heracles",
+      "gr-v35-tyrsenus"
+    ]
+  ]
+}

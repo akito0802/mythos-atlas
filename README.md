@@ -334,3 +334,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 
 - 追加補完：オウィディウス第13・14巻、アントニヌス・リベラリス第14・17・19話の選定英訳を調査。31件追加（計2674件）、資料3件（計202件）、系譜12件（計1216件）、資料別相関64件。精査管理室に追加索引。同名候補は自動統合せず、原語校合・全36分野網羅は未実施。V8＋DOM/Node API互換スタブ回帰検査589項目。実Node・実ブラウザ・Pages公開検証は未実施。
 - 参照：https://www.poetryintranslation.com/PITBR/Latin/Metamorph13.php / https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php / https://topostext.org/work/216。
+
+
+## v0.1.35 — ギリシャ神話収録拡張 第3弾
+- v0.1.34 ユーザー評価A（確認0/12、実ブラウザ合格とは別）。48項目採用の部分実装。選定英訳から70件追加、計2744件、資料202件、系譜1246件、追加資料別関連106件。既存本文・ID・出典・系譜・保存キーを保持。
+- アントニヌス・リベラリス『変身物語集』選定話（https://topostext.org/work/216）とパウサニアス2.21–22（https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.21/ 、https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:2.22/）の英訳を参照。古代伝承の編集要約、同名人物を区別。イピゲネイアの出生異説は独立項目として保持。
+- 原語校合・全48分野網羅・実Node.js・実ブラウザ・Pages公開検証は未実施。V8・DOM/Node API互換スタブによる回帰検査597アサーション合格。既存レコード本文・資料・旧系譜比較一致。
