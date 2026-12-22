@@ -331,3 +331,6 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - パウサニアス『ギリシア案内記』Jones/Ormerod英訳の選定節を確認。パウサニアス英訳選定節（3.15.8–11、3.16.1、7.19.2–7、8.44.1–8、8.47.1–5、8.48.4–7）。全36項目網羅・原語校合は未実施。 出典URL: https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:3.15/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2/section:3.16.1/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:7.19/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.44/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.47/ / https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0525.tlg001.perseus-eng2:8.48/。
 - 『キュプリア』の出生異説はパウサニアスによる引用伝承として分離。原語・他資料との校合は未実施。完全網羅、変身伝承等の未着手分、実Node・ブラウザ・公開Pages確認は未完了。
 - V8実行＋DOM/Node API互換スタブ回帰検査581項目合格。再検証: node tests/smoke.cjs。
+
+- 追加補完：オウィディウス第13・14巻、アントニヌス・リベラリス第14・17・19話の選定英訳を調査。31件追加（計2674件）、資料3件（計202件）、系譜12件（計1216件）、資料別相関64件。精査管理室に追加索引。同名候補は自動統合せず、原語校合・全36分野網羅は未実施。V8＋DOM/Node API互換スタブ回帰検査589項目。実Node・実ブラウザ・Pages公開検証は未実施。
+- 参照：https://www.poetryintranslation.com/PITBR/Latin/Metamorph13.php / https://www.poetryintranslation.com/PITBR/Latin/Metamorph14.php / https://topostext.org/work/216。

@@ -462,10 +462,11 @@
     ]
   ],
   "scope": "選定英訳のみ部分確認。オウィディウスはローマ時代のラテン文学。原語校合・全異説比較は未実施。",
-  "status": "アプリ本体への未統合・研究資料",
+  "status": "アプリ本体に統合済み・原語精査待ち",
   "base": "ac555c66f87b17f798a2b09cbc6deb3c6ddde2f9",
   "verification": {
     "candidateV8DomStubAssertionsPassed": 589,
-    "applicationPublished": false
+    "applicationPublished": false,
+    "mainIntegration": true
   }
 }
