@@ -739,3 +739,6 @@ assert.equal(run("byId.get('gr-achilles').original"),'Ἀχιλλεύς');
 assert.match(run("v32SourceLine('src-gr-fate15-gor')"),/Jowett/);
 run("go('quality32');v32Click({dataset:{v32Tab:'overview'}})");assert.match(els.get('app').innerHTML,/独立したタイトル取得検査/);
 run("showRecord('gr-achilles')");assert.match(els.get('app').innerHTML,/v0.1.32 追加精査/);
+
+run("go('quality32');v32Click({dataset:{v32Tab:'history'}})");assert.match(els.get('app').innerHTML,/追加精査・変更履歴/);
+assert.match(els.get('app').innerHTML,/今回の修正履歴/);
