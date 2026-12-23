@@ -1,0 +1,4521 @@
+{
+  "scope": "260項目の部分実装。三叙事詩の選定人物・地方伝承を追加・整理。索引の追加なし。ギリシャ語本文の取得と個別校合を区別。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v46-argon-seaton",
+      "title": "ロドスのアポロニオス『アルゴナウティカ』Seaton英訳",
+      "publisher": "R. C. Seaton (1912) / Project Gutenberg / GITenberg",
+      "url": "https://raw.githubusercontent.com/GITenberg/The-Argonautica_13977/master/13977.txt",
+      "locator": "巻・英訳人名",
+      "note": "全4巻の英訳本文取得。巻内の人名・周辺文脈を参照。行番号未校合。"
+    },
+    {
+      "id": "src-gr-v46-quintus-way",
+      "title": "クイントス『トロイア戦記』Way英訳",
+      "publisher": "A. S. Way (1913) / Project Gutenberg / GITenberg",
+      "url": "https://raw.githubusercontent.com/GITenberg/The-Fall-of-Troy_658/master/658.txt",
+      "locator": "巻・英訳人名",
+      "note": "全14巻の英訳本文取得。ホメロスとは別の伝承として管理。"
+    },
+    {
+      "id": "src-gr-v46-nonnus-grc",
+      "title": "ノンノス『ディオニュソス譚』ギリシャ語TEI",
+      "publisher": "W. H. D. Rouse / Perseus Digital Library",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg2045/tlg001/tlg2045.tlg001.perseus-grc2.xml",
+      "locator": "全48巻",
+      "note": "Greek TEI取得。本文の個別校合は未実施。CC BY-SA 4.0。"
+    },
+    {
+      "id": "src-gr-v46-argon-grc",
+      "title": "アポロニオス『アルゴナウティカ』ギリシャ語TEI",
+      "publisher": "George W. Mooney / Perseus Digital Library",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0001/tlg001/tlg0001.tlg001.perseus-grc2.xml",
+      "locator": "全4巻",
+      "note": "Greek TEI取得。本文の個別校合は未実施。CC BY-SA 4.0。"
+    },
+    {
+      "id": "src-gr-v46-nonnus-13",
+      "title": "ノンノス『ディオニュソス譚』第13巻 Rouse英訳",
+      "publisher": "W. H. D. Rouse / Theoi Classical Texts Library",
+      "url": "https://www.theoi.com/Text/NonnusDionysiaca13.html",
+      "locator": "第13巻の行区分",
+      "note": "英訳の選定箇所参照。個々のギリシャ語校合は未完。"
+    },
+    {
+      "id": "src-gr-v46-nonnus-26",
+      "title": "ノンノス『ディオニュソス譚』第26巻 Rouse英訳",
+      "publisher": "W. H. D. Rouse / GreekMythology.com",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-26-1",
+      "locator": "26.0–100",
+      "note": "英訳選定箇所・ギリシャ語掲載ページ参照。個別原語校合未完。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v46-asterion-1",
+      "en": "Asterion",
+      "name": "アステリオン（コメテスの子）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Asterion）",
+      "summary": "コメテスの子として乗員一覧に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kometes-2",
+      "en": "Cometes",
+      "name": "コメテス（アステリオンの父）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Cometes）",
+      "summary": "アピダノス川のほとりのアステリオンの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eilatus-3",
+      "en": "Eilatus",
+      "name": "エイラトス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Eilatus）",
+      "summary": "ラリサ出身の乗員ポリュペモスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-alkimede-4",
+      "en": "Alcimede",
+      "name": "アルキメデ（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Alcimede）",
+      "summary": "ピュラコスの娘、イアソンの母。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eritus-5",
+      "en": "Erytus",
+      "name": "エリュトス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Erytus）",
+      "summary": "ヘルメスの子でエキオンとともに航海に参加する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ethalides-6",
+      "en": "Aethalides",
+      "name": "アイタリデス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Aethalides）",
+      "summary": "ヘルメスとエウポレメイアの子で乗員の一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eupolemeia-7",
+      "en": "Eupolemeia",
+      "name": "エウポレメイア（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Eupolemeia）",
+      "summary": "ミュルミドンの娘でアイタリデスの母。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-antianeira-8",
+      "en": "Antianeira",
+      "name": "アンティアネイラ（メネテスの娘）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Antianeira）",
+      "summary": "ヘルメスとの間にエリュトスとエキオンをもうけたとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-menetes-9",
+      "en": "Menetes",
+      "name": "メネテス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Menetes）",
+      "summary": "アンティアネイラの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ktimenus-10",
+      "en": "Ctimenus",
+      "name": "クティメノス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Ctimenus）",
+      "summary": "乗員エウリュダマスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eribotes-11",
+      "en": "Eribotes",
+      "name": "エリボテス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Eribotes）",
+      "summary": "テレオンの子で乗員。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-teleon-12",
+      "en": "Teleon",
+      "name": "テレオン（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Teleon）",
+      "summary": "乗員エリボテスの父。またブテスの父としても登場するが同一性は未精査。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kanthus-13",
+      "en": "Canthus",
+      "name": "カントス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Canthus）",
+      "summary": "エウボイア出身の乗員。帰還しなかったとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-klitius-14",
+      "en": "Clytius",
+      "name": "クリュティオス（エウリュトスの子）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Clytius）",
+      "summary": "オイカリアの守護者。兄弟イピトスと航海に参加する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-falerus-15",
+      "en": "Phalerus",
+      "name": "パレロス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Phalerus）",
+      "summary": "アテナイ出身、アルコンの子として乗員に加わる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-flias-16",
+      "en": "Phlias",
+      "name": "プリアス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Phlias）",
+      "summary": "ディオニュソスの子として航海に参加する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-areius-17",
+      "en": "Areius",
+      "name": "アレイオス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Areius）",
+      "summary": "ビアスとペロの子。アルゴスから参加。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-leodokus-18",
+      "en": "Leodocus",
+      "name": "レオドコス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Leodocus）",
+      "summary": "ビアスとペロの子で乗員。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-hiperasius-19",
+      "en": "Hyperasius",
+      "name": "ヒュペラシオス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Hyperasius）",
+      "summary": "ペレネから参加するアステリオスとアンピオンの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pelles-20",
+      "en": "Pelles",
+      "name": "ペレス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Pelles）",
+      "summary": "ペレネの創建者とされ、乗員たちの祖父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-erginus-21",
+      "en": "Erginus",
+      "name": "エルギノス（ポセイドンの子）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Erginus）",
+      "summary": "ミレトスから航海に参加する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-palemonius-22",
+      "en": "Palaemonius",
+      "name": "パライモニオス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Palaemonius）",
+      "summary": "レルノスの子とされるが、ヘパイストスを実父とする乗員。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ornitus-23",
+      "en": "Ornytus",
+      "name": "オルニュトス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Ornytus）",
+      "summary": "ナウボロスの父、乗員イピトスの祖父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pelopeia-24",
+      "en": "Pelopeia",
+      "name": "ペロペイア（贈り物の伝承）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Pelopeia）",
+      "summary": "乗員に外套を贈った妹として述べられる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-sikinus-25",
+      "en": "Sicinus",
+      "name": "シキノス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Sicinus）",
+      "summary": "トアスと水のニンフ、オイノエの子。島の名祖。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-enete-26",
+      "en": "Aenete",
+      "name": "アイネテ（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Aenete）",
+      "summary": "エウソロスの娘、キュジコスの母。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eusorus-27",
+      "en": "Eusorus",
+      "name": "エウソロス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Eusorus）",
+      "summary": "アイネテの父でキュジコスの祖父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kleite-28",
+      "en": "Cleite",
+      "name": "クレイテ（キュジコスの妻）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Cleite）",
+      "summary": "ペルコテのメロプスの娘。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-telekles-29",
+      "en": "Telecles",
+      "name": "テレクレス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Telecles）",
+      "summary": "ドリオネスの戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-megabrontes-30",
+      "en": "Megabrontes",
+      "name": "メガブロンテス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Megabrontes）",
+      "summary": "ドリオネスの戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-sfodris-31",
+      "en": "Sphodris",
+      "name": "スポドリス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Sphodris）",
+      "summary": "ドリオネスの戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-gefirus-32",
+      "en": "Gephyrus",
+      "name": "ゲピュロス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Gephyrus）",
+      "summary": "ドリオネスの戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-basileus-33",
+      "en": "Basileus",
+      "name": "バシレウス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Basileus）",
+      "summary": "テラモンと対峙するドリオネスの人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-promeus-34",
+      "en": "Promeus",
+      "name": "プロメウス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Promeus）",
+      "summary": "ドリオネスの戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-megalossakes-35",
+      "en": "Megalossaces",
+      "name": "メガロッサケス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Megalossaces）",
+      "summary": "ディオスクロイとの戦闘に登場するドリオネスの人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-flogius-36",
+      "en": "Phlogius",
+      "name": "プロギオス（ドリオネス）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Phlogius）",
+      "summary": "ドリオネスの戦闘に登場する人物。同名のデイマコスの子との区別を要する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-itomeneus-37",
+      "en": "Itomeneus",
+      "name": "イトメネウス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Itomeneus）",
+      "summary": "ドリオネスの戦闘に登場し、土地の英雄崇拝に関わる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-artakeus-38",
+      "en": "Artaceus",
+      "name": "アルタケウス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Artaceus）",
+      "summary": "ドリオネスの指揮者。土地の英雄崇拝に関わる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-titias-39",
+      "en": "Titias",
+      "name": "ティティアス（ダクテュロス）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Titias）",
+      "summary": "イダの母神の配下として祈願を受ける。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-killenus-40",
+      "en": "Cyllenus",
+      "name": "キュレノス（ダクテュロス）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Cyllenus）",
+      "summary": "イダの母神の配下として祈願を受ける。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ankiale-41",
+      "en": "Anchiale",
+      "name": "アンキアレ（ニンフ）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Anchiale）",
+      "summary": "ディクテの洞窟でイダのダクテュロスを産んだとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-theiodamas-42",
+      "en": "Theiodamas",
+      "name": "テイオダマス（ヒュラスの父）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "loc": "第1巻（英訳 Theiodamas）",
+      "summary": "ドリュオペスの人物でヒュラスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-itimoneus-43",
+      "en": "Itymoneus",
+      "name": "イテュモネウス（ベブリュケス）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Itymoneus）",
+      "summary": "アミュコス側の戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-mimas-44",
+      "en": "Mimas",
+      "name": "ミマス（ベブリュケス）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Mimas）",
+      "summary": "アミュコス側の戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-oreides-45",
+      "en": "Oreides",
+      "name": "オレイデス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Oreides）",
+      "summary": "アミュコスの従者。タラオスとの戦闘に登場。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-dipsakus-46",
+      "en": "Dipsacus",
+      "name": "ディプサコス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Dipsacus）",
+      "summary": "プリクソスの航海中に客として迎えた人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-priolas-47",
+      "en": "Priolas",
+      "name": "プリオラス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Priolas）",
+      "summary": "ミュシア人に倒され、土地の哀歌に記念される。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-daskilus-48",
+      "en": "Dascylus",
+      "name": "ダスキュロス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Dascylus）",
+      "summary": "リュコスが回想する父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-astipalea-49",
+      "en": "Astypalaea",
+      "name": "アステュパライア（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Astypalaea）",
+      "summary": "ポセイドンとの間にアンカイオスをもうけたとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-deileon-50",
+      "en": "Deileon",
+      "name": "デイレオン（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "loc": "第2巻（英訳 Deileon）",
+      "summary": "デイマコスの子の一人。兄弟らと黒海沿岸に滞在していた。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-adrasteia-51",
+      "en": "Adrasteia",
+      "name": "アドラステイア（エロスの乳母）（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 3,
+      "loc": "第3巻（英訳 Adrasteia）",
+      "summary": "幼いエロスに美しい玩具を作った乳母として述べられる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-asterodeia-52",
+      "en": "Asterodeia",
+      "name": "アステロデイア（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 3,
+      "loc": "第3巻（英訳 Asterodeia）",
+      "summary": "コーカサスのニンフ。アイエテスとの間にアプシュルトスをもうけたとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eidiia-53",
+      "en": "Eidyia",
+      "name": "エイデュイア（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 3,
+      "loc": "第3巻（英訳 Eidyia）",
+      "summary": "オケアノスとテテュスの末娘でアイエテスの妻。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-makris-54",
+      "en": "Macris",
+      "name": "マクリス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Macris）",
+      "summary": "ドレパネの島名の由来に関わる伝承に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kafaurus-55",
+      "en": "Caphaurus",
+      "name": "カパウロス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Caphaurus）",
+      "summary": "リビアの牧人、アンピテミスの子。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-amfithemis-56",
+      "en": "Amphithemis",
+      "name": "アンピテミス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Amphithemis）",
+      "summary": "アポロンとアカカリスの子。ガラマスとも呼ばれる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-nasamon-57",
+      "en": "Nasamon",
+      "name": "ナサモン（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Nasamon）",
+      "summary": "アンピテミスとトリトン湖のニンフの子。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-akakallis-58",
+      "en": "Acacallis",
+      "name": "アカカリス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Acacallis）",
+      "summary": "ミノスの娘。リビアでアポロンの子を産んだとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-theras-59",
+      "en": "Theras",
+      "name": "テラス（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Theras）",
+      "summary": "アウテシオンの子。カリステ島に移住者を導いたとされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-autesion-60",
+      "en": "Autesion",
+      "name": "アウテシオン（アルゴナウティカ）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "loc": "第4巻（英訳 Autesion）",
+      "summary": "テラスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-antibrote-61",
+      "en": "Antibrote",
+      "name": "アンティブロテ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Antibrote）",
+      "summary": "ペンテシレイアに同行したアマゾンの一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-thermodosa-62",
+      "en": "Thermodosa",
+      "name": "テルモドサ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Thermodosa）",
+      "summary": "ペンテシレイアに同行したアマゾンの一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-persinus-63",
+      "en": "Persinous",
+      "name": "ペルシノオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Persinous）",
+      "summary": "ペンテシレイアの戦闘に登場するギリシャ側の戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-eilissus-64",
+      "en": "Eilissus",
+      "name": "エイリッソス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Eilissus）",
+      "summary": "ペンテシレイアの戦闘に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-antitheus-65",
+      "en": "Antitheus",
+      "name": "アンティテオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Antitheus）",
+      "summary": "ペンテシレイアの戦闘に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-hippalmus-66",
+      "en": "Hippalmus",
+      "name": "ヒッパルモス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Hippalmus）",
+      "summary": "ペンテシレイアの戦闘に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-elasippus-67",
+      "en": "Elasippus",
+      "name": "エラシッポス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Elasippus）",
+      "summary": "ペンテシレイアの戦闘に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-derine-68",
+      "en": "Derinoe",
+      "name": "デリノエ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Derinoe）",
+      "summary": "ペンテシレイア側のアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-klonie-69",
+      "en": "Clonie",
+      "name": "クロニエ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Clonie）",
+      "summary": "ペンテシレイア側のアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-menippus-70",
+      "en": "Menippus",
+      "name": "メニッポス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Menippus）",
+      "summary": "ピュラケからプロテシラオスに従って来た戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-bremusa-71",
+      "en": "Bremusa",
+      "name": "ブレムサ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Bremusa）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-evandre-72",
+      "en": "Evandre",
+      "name": "エウアンドレ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Evandre）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-derimakeia-73",
+      "en": "Derimacheia",
+      "name": "デリマケイア（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Derimacheia）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kabeirus-74",
+      "en": "Cabeirus",
+      "name": "カベイロス（セストス）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Cabeirus）",
+      "summary": "セストスからトロイア戦争に参加した戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-evenor-75",
+      "en": "Evenor",
+      "name": "エウエノル（ドゥリキオンの戦士）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Evenor）",
+      "summary": "ドゥリキオンからギリシャ軍に参加した戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-dreseus-76",
+      "en": "Dresaeus",
+      "name": "ドレサイオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Dresaeus）",
+      "summary": "テイオダマスとニンフのネアイラの子。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-meneptolemus-77",
+      "en": "Meneptolemus",
+      "name": "メネプトレモス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Meneptolemus）",
+      "summary": "アンティマコスの娘ティシポネの夫。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-tisifone-78",
+      "en": "Tisiphone",
+      "name": "ティシポネ（トロイアの女性）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Tisiphone）",
+      "summary": "アンティマコスの娘、メネプトレモスの妻。女性たちに戦うよう呼びかける。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-enieus-79",
+      "en": "Enyeus",
+      "name": "エニュエウス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Enyeus）",
+      "summary": "トロイア側の戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-antandre-80",
+      "en": "Antandre",
+      "name": "アンタンドレ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Antandre）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-polemusa-81",
+      "en": "Polemusa",
+      "name": "ポレムサ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Polemusa）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-harmothe-82",
+      "en": "Harmothoe",
+      "name": "ハルモトエ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 1,
+      "loc": "第1巻（英訳 Harmothoe）",
+      "summary": "ペンテシレイアに同行したアマゾン。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-thalius-83",
+      "en": "Thalius",
+      "name": "タリオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Thalius）",
+      "summary": "メムノンの戦いの場面でアキレウスと対峙する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-feron-84",
+      "en": "Pheron",
+      "name": "ペロン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Pheron）",
+      "summary": "メムノンの戦いに登場するギリシャ側の戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ereuthus-85",
+      "en": "Ereuthus",
+      "name": "エレウトス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Ereuthus）",
+      "summary": "トリュオンからネストルに従った戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pirrhasus-86",
+      "en": "Pyrrhasus",
+      "name": "ピュラソス（エチオピア勢の父）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Pyrrhasus）",
+      "summary": "メムノンの戦友の父として記される。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-polimnius-87",
+      "en": "Polymnius",
+      "name": "ポリュムニオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Polymnius）",
+      "summary": "メゲスの子として戦闘場面に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-nikius-88",
+      "en": "Nychius",
+      "name": "ニュキオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Nychius）",
+      "summary": "メムノンの戦いでトロイア側の戦士とともに登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-meneklus-89",
+      "en": "Meneclus",
+      "name": "メネクロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Meneclus）",
+      "summary": "メムノンの戦いで戦闘に登場する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-klidon-90",
+      "en": "Clydon",
+      "name": "クリュドン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Clydon）",
+      "summary": "メムノンの戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-alexippus-91",
+      "en": "Alexippus",
+      "name": "アレクシッポス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 2,
+      "loc": "第2巻（英訳 Alexippus）",
+      "summary": "メムノンの戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-orithaon-92",
+      "en": "Orythaon",
+      "name": "オリュタオン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Orythaon）",
+      "summary": "ヘクトルの戦友とされる戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-maion-93",
+      "en": "Maion",
+      "name": "マイオン（アゲラオスの父）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Maion）",
+      "summary": "アゲラオスの父として記される。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-okithus-94",
+      "en": "Ocythous",
+      "name": "オキュトオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Ocythous）",
+      "summary": "アキレウスの遺体をめぐる戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-agestratus-95",
+      "en": "Agestratus",
+      "name": "アゲストラトス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Agestratus）",
+      "summary": "アキレウスの遺体をめぐる戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-aganippus-96",
+      "en": "Aganippus",
+      "name": "アガニッポス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Aganippus）",
+      "summary": "アキレウスの遺体をめぐる戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-zorus-97",
+      "en": "Zorus",
+      "name": "ゾロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Zorus）",
+      "summary": "アキレウスの遺体をめぐる戦いに登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pegasis-98",
+      "en": "Pegasis",
+      "name": "ペガシス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Pegasis）",
+      "summary": "アテュムニオスの母でグラニコス川のほとりのニンフ。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-orestius-99",
+      "en": "Orestius",
+      "name": "オレスティオス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Orestius）",
+      "summary": "イダ山の麓に住んだプロテウスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-panakeia-100",
+      "en": "Panaceia",
+      "name": "パナケイア（プロテウスの母）（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Panaceia）",
+      "summary": "戦士プロテウスの母として語られる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-megakles-101",
+      "en": "Megacles",
+      "name": "メガクレス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 3,
+      "loc": "第3巻（英訳 Megacles）",
+      "summary": "オデュッセウスと対峙したアルコンの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-agamestor-102",
+      "en": "Agamestor",
+      "name": "アガメストル（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Agamestor）",
+      "summary": "クレイトスの父として記される。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-lassus-103",
+      "en": "Lassus",
+      "name": "ラッソス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Lassus）",
+      "summary": "プロノエの子。ニュンパイオス川の洞窟の伝承に関わる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ethikus-104",
+      "en": "Aethicus",
+      "name": "アイティコス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Aethicus）",
+      "summary": "アガメムノンとの戦闘場面に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-laofoon-105",
+      "en": "Laophoon",
+      "name": "ラオポオン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Laophoon）",
+      "summary": "パイオンとクレオメデの子。アステロパイオスとともに来た戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kleomede-106",
+      "en": "Cleomede",
+      "name": "クレオメデ（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Cleomede）",
+      "summary": "アクシオス川のほとりでラオポオンを産んだ母。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-alkimedes-107",
+      "en": "Alcimedes",
+      "name": "アルキメデス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Alcimedes）",
+      "summary": "小アイアスの戦友として登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-nesus-108",
+      "en": "Nesus",
+      "name": "ネソス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Nesus）",
+      "summary": "エウリュピュロスの戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kromion-109",
+      "en": "Chromion",
+      "name": "クロミオン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 6,
+      "loc": "第6巻（英訳 Chromion）",
+      "summary": "エウリュピュロスの戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-alexinomus-110",
+      "en": "Alexinomus",
+      "name": "アレクシノモス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Alexinomus）",
+      "summary": "カウノスの人物。メラネウスとアルキダマスの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-menes-111",
+      "en": "Menes",
+      "name": "メネス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Menes）",
+      "summary": "カッサンドロスとクレウサの子。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kassandrus-112",
+      "en": "Cassandrus",
+      "name": "カッサンドロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Cassandrus）",
+      "summary": "メネスの父で王とされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-aristolokus-113",
+      "en": "Aristolochus",
+      "name": "アリストロコス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Aristolochus）",
+      "summary": "アイネイアスとの戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-stratus-114",
+      "en": "Stratus",
+      "name": "ストラトス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Stratus）",
+      "summary": "トラキア出身の戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-klemus-115",
+      "en": "Chlemus",
+      "name": "クレモス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Chlemus）",
+      "summary": "ペイセノルの子、グラウコスの戦友。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-harpalus-116",
+      "en": "Harpalus",
+      "name": "ハルパロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Harpalus）",
+      "summary": "オデュッセウスの戦友。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-meilanion-117",
+      "en": "Meilanion",
+      "name": "メイラニオン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Meilanion）",
+      "summary": "エリュラオスとクレイテの子。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kestrus-118",
+      "en": "Cestrus",
+      "name": "ケストロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Cestrus）",
+      "summary": "ネオプトレモスの戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-likon-119",
+      "en": "Lycon",
+      "name": "リュコン（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Lycon）",
+      "summary": "デイポボスとの戦闘場面に登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-filodamas-120",
+      "en": "Phylodamas",
+      "name": "ピュロダマス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 8,
+      "loc": "第8巻（英訳 Phylodamas）",
+      "summary": "ポリテスの友として登場する戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-amides-121",
+      "en": "Amides",
+      "name": "アミデス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 9,
+      "loc": "第9巻（英訳 Amides）",
+      "summary": "騎馬の戦士として戦闘場面に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-arizelus-122",
+      "en": "Arizelus",
+      "name": "アリゼロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 10,
+      "loc": "第10巻（英訳 Arizelus）",
+      "summary": "ボイオティア出身のハルパリオンの父。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kebrus-123",
+      "en": "Cebrus",
+      "name": "ケブロス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 10,
+      "loc": "第10巻（英訳 Cebrus）",
+      "summary": "ネオプトレモスの戦闘場面で列挙される戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pasitheus-124",
+      "en": "Pasitheus",
+      "name": "パシテウス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 10,
+      "loc": "第10巻（英訳 Pasitheus）",
+      "summary": "ネオプトレモスの戦闘場面で列挙される戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-galenus-125",
+      "en": "Galenus",
+      "name": "ガレノス（トロイア戦記）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-quintus-way",
+      "book": 10,
+      "loc": "第10巻（英訳 Galenus）",
+      "summary": "ガルガロス付近に住んだとされるトロイア側の戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-pirrhikus-126",
+      "en": "Pyrrhichos",
+      "name": "ピュリコス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.35–42",
+      "summary": "レアがディオニュソス軍の招集を命じた踊り手。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-foinix-127",
+      "en": "Phoinix",
+      "name": "ポイニクス（ヒュメナイオスの後見人）（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.83–121",
+      "summary": "ヒュメナイオスの後見役としてボイオティア勢に同行する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-korimbus-128",
+      "en": "Corymbos",
+      "name": "コリュンボス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "ミュスティスの子と記される。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-primneus-129",
+      "en": "Prymneus",
+      "name": "プリュムネウス（コリュバス）（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "エウボイアから来たコリュバスの一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-damneus-130",
+      "en": "Damneus",
+      "name": "ダムネウス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "エウボイアから参加するコリュバスの一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-okithous-131",
+      "en": "Ocythoös",
+      "name": "オキュトオス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "エウボイアのコリュバスの一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-melisseus-132",
+      "en": "Melisseus",
+      "name": "メリッセウス（ソコスの子）（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "父ソコスに追放された兄弟の一人として遠征に参加する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-idaius-133",
+      "en": "Idaios",
+      "name": "イダイオス（ソコスの子）（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "メリッセウスとともに参加するコリュバス。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kombe-134",
+      "en": "Combe",
+      "name": "コンベ（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.135–170",
+      "summary": "エウボイアの七人の子の母とされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-sifnus-135",
+      "en": "Siphnos",
+      "name": "シプノス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.171–200",
+      "summary": "エレクテウスとともにアテナイ勢を指揮する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-akates-136",
+      "en": "Achates",
+      "name": "アカテス（シチリア勢）（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.309–330",
+      "summary": "シチリアの一団を率いて参加する人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-ogigrus-137",
+      "en": "Ogygros",
+      "name": "オギュグロス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.411–431",
+      "summary": "ディオニュソスの軍に参加する巨体の戦士。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-litrus-138",
+      "en": "Litros",
+      "name": "リトロス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.432–463",
+      "summary": "キプロス勢の指揮者の一人。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-lapethus-139",
+      "en": "Lapethos",
+      "name": "ラペトス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.432–463",
+      "summary": "キプロス勢の指揮者。都市ラペトスの名祖とされる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-stabius-140",
+      "en": "Stabios",
+      "name": "スタビオス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.498–510",
+      "summary": "リュディアの部隊を率いる人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-stamnus-141",
+      "en": "Stamnos",
+      "name": "スタムノス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.498–510",
+      "summary": "スタビオスとともに部隊を率いる人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-priasus-142",
+      "en": "Priasos",
+      "name": "プリアソス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.511–545",
+      "summary": "フリュギアの洪水から逃れ、のち帰郷した指揮者。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-brombius-143",
+      "en": "Brombios",
+      "name": "ブロンビオス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "loc": "13.511–545",
+      "summary": "プリアソスの父。洪水を免れたと語られる。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-palthanor-144",
+      "en": "Palthanor",
+      "name": "パルタノル（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-26",
+      "book": 26,
+      "loc": "26.0–100",
+      "summary": "インド勢の招集場面に登場するザビオイの人物。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-didnasus-145",
+      "en": "Didnasos",
+      "name": "ディドナソス（ディオニュソス譚）",
+      "type": "神話上の人物",
+      "source": "src-gr-v46-nonnus-26",
+      "book": 26,
+      "loc": "26.0–100",
+      "summary": "モッレウスの老父として軍勢の招集に登場する。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-kleitus-146",
+      "en": "Cleitus",
+      "name": "クレイトス（マンティオスの子）（オデュッセイア）",
+      "type": "神話上の人物",
+      "source": "src-gr-v45-odyssey-tei",
+      "book": 15,
+      "loc": "15.222（TEI card開始行）",
+      "summary": "マンティオスの子で暁の女神に連れ去られたとされる。第15歌の系譜。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-mulius-147",
+      "en": "Mulius",
+      "name": "ムリオス（ドゥリキオンの伝令）（オデュッセイア）",
+      "type": "神話上の人物",
+      "source": "src-gr-v45-odyssey-tei",
+      "book": 18,
+      "loc": "18.394（TEI card開始行）",
+      "summary": "アンピノモスの従者でドゥリキオンから来た伝令。 日本語表記は暫定。"
+    },
+    {
+      "id": "gr-v46-damastor-148",
+      "en": "Damastor",
+      "name": "ダマストル（アゲラオスの父）（オデュッセイア）",
+      "type": "神話上の人物",
+      "source": "src-gr-v45-odyssey-tei",
+      "book": 20,
+      "loc": "20.299（TEI card開始行）",
+      "summary": "求婚者アゲラオスの父。 日本語表記は暫定。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gr-v46-asterion-1",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Asterion）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kometes-2",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Cometes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eilatus-3",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Eilatus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-alkimede-4",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Alcimede）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eritus-5",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Erytus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ethalides-6",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Aethalides）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eupolemeia-7",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Eupolemeia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-antianeira-8",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Antianeira）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-menetes-9",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Menetes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ktimenus-10",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Ctimenus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eribotes-11",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Eribotes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-teleon-12",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Teleon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kanthus-13",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Canthus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-klitius-14",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Clytius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-falerus-15",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Phalerus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-flias-16",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Phlias）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-areius-17",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Areius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-leodokus-18",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Leodocus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-hiperasius-19",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Hyperasius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pelles-20",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Pelles）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-erginus-21",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Erginus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-palemonius-22",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Palaemonius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ornitus-23",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Ornytus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pelopeia-24",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Pelopeia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-sikinus-25",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Sicinus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-enete-26",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Aenete）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eusorus-27",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Eusorus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kleite-28",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Cleite）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-telekles-29",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Telecles）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-megabrontes-30",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Megabrontes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-sfodris-31",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Sphodris）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-gefirus-32",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Gephyrus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-basileus-33",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Basileus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-promeus-34",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Promeus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-megalossakes-35",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Megalossaces）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-flogius-36",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Phlogius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-itomeneus-37",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Itomeneus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-artakeus-38",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Artaceus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-titias-39",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Titias）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-killenus-40",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Cyllenus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ankiale-41",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Anchiale）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-theiodamas-42",
+      "to": "gr-v27-argon-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第1巻（英訳 Theiodamas）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-itimoneus-43",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Itymoneus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-mimas-44",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Mimas）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-oreides-45",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Oreides）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-dipsakus-46",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Dipsacus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-priolas-47",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Priolas）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-daskilus-48",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Dascylus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-astipalea-49",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Astypalaea）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-deileon-50",
+      "to": "gr-v27-argon-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第2巻（英訳 Deileon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-adrasteia-51",
+      "to": "gr-v27-argon-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第3巻（英訳 Adrasteia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-asterodeia-52",
+      "to": "gr-v27-argon-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第3巻（英訳 Asterodeia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eidiia-53",
+      "to": "gr-v27-argon-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第3巻（英訳 Eidyia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-makris-54",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Macris）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kafaurus-55",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Caphaurus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-amfithemis-56",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Amphithemis）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-nasamon-57",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Nasamon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-akakallis-58",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Acacallis）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-theras-59",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Theras）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-autesion-60",
+      "to": "gr-v27-argon-4",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-argon-seaton",
+          "loc": "第4巻（英訳 Autesion）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-antibrote-61",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Antibrote）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-thermodosa-62",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Thermodosa）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-persinus-63",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Persinous）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-eilissus-64",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Eilissus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-antitheus-65",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Antitheus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-hippalmus-66",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Hippalmus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-elasippus-67",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Elasippus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-derine-68",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Derinoe）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-klonie-69",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Clonie）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-menippus-70",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Menippus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-bremusa-71",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Bremusa）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-evandre-72",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Evandre）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-derimakeia-73",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Derimacheia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kabeirus-74",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Cabeirus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-evenor-75",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Evenor）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-dreseus-76",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Dresaeus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-meneptolemus-77",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Meneptolemus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-tisifone-78",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Tisiphone）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-enieus-79",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Enyeus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-antandre-80",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Antandre）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-polemusa-81",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Polemusa）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-harmothe-82",
+      "to": "gr-v27-post-1",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第1巻（英訳 Harmothoe）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-thalius-83",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Thalius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-feron-84",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Pheron）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ereuthus-85",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Ereuthus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pirrhasus-86",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Pyrrhasus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-polimnius-87",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Polymnius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-nikius-88",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Nychius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-meneklus-89",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Meneclus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-klidon-90",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Clydon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-alexippus-91",
+      "to": "gr-v27-post-2",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第2巻（英訳 Alexippus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-orithaon-92",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Orythaon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-maion-93",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Maion）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-okithus-94",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Ocythous）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-agestratus-95",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Agestratus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-aganippus-96",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Aganippus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-zorus-97",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Zorus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pegasis-98",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Pegasis）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-orestius-99",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Orestius）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-panakeia-100",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Panaceia）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-megakles-101",
+      "to": "gr-v27-post-3",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第3巻（英訳 Megacles）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-agamestor-102",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Agamestor）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-lassus-103",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Lassus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ethikus-104",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Aethicus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-laofoon-105",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Laophoon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kleomede-106",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Cleomede）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-alkimedes-107",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Alcimedes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-nesus-108",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Nesus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kromion-109",
+      "to": "gr-v27-post-6",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第6巻（英訳 Chromion）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-alexinomus-110",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Alexinomus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-menes-111",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Menes）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kassandrus-112",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Cassandrus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-aristolokus-113",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Aristolochus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-stratus-114",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Stratus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-klemus-115",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Chlemus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-harpalus-116",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Harpalus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-meilanion-117",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Meilanion）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kestrus-118",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Cestrus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-likon-119",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Lycon）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-filodamas-120",
+      "to": "gr-v27-post-8",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第8巻（英訳 Phylodamas）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-amides-121",
+      "to": "gr-v27-post-9",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第9巻（英訳 Amides）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-arizelus-122",
+      "to": "gr-v27-post-10",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第10巻（英訳 Arizelus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kebrus-123",
+      "to": "gr-v27-post-10",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第10巻（英訳 Cebrus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pasitheus-124",
+      "to": "gr-v27-post-10",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第10巻（英訳 Pasitheus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-galenus-125",
+      "to": "gr-v27-post-10",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-quintus-way",
+          "loc": "第10巻（英訳 Galenus）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-pirrhikus-126",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.35–42"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-foinix-127",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.83–121"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-korimbus-128",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-primneus-129",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-damneus-130",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-okithous-131",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-melisseus-132",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-idaius-133",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kombe-134",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.135–170"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-sifnus-135",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.171–200"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-akates-136",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.309–330"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-ogigrus-137",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.411–431"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-litrus-138",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.432–463"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-lapethus-139",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.432–463"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-stabius-140",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.498–510"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-stamnus-141",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.498–510"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-priasus-142",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.511–545"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-brombius-143",
+      "to": "gr-v28-nonnus-13",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-13",
+          "loc": "13.511–545"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-palthanor-144",
+      "to": "gr-v28-nonnus-26",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-26",
+          "loc": "26.0–100"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-didnasus-145",
+      "to": "gr-v28-nonnus-26",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v46-nonnus-26",
+          "loc": "26.0–100"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-kleitus-146",
+      "to": "gr-v25-o15",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v45-odyssey-tei",
+          "loc": "15.222（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-mulius-147",
+      "to": "gr-v25-o18",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v45-odyssey-tei",
+          "loc": "18.394（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v46-damastor-148",
+      "to": "gr-v25-o20",
+      "kind": "登場する巻",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v45-odyssey-tei",
+          "loc": "20.299（TEI card開始行）"
+        }
+      ]
+    }
+  ],
+  "families": [
+    [
+      "gr-v46-kometes-2",
+      "gr-v46-asterion-1",
+      "src-gr-v46-argon-seaton",
+      "第1巻（英訳 Asterion）"
+    ],
+    [
+      "gr-v46-menetes-9",
+      "gr-v46-antianeira-8",
+      "src-gr-v46-argon-seaton",
+      "第1巻（英訳 Antianeira）"
+    ],
+    [
+      "gr-v46-eupolemeia-7",
+      "gr-v46-ethalides-6",
+      "src-gr-v46-argon-seaton",
+      "第1巻（英訳 Aethalides）"
+    ],
+    [
+      "gr-v46-teleon-12",
+      "gr-v46-eribotes-11",
+      "src-gr-v46-argon-seaton",
+      "第1巻（英訳 Eribotes）"
+    ],
+    [
+      "gr-v46-eusorus-27",
+      "gr-v46-enete-26",
+      "src-gr-v46-argon-seaton",
+      "第1巻（英訳 Aenete）"
+    ],
+    [
+      "gr-v46-amfithemis-56",
+      "gr-v46-nasamon-57",
+      "src-gr-v46-argon-seaton",
+      "第4巻（英訳 Nasamon）"
+    ],
+    [
+      "gr-v46-amfithemis-56",
+      "gr-v46-kafaurus-55",
+      "src-gr-v46-argon-seaton",
+      "第4巻（英訳 Caphaurus）"
+    ],
+    [
+      "gr-v46-autesion-60",
+      "gr-v46-theras-59",
+      "src-gr-v46-argon-seaton",
+      "第4巻（英訳 Theras）"
+    ],
+    [
+      "gr-v46-kleomede-106",
+      "gr-v46-laofoon-105",
+      "src-gr-v46-quintus-way",
+      "第6巻（英訳 Laophoon）"
+    ],
+    [
+      "gr-v46-kassandrus-112",
+      "gr-v46-menes-111",
+      "src-gr-v46-quintus-way",
+      "第8巻（英訳 Menes）"
+    ],
+    [
+      "gr-v46-brombius-143",
+      "gr-v46-priasus-142",
+      "src-gr-v46-nonnus-13",
+      "13.511–545"
+    ]
+  ],
+  "audit": [
+    {
+      "id": "gr-v45-imbrius-1",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kteatus-2",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-stikius-3",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.195（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-othrioneus-4",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.361（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-esietes-5",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.424（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-deipirus-6",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.455（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kaletor-7",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.526（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-adamas-8",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.560（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-harpalion-9",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.640（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-feidas-10",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.673（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-arafion-11",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.673（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-drakius-12",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.673（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eriopis-13",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.673（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-polidamas-14",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.754（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-panthus-15",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.754（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ortheus-16",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.788（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-polifetes-17",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.788（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-hippotion-18",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "13.788（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-satnius-19",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.440（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-prothenor-20",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.440（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-arkelokus-21",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.440（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ilioneus-22",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.475（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-alegenor-23",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.475（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-hirtius-24",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.506（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-girtius-25",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.506（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-falkes-26",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.506（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-hiperenor-27",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "14.506（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-sfelus-28",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.312（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-deiokus-29",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.312（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-mastor-30",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.405（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kleitus-31",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.442（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-peisenor-32",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.442（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-protiaon-33",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.442（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-otus-34",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.514（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kresmus-35",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.514（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-hiketaon-36",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.514（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kopreus-37",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "15.592（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eudorus-38",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-filas-39",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ekekles-40",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-memalus-41",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-alkimedon-42",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-lerkes-43",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.155（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-amfiklus-44",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.306（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-araisodarus-45",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.306（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kleobulus-46",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.306（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-erimas-47",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.306（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-pronus-48",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-thestor-49",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-erilaus-50",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-epaltes-51",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-damastor-52",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-piris-53",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ifeus-54",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-polimelus-55",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-argeas-56",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.394（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-thrasimelus-57",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.439（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-agakles-58",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-epeigeus-59",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ithemenes-60",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-bathikles-61",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-kalkon-62",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-laogonus-63",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-onetor-64",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.569（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ekeklus-65",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-perimus-66",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-megas-67",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-epistor-68",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-elasus-69",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-mulius-70",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-pilartes-71",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "16.659（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-euforbus-72",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.44（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-mentes-73",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.44（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-epitus-74",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.319（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-leokritus-75",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.319（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-arisbas-76",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.319（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-podes-77",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.567（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-alektrion-78",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "17.597（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ifition-79",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "20.373（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-otrinteus-80",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "20.373（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-peires-81",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "20.455（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-rhigmus-82",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "20.455（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-altes-83",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.64（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-akessamenus-84",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.136（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-thersilokus-85",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.200（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-astipilus-86",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.200（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-mnesus-87",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.200（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ofelestes-88",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "21.200（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-amfidamus-89",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "23.54（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-nosmon-90",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "23.586（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-klitomedes-91",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "23.624（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-dius-92",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "24.228（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-alkimus-93",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "24.552（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-thoosa-94",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "1.44（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-femius-95",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "1.125（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eupeithes-96",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "1.365（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eurinomus-97",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "2.1（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-halitherses-98",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "2.129（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-euenor-99",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "2.224（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-nemon-100",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "2.361（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-fronius-101",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "2.361（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-frontis-102",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "3.276（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-stratius-103",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "3.404（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eteoneus-104",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.1（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-bethus-105",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.1（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-alkandre-106",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.100（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-antiklus-107",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.265（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-filomeleides-108",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.315（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-dolius-109",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.715（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-arkeisius-110",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "16.90（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ifthime-111",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "4.795（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eurimedusa-112",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "7.1（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ekeneus-113",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "7.152（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-pontonus-114",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "7.152（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eretmeus-115",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ponteus-116",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-proreus-117",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-thoon-118",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-anabesineus-119",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-amfialus-120",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-polineus-121",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-klitoneus-122",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.83（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-elatreus-123",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "8.121（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-telemus-124",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "9.500（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-eurimus-125",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "9.500（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-mesaulius-126",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "14.446（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ktimene-127",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "15.340（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ktesius-128",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "15.380（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-aribas-129",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "15.415（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-aretias-130",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "16.393（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-melantheus-131",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "17.204（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-itilus-132",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "19.499（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-filetius-133",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "20.183（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-ktesippus-134",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "20.299（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-leiodes-135",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "21.118（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-demoptolemus-136",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "22.210（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-euriades-137",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "22.255（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-terpes-138",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "22.330（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    },
+    {
+      "id": "gr-v45-melaneus-139",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "24.85（TEI card開始行）",
+      "status": "英訳人名・card所在再照合（記述・同一性は別途精査）"
+    }
+  ],
+  "review": [
+    {
+      "en": "Oria",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Pyrippe",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Hippolyte",
+      "source": "src-gr-v34b-al",
+      "loc": "第34話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Deino",
+      "source": "src-gr-v34b-al",
+      "loc": "第22話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Teleus",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Aero",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第20話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Elentes",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Mophius",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Themoises",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Teschinoeno",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Clitenneste",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Leucippe",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Eurypyle",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "status": "継続保留",
+      "target": null,
+      "note": "当該原典・原語の個別再照合未完"
+    },
+    {
+      "en": "Cleitus",
+      "name": "クレイトス（マンティオスの子）（オデュッセイア）",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "15.222",
+      "reason": "名称・異綴りの既存候補",
+      "ids": [
+        "gr-v45-kleitus-31"
+      ],
+      "target": "gr-v46-kleitus-146",
+      "status": "別文脈の新規登録",
+      "note": "前版候補のイリアス側の役割・親族と、今回オデュッセイアの異なる役割・親族を照合し別文脈として登録。"
+    },
+    {
+      "en": "Mulius",
+      "name": "ムリオス（ドゥリキオンの伝令）（オデュッセイア）",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "18.394",
+      "reason": "名称・異綴りの既存候補",
+      "ids": [
+        "gr-v45-mulius-70"
+      ],
+      "target": "gr-v46-mulius-147",
+      "status": "別文脈の新規登録",
+      "note": "前版候補のイリアス側の役割・親族と、今回オデュッセイアの異なる役割・親族を照合し別文脈として登録。"
+    },
+    {
+      "en": "Damastor",
+      "name": "ダマストル（アゲラオスの父）（オデュッセイア）",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "20.299",
+      "reason": "名称・異綴りの既存候補",
+      "ids": [
+        "gr-v45-damastor-52"
+      ],
+      "target": "gr-v46-damastor-148",
+      "status": "別文脈の新規登録",
+      "note": "前版候補のイリアス側の役割・親族と、今回オデュッセイアの異なる役割・親族を照合し別文脈として登録。"
+    },
+    {
+      "en": "Leiocritus",
+      "name": "レイオクリトス",
+      "source": "src-gr-v45-odyssey-tei",
+      "loc": "22.292",
+      "reason": "Leocritusとの同一性・表記揺れ確認待ち",
+      "target": null,
+      "status": "継続保留",
+      "note": "第2歌 Leocritus son of Euenor と第22歌 Leiocritus son of Evenor。綴りの差を記録し独立登録を保留。"
+    }
+  ],
+  "withheld": [
+    {
+      "en": "Menoetes",
+      "name": "メノイテス（プリアモスの伝令）（トロイア戦記）",
+      "source": "src-gr-v46-quintus-way",
+      "loc": 9,
+      "reason": "既存名・異綴り候補",
+      "ids": [
+        "gr-v46-menetes-9"
+      ]
+    },
+    {
+      "en": "Socos",
+      "name": "ソコス（ディオニュソス譚）",
+      "source": "src-gr-v46-nonnus-13",
+      "loc": "13.135–170",
+      "reason": "既存名・異綴り候補",
+      "ids": [
+        "gr-v44-socus-71"
+      ]
+    }
+  ],
+  "localNotes": [
+    {
+      "en": "Sicinus",
+      "name": "シキノス島の名祖",
+      "summary": "シキノスをトアスと水の精霊の子とし島名の由来に結びつける。",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "ids": [
+        "gr-v46-sikinus-25"
+      ]
+    },
+    {
+      "en": "Artaceus",
+      "name": "ドリオネスの英雄祭祀",
+      "summary": "戦闘で倒れたドリオネスの人物たちを土地の人々が英雄として祭るという記述。",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "ids": [
+        "gr-v46-artakeus-38"
+      ]
+    },
+    {
+      "en": "Titias",
+      "name": "イダのダクテュロスへの祈願",
+      "summary": "母神とティティアス、キュレノスへの祈願が航海の安全を願う祭祀に組み込まれる。",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 1,
+      "ids": [
+        "gr-v46-titias-39"
+      ]
+    },
+    {
+      "en": "Priolas",
+      "name": "プリオラスを悼む地方の哀歌",
+      "summary": "ミュシア人による死を悼む地方の歌の由来を述べる。",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 2,
+      "ids": [
+        "gr-v46-priolas-47"
+      ]
+    },
+    {
+      "en": "Theras",
+      "name": "カリステ島への移住伝承",
+      "summary": "エウペモスの子孫の移住を経てテラスがカリステ島に導いたという伝承。",
+      "source": "src-gr-v46-argon-seaton",
+      "book": 4,
+      "ids": [
+        "gr-v46-theras-59"
+      ]
+    },
+    {
+      "en": "Lapethos",
+      "name": "ラペトスの都市名由来",
+      "summary": "遠征に参加した指揮者の名を都市に残したとする伝承。",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "ids": [
+        "gr-v46-lapethus-139"
+      ]
+    },
+    {
+      "en": "Priasos",
+      "name": "フリュギア洪水とプリアソスの移住",
+      "summary": "洪水による移住と帰郷の伝承。",
+      "source": "src-gr-v46-nonnus-13",
+      "book": 13,
+      "ids": [
+        "gr-v46-priasus-142"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "source": "src-gr-v46-argon-seaton",
+      "books": 4,
+      "selected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "note": "全4巻英訳取得。選定人物の巻・所在確認。行番号未校合。"
+    },
+    {
+      "source": "src-gr-v46-quintus-way",
+      "books": 14,
+      "selected": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        9,
+        10
+      ],
+      "note": "全14巻英訳取得。選定人物の巻・所在確認。行番号未校合。"
+    },
+    {
+      "source": "src-gr-v46-nonnus-grc",
+      "books": 48,
+      "selected": [],
+      "note": "Greek TEI本文取得のみ。原語の個別校合未完。"
+    },
+    {
+      "source": "src-gr-v46-argon-grc",
+      "books": 4,
+      "selected": [],
+      "note": "Greek TEI本文取得のみ。原語の個別校合未完。"
+    },
+    {
+      "source": "src-gr-v46-nonnus-13",
+      "books": 1,
+      "selected": [
+        13
+      ],
+      "note": "英訳第13巻の選定行区分を参照。"
+    },
+    {
+      "source": "src-gr-v46-nonnus-26",
+      "books": 1,
+      "selected": [
+        26
+      ],
+      "note": "英訳26.0–100を参照。"
+    }
+  ]
+}
