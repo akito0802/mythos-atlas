@@ -1,0 +1,2871 @@
+{
+  "scope": "160項目の部分実装。コノンのフォティオス要約、パライパトスの未収録8章、散逸叙事詩の選定証言・引用。索引追加なし。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v41-conon",
+      "title": "コノン『物語集』フォティオスによる要約",
+      "publisher": "Brady Kiesling / ToposText",
+      "url": "https://topostext.org/work/489",
+      "locator": "Bibliotheca cod.186、選定話",
+      "note": "フォティオスによる要約の英訳。コノンの原著全文ではない。"
+    },
+    {
+      "id": "src-gr-v41-epic-testimonia",
+      "title": "古代叙事詩断片集（テーバイス・オイディポデイアほか）",
+      "publisher": "H. G. Evelyn-White (1914) / Sacred Texts",
+      "url": "https://original.sacred-texts.com/cla/homer/epiccyc.htm",
+      "locator": "作品別断片番号（1914年版）",
+      "note": "引用・証言・梗概を区別。断片番号は版により異なる。既存叙事詩群資料の補助参照先。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v41-aigialos-1",
+      "en": "Aigialos",
+      "name": "アイギアロス（カウノスとプロノエの子）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v41-conon",
+      "loc": "第2話",
+      "summary": "父の名を都市に付けた王。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-phaiax-2",
+      "en": "Phaiax",
+      "name": "パイアクス（スケリアの王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v41-conon",
+      "loc": "第3話",
+      "summary": "アルキノオスとロクロスの父とされる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-lokros-3",
+      "en": "Lokros",
+      "name": "ロクロス（パイアクスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第3話",
+      "summary": "イタリアのロクロイの名祖とする伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-laurine-4",
+      "en": "Laurine",
+      "name": "ラウリネ（ラティヌスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第3話",
+      "summary": "ロクロスの妻とされる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-brangas-5",
+      "en": "Brangas",
+      "name": "ブランガス",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第4話",
+      "summary": "ストリュモンの子。オリュントスの名を都市に残す。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-olynthos-6",
+      "en": "Olynthos",
+      "name": "オリュントス（ストリュモンの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第4話",
+      "summary": "都市の名祖。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-reginos-7",
+      "en": "Reginos",
+      "name": "レギノス（竪琴奏者）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第5話",
+      "summary": "エウノモスの競演相手。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-eunomos-8",
+      "en": "Eunomos",
+      "name": "エウノモス（竪琴奏者）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第5話",
+      "summary": "セミの助けを得たとする音楽伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-kleoboia-9",
+      "en": "Kleoboia",
+      "name": "クレオボイア（ピロニスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第7話",
+      "summary": "ピロニスの母とする系譜。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-theonoe-10",
+      "en": "Theonoe",
+      "name": "テオノエ（プロテウスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第8話",
+      "summary": "カノボスへの恋の伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-kanobos-11",
+      "en": "Kanobos",
+      "name": "カノボス（メネラオスの舵手）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第8話",
+      "summary": "エジプトの地名由来に関わる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-mendeis-12",
+      "en": "Mendeis",
+      "name": "メンデイス（パレネの母）",
+      "type": "精霊",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "summary": "シトンとの娘パレネの母。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-byzos-13",
+      "en": "Byzos",
+      "name": "ビュゾス（ベブリュケス王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v41-conon",
+      "loc": "第12話",
+      "summary": "イロスとの争いに登場。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-aithilla-14",
+      "en": "Aithilla",
+      "name": "アイティラ（ラオメドンの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第13話",
+      "summary": "スキオネ建設伝承に登場。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-aethnos-15",
+      "en": "Aethnos",
+      "name": "アイトノス（エンデュミオンの父とする説）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "summary": "ゼウスとプロトゲネイアの子。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-elis-16",
+      "en": "Elis",
+      "name": "エリス（エウリュピュレの子）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "summary": "エリスの名祖とする伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-promachos-17",
+      "en": "Promachos",
+      "name": "プロマコス（クノッソスの伝承）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第16話",
+      "summary": "レウココマスへの恋の試練。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-leukokomas-18",
+      "en": "Leukokomas",
+      "name": "レウココマス（クノッソス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第16話",
+      "summary": "プロマコスの恋の相手。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-dikaios-19",
+      "en": "Dikaios",
+      "name": "ディカイオス（シュレウスの兄弟）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第17話",
+      "summary": "ポセイドンの子とされる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-autoleon-20",
+      "en": "Autoleon",
+      "name": "アウトレオン（クロトン）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第18話",
+      "summary": "小アイアスの霊と治癒の伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-theoklos-21",
+      "en": "Theoklos",
+      "name": "テオクロス（カルキス）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第20話",
+      "summary": "ビサルタイとの争いの伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-ameinias-22",
+      "en": "Ameinias",
+      "name": "アメイニアス（ナルキッソスの求愛者）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第24話",
+      "summary": "テスピアイのエロス祭祀由来に関わる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-peithenios-23",
+      "en": "Peithenios",
+      "name": "ペイテニオス（アポロニア）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第30話",
+      "summary": "聖なる羊群の管理に関わる人物。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-chrysonoe-24",
+      "en": "Chrysonoe",
+      "name": "クリュソノエ（クレイトスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第32話",
+      "summary": "プロテウスの妻。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-demoklos-25",
+      "en": "Demoklos",
+      "name": "デモクロス（スミクロスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第33話",
+      "summary": "デルポイの神託に従いミレトスへ向かう。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-smikros-26",
+      "en": "Smikros",
+      "name": "スミクロス（デモクロスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第33話",
+      "summary": "ミレトスに残された少年。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-eritharses-27",
+      "en": "Eritharses",
+      "name": "エリタルセス",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第33話",
+      "summary": "スミクロスを迎えた人物。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-philonomos-28",
+      "en": "Philonomos",
+      "name": "ピロノモス（スパルタの伝承）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第36話",
+      "summary": "アミュクライの移住伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-polis-29",
+      "en": "Polis",
+      "name": "ポリス（クレタへの移住者）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第36話",
+      "summary": "移住集団の指導者。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-delphos-30",
+      "en": "Delphos",
+      "name": "デルポス（クレタへの移住者）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第36話",
+      "summary": "移住集団の指導者。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-apodasmos-31",
+      "en": "Apodasmos",
+      "name": "アポダスモス",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第36話",
+      "summary": "メロスの入植伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-thymoites-32",
+      "en": "Thymoites",
+      "name": "テュモイテス（アテナイ王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v41-conon",
+      "loc": "第39話",
+      "summary": "メラントスに王権を譲る伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-andros-33",
+      "en": "Andros",
+      "name": "アンドロス（アニオスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第41話",
+      "summary": "島と都市アンタンドロスの由来に関わる。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-anapias-34",
+      "en": "Anapias",
+      "name": "アナピアス（カタネの兄弟）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第43話",
+      "summary": "エトナ噴火の孝行伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-amphinomos-35",
+      "en": "Amphinomos",
+      "name": "アンピノモス（カタネの兄弟）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第43話",
+      "summary": "アナピアスとともに両親を救う伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-leodamas-36",
+      "en": "Leodamas",
+      "name": "レオダマス（ミレトス）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第44話",
+      "summary": "ミレトス王位争いの伝承。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-phitres-37",
+      "en": "Phitres",
+      "name": "ピトレス（ミレトス）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第44話",
+      "summary": "レオダマスの王位争いの相手。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-euangelos-38",
+      "en": "Euangelos",
+      "name": "エウアンゲロス（ブランコスの後継者）",
+      "type": "神話上の人物",
+      "source": "src-gr-v41-conon",
+      "loc": "第44話",
+      "summary": "神託を継承したとする名祖。 コノンのフォティオス要約による。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-midas-surveillance-39",
+      "en": "Midas surveillance",
+      "name": "ミダスの耳と情報収集の合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第1話",
+      "summary": "王の情報網に耳の伝承の由来を求める。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-kaunos-founding-conon-40",
+      "en": "Kaunos founding Conon",
+      "name": "カウノス建設の異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第2話",
+      "summary": "プロノエの子が父の名を都市に付ける。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-locri-foundation-conon-41",
+      "en": "Locri foundation Conon",
+      "name": "イタリアのロクロイの建設伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第3話",
+      "summary": "ロクロスの墓と植民の由来。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-olynthus-foundation-42",
+      "en": "Olynthus foundation",
+      "name": "オリュントスの都市名由来",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第4話",
+      "summary": "ブランガスが兄弟を記念する。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-eunomos-cicada-43",
+      "en": "Eunomos cicada",
+      "name": "エウノモスとセミの競演",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第5話",
+      "summary": "デルポイの音楽競演にまつわる伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-mopsos-lycia-oracle-44",
+      "en": "Mopsos Lycia oracle",
+      "name": "リュキア王の神託競争",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第6話",
+      "summary": "モプソスとカルカスの予言の対立。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-kanobos-nile-mouth-45",
+      "en": "Kanobos Nile mouth",
+      "name": "カノボスとナイル河口の名祖",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第8話",
+      "summary": "舵手の墓と地名の由来。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-pallene-suitors-conon-46",
+      "en": "Pallene suitors Conon",
+      "name": "パレネの婚姻競争（コノン異説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "summary": "シトンと求婚者の王権争い。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-lindian-heracles-ritual-47",
+      "en": "Lindian Heracles ritual",
+      "name": "リンドスのヘラクレス祭祀の由来",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第11話",
+      "summary": "農夫との遭遇から祭礼を説明する。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-ilos-and-byzos-48",
+      "en": "Ilos and Byzos",
+      "name": "イロスとベブリュケス王",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第12話",
+      "summary": "イリオンの繁栄にまつわる王の伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-skione-founding-49",
+      "en": "Skione founding",
+      "name": "アイティラとスキオネ建設",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第13話",
+      "summary": "捕虜となった女性たちの帰還阻止を建設の起源とする。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-elis-genealogy-conon-50",
+      "en": "Elis genealogy Conon",
+      "name": "エンデュミオンとエリスの名祖異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "summary": "アイオロス系とは異なる王家の系譜。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-pheneos-demeter-51",
+      "en": "Pheneos Demeter",
+      "name": "ペネオスのデメテルの恩恵",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第15話",
+      "summary": "冥界の入口を示した土地の恩恵。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-leukokomas-trials-52",
+      "en": "Leukokomas trials",
+      "name": "プロマコスの恋の試練",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第16話",
+      "summary": "クノッソスの恋愛悲劇。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-dikaios-heracles-shrine-53",
+      "en": "Dikaios Heracles shrine",
+      "name": "ディカイオスとヘラクレスの聖域",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第17話",
+      "summary": "シュレウスの娘をめぐる聖域由来。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-autoleon-hero-shrine-54",
+      "en": "Autoleon hero shrine",
+      "name": "アウトレオンの英雄霊による治癒",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第18話",
+      "summary": "黒海のアキレウスの島における祭祀伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-linus-arnis-festival-55",
+      "en": "Linus Arnis festival",
+      "name": "リノスの哀悼とアルニス祭",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第19話",
+      "summary": "アルゴスの災厄と祭礼の起源。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-bisaltian-cowherd-cult-56",
+      "en": "Bisaltian cowherd cult",
+      "name": "ビサルタイの牛飼いの英雄祭祀",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第20話",
+      "summary": "神託に従う供犠の由来。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-dardanos-raft-foundation-57",
+      "en": "Dardanos raft foundation",
+      "name": "ダルダノスの渡海と建国",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第21話",
+      "summary": "サモトラケからトロアスへの移住説。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-cretan-serpent-gratitude-58",
+      "en": "Cretan serpent gratitude",
+      "name": "クレタの蛇の恩返し",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第22話",
+      "summary": "飼われた蛇が以前の主人を助ける伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-ameinias-eros-cult-59",
+      "en": "Ameinias Eros cult",
+      "name": "アメイニアスとエロス祭祀",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第24話",
+      "summary": "ナルキッソスの物語をテスピアイ祭祀に結びつける。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-iapygian-cretans-60",
+      "en": "Iapygian Cretans",
+      "name": "イアピュギア人のクレタ起源説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第25話",
+      "summary": "ミノス遠征後の移住伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-tennes-axe-proverb-61",
+      "en": "Tennes axe proverb",
+      "name": "テネスの斧のことわざ",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第28話",
+      "summary": "父との対立をことわざの由来とする。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-proteus-thracian-rule-62",
+      "en": "Proteus Thracian rule",
+      "name": "プロテウスのトラキア王権伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第32話",
+      "summary": "クレイトスとの同盟・婚姻を語る。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-diomedean-necessity-63",
+      "en": "Diomedean necessity",
+      "name": "ディオメデスの強制のことわざ",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第34話",
+      "summary": "パラディオン奪取の異説に由来。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-apollo-gypaieus-origin-64",
+      "en": "Apollo Gypaieus origin",
+      "name": "アポロン・ギュパイエウスの由来",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第35話",
+      "summary": "羊飼いの救出を祭祀に結びつける。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-melos-gortyn-migration-65",
+      "en": "Melos Gortyn migration",
+      "name": "メロスとゴルテュンの移住伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第36話",
+      "summary": "スパルタ系の植民伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-cadmus-conquest-rationalization-66",
+      "en": "Cadmus conquest rationalization",
+      "name": "カドモスの遠征合理化説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第37話",
+      "summary": "エウロペ探索を遠征の口実とみなす異説。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-melanthos-apatourios-67",
+      "en": "Melanthos Apatourios",
+      "name": "メラントスの王権と祭祀由来",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第39話",
+      "summary": "アテナイ王権交代を祭礼に結びつける。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-andromeda-ship-cetus-68",
+      "en": "Andromeda ship Cetus",
+      "name": "アンドロメダと船ケトスの異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第40話",
+      "summary": "海の怪物を船として解する。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-antandros-etymologies-69",
+      "en": "Antandros etymologies",
+      "name": "アンタンドロスの二つの名祖説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第41話",
+      "summary": "アスカニオスの身代金説とアンドロスの建設説。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-stesichorus-horse-fable-70",
+      "en": "Stesichorus horse fable",
+      "name": "ステシコロスの馬と狩人の寓話",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第42話",
+      "summary": "僭主への警戒を説く寓話。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-etna-pious-brothers-71",
+      "en": "Etna pious brothers",
+      "name": "エトナの孝行兄弟伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第43話",
+      "summary": "火山の災厄を免れた兄弟の顕彰。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-euangelids-oracle-72",
+      "en": "Euangelids oracle",
+      "name": "エウアンゲリダイの神託継承伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第44話",
+      "summary": "ブランコスからエウアンゲロスへの継承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-orpheus-sanctuary-conon-73",
+      "en": "Orpheus sanctuary Conon",
+      "name": "オルペウスの聖域の由来（コノン）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第45話",
+      "summary": "死後の神託と祭祀伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-althaimenes-rhodes-migration-74",
+      "en": "Althaimenes Rhodes migration",
+      "name": "アルタイメネスのロドス移住異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第47話",
+      "summary": "神託に従う移住伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-anaphe-apollo-ritual-conon-75",
+      "en": "Anaphe Apollo ritual Conon",
+      "name": "アナペ島とアポロン祭祀（コノン）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-conon",
+      "loc": "第49話",
+      "summary": "アルゴ船の航海の救済伝承。 フォティオスによる要約の記述。史実としては確定しない。",
+      "transmission": "後代の要約"
+    },
+    {
+      "id": "gr-v41-phineus-daughters-rationalization-76",
+      "en": "Phineus daughters rationalization",
+      "name": "ピネウスの娘とハルピュイアの合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第22章",
+      "summary": "財産の消費を怪物の伝承の由来とする。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-mestra-gifts-rationalization-77",
+      "en": "Mestra gifts rationalization",
+      "name": "メストラの変身を婚姻の贈物とする説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第23章",
+      "summary": "動物への変身を求婚の贈物に置き換える。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-geryon-trikarenia-rationalization-78",
+      "en": "Geryon Trikarenia rationalization",
+      "name": "ゲリュオンの三頭の地名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第24章",
+      "summary": "トリカレニア出身という呼称に由来を求める。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-glaucus-recovery-rationalization-79",
+      "en": "Glaucus recovery rationalization",
+      "name": "ミノスの子グラウコスの蘇生合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第26章",
+      "summary": "薬草による回復と医師ドラコンの伝承。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-amazons-rationalization-80",
+      "en": "Amazons rationalization",
+      "name": "アマゾンの服装をめぐる合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第32章",
+      "summary": "服装や外見に基づく敵対者の呼称とする古代著者の見解。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-theban-walls-labor-rationalization-81",
+      "en": "Theban walls labor rationalization",
+      "name": "テーバイ城壁と竪琴演奏の合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第41章",
+      "summary": "演奏の対価として人々が築城したと説く。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-io-merchant-ship-rationalization-82",
+      "en": "Io merchant ship rationalization",
+      "name": "イオの逃亡と商船の合理化",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第42章",
+      "summary": "牛への変身を比喩、渡海を商船とする。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-medea-baths-rationalization-83",
+      "en": "Medea baths rationalization",
+      "name": "メデイアの若返りと染髪・蒸し風呂説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第43章",
+      "summary": "若返りの伝承を染髪と蒸し風呂の技術に結びつける。 古代著者の解釈であり史実とは区別する。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-eraeia-84",
+      "en": "Eraeia",
+      "name": "エライア（ピネウスの娘とする説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第22章",
+      "summary": "ハルピュイアをピネウスの娘に結びつける合理化説。史実人物とは断定しない。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-harpyreia-85",
+      "en": "Harpyreia",
+      "name": "ハルピュレイア（ピネウスの娘とする説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第22章",
+      "summary": "ハルピュイアをピネウスの娘に結びつける合理化説。史実人物とは断定しない。",
+      "transmission": "英訳参照"
+    },
+    {
+      "id": "gr-v41-titanomachy-uranus-parentage-86",
+      "en": "Titanomachy Uranus parentage",
+      "name": "ウラノスをアイテルの子とする異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Titanomachy fr.2 / Anecdota Oxoniensia (Cramer) I 75",
+      "summary": "アイテルを父とする系譜の証言。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-titanomachy-aegaeon-alliance-87",
+      "en": "Titanomachy Aegaeon alliance",
+      "name": "アイガイオンのティタン側同盟説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Titanomachy fr.3 / アポロニオス『アルゴナウティカ』1.1165 古註",
+      "summary": "大地と海を親としティタン側に立つとするエウメロスの説。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-titanomachy-heracles-cauldron-88",
+      "en": "Titanomachy Heracles cauldron",
+      "name": "ヘラクレスの大釜による渡海伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Titanomachy fr.7 / アテナイオス 11.470B",
+      "summary": "テオリュトスの説と古い叙事詩への帰属を伝える。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-oedipodeia-euryganeia-maternity-89",
+      "en": "Oedipodeia Euryganeia maternity",
+      "name": "エウリュガネイアを母とするオイディプスの子ら",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Oedipodeia fr.2 / パウサニアス 9.5.10",
+      "summary": "イオカステの子とする伝承と区別される。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-oedipodeia-haemon-sphinx-90",
+      "en": "Oedipodeia Haemon Sphinx",
+      "name": "スピンクスに殺されたハイモンの異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Oedipodeia fr.3 / エウリピデス『フェニキアの女たち』1750 古註",
+      "summary": "クレオンの子の死をスピンクスに帰する。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "詩句の引用"
+    },
+    {
+      "id": "gr-v41-thebaid-silver-table-curse-91",
+      "en": "Thebaid silver table curse",
+      "name": "カドモスの銀の卓とオイディプスの呪い",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.2 / アテナイオス 11.465E",
+      "summary": "王家の宝物をきっかけに息子たちを呪う伝承。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "詩句の引用"
+    },
+    {
+      "id": "gr-v41-thebaid-meat-portion-curse-92",
+      "en": "Thebaid meat portion curse",
+      "name": "肉の取り分とオイディプスの呪い",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.3 / ソポクレス『コロノスのオイディプス』1375 古註",
+      "summary": "息子たちの対立を願う別の場面。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "詩句の引用"
+    },
+    {
+      "id": "gr-v41-thebaid-arion-flight-93",
+      "en": "Thebaid Arion flight",
+      "name": "アドラストスとアレイオンの敗走伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.4 / パウサニアス 8.25.8",
+      "summary": "黒いたてがみの馬に関する詩句。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "詩句の引用"
+    },
+    {
+      "id": "gr-v41-thebaid-adrastus-lament-94",
+      "en": "Thebaid Adrastus lament",
+      "name": "アドラストスの予言者への哀悼",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.5 / ピンダロス『オリュンピア祝勝歌』6.15・アスクレピアデスの帰属説",
+      "summary": "ピンダロスの詩句を断片集が収録。叙事詩由来という帰属は間接的。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "帰属を伴う引用"
+    },
+    {
+      "id": "gr-v41-thebaid-periboea-marriage-95",
+      "en": "Thebaid Periboea marriage",
+      "name": "ペリボイアを戦利品とする婚姻異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.6 / 偽アポロドロス 1.8.4（1914年版の旧節番号 i.74）",
+      "summary": "オレノス陥落後のオイネウスとの婚姻を語る。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-thebaid-parthenopaeus-death-96",
+      "en": "Thebaid Parthenopaeus death",
+      "name": "パルテノパイオスの死の異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Thebaid fr.7 / パウサニアス 9.18.6",
+      "summary": "テーバイの地元説と叙事詩のペリクリュメノス説の差。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言"
+    },
+    {
+      "id": "gr-v41-epic-cycle-teumessian-fox-petrification-97",
+      "en": "Epic Cycle Teumessian fox petrification",
+      "name": "テウメッソスの狐と猟犬の石化伝承（叙事詩群）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Epigoni fr.2 / フォティオス『語彙集』Teumesia",
+      "summary": "叙事詩群由来との証言。『エピゴノイ』自体への帰属は断定しない。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言・帰属注意"
+    },
+    {
+      "id": "gr-v41-manto-rhacius-oracle-98",
+      "en": "Manto Rhacius oracle",
+      "name": "マントとラキオスの婚姻神託（叙事詩群）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v41-epic-testimonia",
+      "loc": "Epigoni fr.3 / アポロニオス『アルゴナウティカ』1.308 古註",
+      "summary": "『テーバイス』作者に帰される伝承。断片集ではエピゴノイの部に収録。 現存する証言・引用の範囲に限定。散逸原著の復元ではない。",
+      "transmission": "間接証言・帰属注意"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gr-v41-midas-surveillance-39",
+      "to": "gr-v27-person-midas",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第1話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-kaunos-founding-conon-40",
+      "to": "gr-nereid-pronoe",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-kaunos-founding-conon-40",
+      "to": "gr-v41-aigialos-1",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-locri-foundation-conon-41",
+      "to": "gr-v41-lokros-3",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-locri-foundation-conon-41",
+      "to": "gr-v41-laurine-4",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-locri-foundation-conon-41",
+      "to": "gr-heracles",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-olynthus-foundation-42",
+      "to": "gr-v41-brangas-5",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第4話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-olynthus-foundation-42",
+      "to": "gr-v41-olynthos-6",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第4話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-eunomos-cicada-43",
+      "to": "gr-v41-eunomos-8",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第5話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-eunomos-cicada-43",
+      "to": "gr-v41-reginos-7",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第5話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-mopsos-lycia-oracle-44",
+      "to": "gr-calchas",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-kanobos-nile-mouth-45",
+      "to": "gr-v41-kanobos-11",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-kanobos-nile-mouth-45",
+      "to": "gr-menelaus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-kanobos-nile-mouth-45",
+      "to": "gr-v41-theonoe-10",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-pallene-suitors-conon-46",
+      "to": "gr-v41-mendeis-12",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-pallene-suitors-conon-46",
+      "to": "gr-merops-percote",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-pallene-suitors-conon-46",
+      "to": "gr-periphetes",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-lindian-heracles-ritual-47",
+      "to": "gr-heracles",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第11話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-lindian-heracles-ritual-47",
+      "to": "gr-drama-cast-hyllus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第11話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-ilos-and-byzos-48",
+      "to": "gr-v41-byzos-13",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第12話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-skione-founding-49",
+      "to": "gr-v41-aithilla-14",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-skione-founding-49",
+      "to": "gr-protesilaus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-elis-genealogy-conon-50",
+      "to": "gr-endymion",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-elis-genealogy-conon-50",
+      "to": "gr-v41-elis-16",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-elis-genealogy-conon-50",
+      "to": "gr-v41-aethnos-15",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-elis-genealogy-conon-50",
+      "to": "gr-v38-eurypyle-2-7-8",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-pheneos-demeter-51",
+      "to": "gr-demeter",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第15話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-pheneos-demeter-51",
+      "to": "gr-persephone",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第15話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-leukokomas-trials-52",
+      "to": "gr-v41-promachos-17",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第16話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-leukokomas-trials-52",
+      "to": "gr-v41-leukokomas-18",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第16話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-dikaios-heracles-shrine-53",
+      "to": "gr-v41-dikaios-19",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第17話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-dikaios-heracles-shrine-53",
+      "to": "gr-heracles",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第17話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-autoleon-hero-shrine-54",
+      "to": "gr-v41-autoleon-20",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第18話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-autoleon-hero-shrine-54",
+      "to": "gr-achilles",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第18話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-linus-arnis-festival-55",
+      "to": "gr-apollo",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第19話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-bisaltian-cowherd-cult-56",
+      "to": "gr-v41-theoklos-21",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第20話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-dardanos-raft-foundation-57",
+      "to": "gr-dardanus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第21話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-ameinias-eros-cult-59",
+      "to": "gr-v41-ameinias-22",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第24話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-ameinias-eros-cult-59",
+      "to": "gr-narcissus-persephone",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第24話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-ameinias-eros-cult-59",
+      "to": "gr-eros",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第24話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-iapygian-cretans-60",
+      "to": "gr-minos",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第25話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-proteus-thracian-rule-62",
+      "to": "gr-v41-chrysonoe-24",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第32話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-diomedean-necessity-63",
+      "to": "gr-odysseus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第34話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-apollo-gypaieus-origin-64",
+      "to": "gr-apollo",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第35話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-melos-gortyn-migration-65",
+      "to": "gr-v41-philonomos-28",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第36話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-melos-gortyn-migration-65",
+      "to": "gr-v41-polis-29",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第36話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-melos-gortyn-migration-65",
+      "to": "gr-v41-delphos-30",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第36話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-melos-gortyn-migration-65",
+      "to": "gr-v41-apodasmos-31",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第36話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-cadmus-conquest-rationalization-66",
+      "to": "gr-cadmus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第37話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-melanthos-apatourios-67",
+      "to": "gr-v41-thymoites-32",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第39話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-antandros-etymologies-69",
+      "to": "gr-v41-andros-33",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第41話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-etna-pious-brothers-71",
+      "to": "gr-v41-anapias-34",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第43話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-etna-pious-brothers-71",
+      "to": "gr-v41-amphinomos-35",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第43話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-euangelids-oracle-72",
+      "to": "gr-v41-euangelos-38",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第44話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-euangelids-oracle-72",
+      "to": "gr-v41-leodamas-36",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第44話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-euangelids-oracle-72",
+      "to": "gr-v41-phitres-37",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第44話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-orpheus-sanctuary-conon-73",
+      "to": "gr-orpheus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第45話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-anaphe-apollo-ritual-conon-75",
+      "to": "gr-apollo",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第49話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-anaphe-apollo-ritual-conon-75",
+      "to": "gr-jason",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-conon",
+          "loc": "第49話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-mestra-gifts-rationalization-77",
+      "to": "gr-erysichthon-cecrops",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第23章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-geryon-trikarenia-rationalization-78",
+      "to": "gr-geryon",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第24章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-geryon-trikarenia-rationalization-78",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第24章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-amazons-rationalization-80",
+      "to": "gr-amazons",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第32章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-theban-walls-labor-rationalization-81",
+      "to": "gr-amphion",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第41章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-theban-walls-labor-rationalization-81",
+      "to": "gr-zethus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第41章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-io-merchant-ship-rationalization-82",
+      "to": "gr-drama-cast-io",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第42章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-medea-baths-rationalization-83",
+      "to": "gr-pelias",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第43章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-titanomachy-uranus-parentage-86",
+      "to": "gr-uranus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Titanomachy fr.2 / Anecdota Oxoniensia (Cramer) I 75"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-titanomachy-uranus-parentage-86",
+      "to": "gr-aether",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Titanomachy fr.2 / Anecdota Oxoniensia (Cramer) I 75"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-titanomachy-aegaeon-alliance-87",
+      "to": "gr-aegaeon-lycaon",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Titanomachy fr.3 / アポロニオス『アルゴナウティカ』1.1165 古註"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-titanomachy-heracles-cauldron-88",
+      "to": "gr-heracles",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Titanomachy fr.7 / アテナイオス 11.470B"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-oedipodeia-euryganeia-maternity-89",
+      "to": "gr-oedipus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Oedipodeia fr.2 / パウサニアス 9.5.10"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-oedipodeia-haemon-sphinx-90",
+      "to": "gr-haemon",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Oedipodeia fr.3 / エウリピデス『フェニキアの女たち』1750 古註"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-oedipodeia-haemon-sphinx-90",
+      "to": "gr-sphinx",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Oedipodeia fr.3 / エウリピデス『フェニキアの女たち』1750 古註"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-silver-table-curse-91",
+      "to": "gr-oedipus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.2 / アテナイオス 11.465E"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-silver-table-curse-91",
+      "to": "gr-polynices",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.2 / アテナイオス 11.465E"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-meat-portion-curse-92",
+      "to": "gr-oedipus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.3 / ソポクレス『コロノスのオイディプス』1375 古註"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-arion-flight-93",
+      "to": "gr-arion-horse",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.4 / パウサニアス 8.25.8"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-adrastus-lament-94",
+      "to": "gr-amphiaraus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.5 / ピンダロス『オリュンピア祝勝歌』6.15・アスクレピアデスの帰属説"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-thebaid-parthenopaeus-death-96",
+      "to": "gr-parthenopaeus",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Thebaid fr.7 / パウサニアス 9.18.6"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-epic-cycle-teumessian-fox-petrification-97",
+      "to": "gr-cephalus-herse",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Epigoni fr.2 / フォティオス『語彙集』Teumesia"
+        }
+      ]
+    },
+    {
+      "from": "gr-v41-manto-rhacius-oracle-98",
+      "to": "gr-manto",
+      "kind": "伝承の関連人物",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v41-epic-testimonia",
+          "loc": "Epigoni fr.3 / アポロニオス『アルゴナウティカ』1.308 古註"
+        }
+      ]
+    }
+  ],
+  "families": [
+    [
+      "gr-v41-phaiax-2",
+      "gr-v41-lokros-3",
+      "src-gr-v41-conon",
+      "第3話"
+    ],
+    [
+      "gr-v41-demoklos-25",
+      "gr-v41-smikros-26",
+      "src-gr-v41-conon",
+      "第33話"
+    ]
+  ],
+  "audit": [
+    {
+      "id": "gr-v40-sithon-1",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-pallene-2",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-dryas-3",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-clitus-4",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hipparinus-5",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-antileon-6",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-herippe-7",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-xanthus-8",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-cavaras-9",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-leucippus-10",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第15話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-nanis-11",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第22話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-chilonis-12",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-cleonymus-13",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-acrotatus-14",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hipparinus-15",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-achaeus-16",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-phayllus-17",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-ariston-18",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-oenone-prophecy-19",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第4話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-pallene-marriage-contest-20",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-antileon-of-heraclea-21",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-herippe-and-xanthus-22",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-daphne-daughter-of-amyclas-23",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第15話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-periander-family-tradition-24",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第17話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-nanis-and-sardis-25",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第22話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-chilonis-of-sparta-26",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hipparinus-of-syracuse-27",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-phayllus-and-the-necklace-28",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-centaurs-rationalization-29",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第1章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-minotaur-rationalization-30",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第2章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-spartoi-rationalization-31",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第3章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-sphinx-rationalization-32",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第4章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-teumessian-fox-rationalization-33",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第5章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-actaeon-rationalization-34",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第6章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-diomedes-horses-rationalization-35",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第7章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-niobe-rationalization-36",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第8章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-lynceus-rationalization-37",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第9章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-caeneus-rationalization-38",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第10章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-cycnus-rationalization-39",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第11章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-icarus-rationalization-40",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第12章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-atalanta-rationalization-41",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第13章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-callisto-rationalization-42",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第14章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-europa-rationalization-43",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第15章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-trojan-horse-rationalization-44",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第16章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-aeolus-rationalization-45",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第17章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hesperides-rationalization-46",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第18章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-hecatoncheires-rationalization-47",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第19章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-scylla-rationalization-48",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第20章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-daedalus-statues-rationalization-49",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第21章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-glaucus-horses-rationalization-50",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第25章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-glaucus-sea-rationalization-51",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第27章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-pegasus-rationalization-52",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第28章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-pelops-winged-horses-rationalization-53",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第29章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-golden-fleece-rationalization-54",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-gorgons-rationalization-55",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第31章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-orpheus-rationalization-56",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第33章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-pandora-rationalization-57",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第34章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-meliai-rationalization-58",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第35章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-cetus-rationalization-59",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第37章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-hydra-rationalization-60",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-cerberus-rationalization-61",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第39章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-alcestis-rationalization-62",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第40章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-omphale-rationalization-63",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第44章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-amalthea-horn-rationalization-64",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第45章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-taurus-65",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第2章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-drakon-66",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第3章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-alopex-67",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第5章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-taurus-68",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第15章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-drakon-69",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第18章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-krios-70",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-kos-71",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-melios-72",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第35章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-ceton-73",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第37章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-lernos-74",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-karkinos-75",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-molottos-76",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第39章",
+      "status": "該当章の再参照・記述の完全精査は未完"
+    },
+    {
+      "id": "gr-v40-sphincius-77",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第1話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-cylindrus-78",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第3話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-phrontides-79",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第21話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hippea-80",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-antippus-81",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-eupolemia-82",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-hodoedocus-83",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-agrianome-84",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-perseon-85",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-nausidame-86",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-laocoon-87",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-blanirus-88",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第81話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-melphis-89",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-demonassa-90",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-lacritus-91",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-areilycus-92",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-theobula-93",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-pernis-94",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-imanerete-95",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-iotis-96",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-onesimachus-97",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-peloris-98",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-eustyoche-99",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-ocitus-100",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-aurophites-101",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-aglaie-102",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-diaphorus-103",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-cothonea-104",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-eleusinus-105",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-juno-and-the-sandal-106",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第13話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-proserpina-etna-107",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第146話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-triptolemus-eleusinus-108",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "status": "個別本文の再照合待ち"
+    },
+    {
+      "id": "gr-v40-piren-109",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.1.3",
+      "status": "英訳名・章節一致"
+    }
+  ],
+  "review": [
+    {
+      "en": "Oria",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "連結表記再確認・保留",
+      "note": "英訳TEIの連結を再確認。原語校訂を未実施。"
+    },
+    {
+      "en": "Pyrippe",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "連結表記再確認・保留",
+      "note": "英訳TEIの連結を再確認。原語校訂を未実施。"
+    },
+    {
+      "en": "Hippolyte",
+      "source": "src-gr-v34b-al",
+      "loc": "第34話",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Deino",
+      "source": "src-gr-v34b-al",
+      "loc": "第22話",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Teleus",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Aero",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第20話",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Elentes",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Mophius",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Themoises",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Teschinoeno",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Clitenneste",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    },
+    {
+      "en": "Leucippe",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "status": "継続保留",
+      "note": "個別原典・異綴り・既存人物の同一性確認待ち"
+    }
+  ],
+  "withheld": [
+    {
+      "en": "Pronoe",
+      "name": "プロノエ（カウノスの妻）",
+      "source": "src-gr-v41-conon",
+      "loc": "第2話",
+      "reason": "既存候補・同名の精査待ち",
+      "ids": [
+        "gr-nereid-pronoe"
+      ]
+    },
+    {
+      "en": "Merops",
+      "name": "メロプス（アンテムシア王）",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "reason": "既存候補・同名の精査待ち",
+      "ids": [
+        "gr-merops-percote"
+      ]
+    },
+    {
+      "en": "Periphetes",
+      "name": "ペリペテス（ミュグドニアの求婚者）",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "reason": "既存候補・同名の精査待ち",
+      "ids": [
+        "gr-periphetes"
+      ]
+    },
+    {
+      "en": "Eurypyle",
+      "name": "エウリュピュレ（エンデュミオンの娘）",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "reason": "既存候補・同名の精査待ち",
+      "ids": [
+        "gr-v38-eurypyle-2-7-8"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "source": "src-gr-v41-conon",
+      "total": 50,
+      "selected": [
+        "第2話",
+        "第3話",
+        "第4話",
+        "第5話",
+        "第7話",
+        "第8話",
+        "第10話",
+        "第12話",
+        "第13話",
+        "第14話",
+        "第16話",
+        "第17話",
+        "第18話",
+        "第20話",
+        "第24話",
+        "第30話",
+        "第32話",
+        "第33話",
+        "第36話",
+        "第39話",
+        "第41話",
+        "第43話",
+        "第44話",
+        "第1話",
+        "第6話",
+        "第11話",
+        "第15話",
+        "第19話",
+        "第21話",
+        "第22話",
+        "第25話",
+        "第28話",
+        "第34話",
+        "第35話",
+        "第37話",
+        "第40話",
+        "第42話",
+        "第45話",
+        "第47話",
+        "第49話"
+      ],
+      "note": "選定話。原著ではなく要約。"
+    },
+    {
+      "source": "src-gr-v40-palaephatus",
+      "total": 45,
+      "selected": [
+        "第22章",
+        "第23章",
+        "第24章",
+        "第26章",
+        "第32章",
+        "第41章",
+        "第42章",
+        "第43章"
+      ],
+      "note": "前版未収録8章。第36章は本文破損のため未登録。後代付加46–52章は対象外。"
+    },
+    {
+      "source": "src-gr-v41-epic-testimonia",
+      "total": null,
+      "selected": [
+        "Titanomachy fr.2 / Anecdota Oxoniensia (Cramer) I 75",
+        "Titanomachy fr.3 / アポロニオス『アルゴナウティカ』1.1165 古註",
+        "Titanomachy fr.7 / アテナイオス 11.470B",
+        "Oedipodeia fr.2 / パウサニアス 9.5.10",
+        "Oedipodeia fr.3 / エウリピデス『フェニキアの女たち』1750 古註",
+        "Thebaid fr.2 / アテナイオス 11.465E",
+        "Thebaid fr.3 / ソポクレス『コロノスのオイディプス』1375 古註",
+        "Thebaid fr.4 / パウサニアス 8.25.8",
+        "Thebaid fr.5 / ピンダロス『オリュンピア祝勝歌』6.15・アスクレピアデスの帰属説",
+        "Thebaid fr.6 / 偽アポロドロス 1.8.4（1914年版の旧節番号 i.74）",
+        "Thebaid fr.7 / パウサニアス 9.18.6",
+        "Epigoni fr.2 / フォティオス『語彙集』Teumesia",
+        "Epigoni fr.3 / アポロニオス『アルゴナウティカ』1.308 古註"
+      ],
+      "note": "選定引用・証言のみ。版により断片番号が異なる。"
+    }
+  ]
+}
