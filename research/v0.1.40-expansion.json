@@ -1,0 +1,3061 @@
+{
+  "scope": "140項目の部分実装。パルテニオス残り10話、パライパトス選定章、ヒュギヌス本編選定話。索引追加なし。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v40-palaephatus",
+      "title": "パライパトス『信じがたい話について』",
+      "publisher": "John Brady Kiesling / ToposText (2019)",
+      "url": "https://topostext.org/work/808",
+      "locator": "第1–45章（選定章）",
+      "note": "古代の合理化解釈。史実とはみなさない。英訳は粗訳。第46–52章は後代の付加とされるため対象外。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v40-sithon-1",
+      "en": "Sithon",
+      "name": "シトン（オドマンティ王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "summary": "パレネの父。"
+    },
+    {
+      "id": "gr-v40-pallene-2",
+      "en": "Pallene",
+      "name": "パレネ（シトンの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "summary": "クレイトスと婚姻する伝承。"
+    },
+    {
+      "id": "gr-v40-dryas-3",
+      "en": "Dryas",
+      "name": "ドリュアス（パレネの求婚者）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "summary": "クレイトスと争う求婚者。"
+    },
+    {
+      "id": "gr-v40-clitus-4",
+      "en": "Clitus",
+      "name": "クレイトス（パレネの夫）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "summary": "シトンの娘との婚姻伝承。"
+    },
+    {
+      "id": "gr-v40-hipparinus-5",
+      "en": "Hipparinus",
+      "name": "ヒッパリノス（ヘラクレイア）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "summary": "アンティレオンとともに顕彰されたとされる。"
+    },
+    {
+      "id": "gr-v40-antileon-6",
+      "en": "Antileon",
+      "name": "アンティレオン（ヘラクレイア）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "summary": "僭主に抵抗する地方伝承の人物。"
+    },
+    {
+      "id": "gr-v40-herippe-7",
+      "en": "Herippe",
+      "name": "ヘリッペ（ミレトス）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "summary": "別伝ではエウテュミアという名で語られる。"
+    },
+    {
+      "id": "gr-v40-xanthus-8",
+      "en": "Xanthus",
+      "name": "クサントス（ヘリッペの夫）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "summary": "妻の身代金を支払うため旅をする。"
+    },
+    {
+      "id": "gr-v40-cavaras-9",
+      "en": "Cavaras",
+      "name": "カウアラス（ヘリッペの異説）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "summary": "アリストデモスの別伝でガラティア人に与えられる名。"
+    },
+    {
+      "id": "gr-v40-leucippus-10",
+      "en": "Leucippus",
+      "name": "レウキッポス（オイノマオスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第15話",
+      "summary": "ダプネの狩猟仲間に加わる求婚者。"
+    },
+    {
+      "id": "gr-v40-nanis-11",
+      "en": "Nanis",
+      "name": "ナニス（クロイソスの娘とされる人物）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第22話",
+      "summary": "サルディス陥落の文学的異説に登場。"
+    },
+    {
+      "id": "gr-v40-chilonis-12",
+      "en": "Chilonis",
+      "name": "キロニス（スパルタ王家）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "summary": "クレオニュモスの妻として登場。"
+    },
+    {
+      "id": "gr-v40-cleonymus-13",
+      "en": "Cleonymus",
+      "name": "クレオニュモス（スパルタ）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "summary": "ピュロスを頼る王族として記される。"
+    },
+    {
+      "id": "gr-v40-acrotatus-14",
+      "en": "Acrotatus",
+      "name": "アクロタトス（スパルタ）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "summary": "キロニスの恋人として記される。"
+    },
+    {
+      "id": "gr-v40-hipparinus-15",
+      "en": "Hipparinus",
+      "name": "ヒッパリノス（シュラクサイ）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "summary": "第24話の僭主。第7話の同名者と区別。"
+    },
+    {
+      "id": "gr-v40-achaeus-16",
+      "en": "Achaeus",
+      "name": "アカイオス（シュラクサイの伝承）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "summary": "ヒッパリノスの逸話に登場。"
+    },
+    {
+      "id": "gr-v40-phayllus-17",
+      "en": "Phayllus",
+      "name": "パユロス（首飾りの伝承）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "summary": "デルポイの奉納品にまつわる逸話の僭主。"
+    },
+    {
+      "id": "gr-v40-ariston-18",
+      "en": "Ariston",
+      "name": "アリストン（オイタイアの首長）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "summary": "妻が首飾りを求めたとされる。"
+    },
+    {
+      "id": "gr-v40-oenone-prophecy-19",
+      "en": "Oenone prophecy",
+      "name": "オイノネの予言とパリスの負傷",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第4話",
+      "summary": "オイノネが戦争と負傷を予言し、後にパリスが治療を求める別伝。"
+    },
+    {
+      "id": "gr-v40-pallene-marriage-contest-20",
+      "en": "Pallene marriage contest",
+      "name": "パレネの婚姻競争（パルテニオス）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第6話",
+      "summary": "シトンの娘をめぐる競争と天の徴による婚姻の成立。"
+    },
+    {
+      "id": "gr-v40-antileon-of-heraclea-21",
+      "en": "Antileon of Heraclea",
+      "name": "ヘラクレイアのアンティレオン伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第7話",
+      "summary": "僭主への抵抗と、都市が二人を顕彰したとする地方伝承。"
+    },
+    {
+      "id": "gr-v40-herippe-and-xanthus-22",
+      "en": "Herippe and Xanthus",
+      "name": "ヘリッペとクサントスの伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第8話",
+      "summary": "ガラティア人の侵入に関係づけられた捕囚と身代金の物語。歴史的事実の確定ではない。"
+    },
+    {
+      "id": "gr-v40-daphne-daughter-of-amyclas-23",
+      "en": "Daphne daughter of Amyclas",
+      "name": "アミュクラスの娘ダプネの異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第15話",
+      "summary": "狩猟を好むダプネ、レウキッポス、アポロンの物語。父をアミュクラスとする。"
+    },
+    {
+      "id": "gr-v40-periander-family-tradition-24",
+      "en": "Periander family tradition",
+      "name": "ペリアンドロスの変貌に関する伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第17話",
+      "summary": "コリントスの僭主の苛烈な振る舞いを家族の悲劇で説明する伝承。史実とは区別。"
+    },
+    {
+      "id": "gr-v40-nanis-and-sardis-25",
+      "en": "Nanis and Sardis",
+      "name": "ナニスとサルディス陥落の伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第22話",
+      "summary": "クロイソスの娘がキュロスと婚姻を約束したとする陥落異説。"
+    },
+    {
+      "id": "gr-v40-chilonis-of-sparta-26",
+      "en": "Chilonis of Sparta",
+      "name": "キロニスとスパルタ王家の伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第23話",
+      "summary": "クレオニュモスとアクロタトスをめぐる対立をピュロスの遠征に結びつける。"
+    },
+    {
+      "id": "gr-v40-hipparinus-of-syracuse-27",
+      "en": "Hipparinus of Syracuse",
+      "name": "シュラクサイのヒッパリノス伝承",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第24話",
+      "summary": "誤認によって悲劇が起きる僭主の逸話。第7話の同名人物とは別。"
+    },
+    {
+      "id": "gr-v40-phayllus-and-the-necklace-28",
+      "en": "Phayllus and the necklace",
+      "name": "パユロスとエリピュレの首飾り",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第25話",
+      "summary": "デルポイの奉納品をめぐる逸話。エリピュレの運命との類似が語られる。"
+    },
+    {
+      "id": "gr-v40-centaurs-rationalization-29",
+      "en": "Centaurs rationalization",
+      "name": "ケンタウロスを騎乗者とする解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第1章",
+      "summary": "半人半馬の姿を、馬で牛を狩った人々の姿の誤認として説明する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-minotaur-rationalization-30",
+      "en": "Minotaur rationalization",
+      "name": "ミノタウロスの人間説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第2章",
+      "summary": "タウロスという人物の子をめぐる物語から怪物伝承が生じたと説く。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-spartoi-rationalization-31",
+      "en": "Spartoi rationalization",
+      "name": "スパルトイと象牙の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第3章",
+      "summary": "竜の歯を、王ドラコンの象牙とその支持者に結びつける。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-sphinx-rationalization-32",
+      "en": "Sphinx rationalization",
+      "name": "スピンクスの人間説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第4章",
+      "summary": "怪物をカドモスの妻とする解釈。謎を待ち伏せの比喩と読む。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-teumessian-fox-rationalization-33",
+      "en": "Teumessian fox rationalization",
+      "name": "テウメッソスの狐の人間説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第5章",
+      "summary": "狐と呼ばれた人間に怪物の起源を求める。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-actaeon-rationalization-34",
+      "en": "Actaeon rationalization",
+      "name": "アクタイオンの犬と財産の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第6章",
+      "summary": "犬による破滅を、狩猟への没頭と財産の喪失の比喩とする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-diomedes-horses-rationalization-35",
+      "en": "Diomedes horses rationalization",
+      "name": "ディオメデスの人食い馬の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第7章",
+      "summary": "馬の飼育費による財産の喪失が人食いという表現に転じたと説く。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-niobe-rationalization-36",
+      "en": "Niobe rationalization",
+      "name": "ニオベの石像説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第8章",
+      "summary": "人の石化ではなく墓に置いた石像から伝承が生じたとする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-lynceus-rationalization-37",
+      "en": "Lynceus rationalization",
+      "name": "リンケウスの地下視力の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第9章",
+      "summary": "鉱山での採掘を地下まで見通す能力の由来とする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-caeneus-rationalization-38",
+      "en": "Caeneus rationalization",
+      "name": "カイネウスの不死身の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第10章",
+      "summary": "戦いで傷を負わなかったことから不死身と語られたとする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-cycnus-rationalization-39",
+      "en": "Cycnus rationalization",
+      "name": "キュクノスの不死身の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第11章",
+      "summary": "死後に傷がなかったという語りから不死身の名を説明。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-icarus-rationalization-40",
+      "en": "Icarus rationalization",
+      "name": "イカロスの船による脱出説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第12章",
+      "summary": "翼の飛行を船の逃走と遭難に置き換える。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-atalanta-rationalization-41",
+      "en": "Atalanta rationalization",
+      "name": "アタランテの獅子化の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第13章",
+      "summary": "獅子の巣での出来事を変身と誤認したとする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-callisto-rationalization-42",
+      "en": "Callisto rationalization",
+      "name": "カリストの熊への変身の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第14章",
+      "summary": "熊との遭遇を仲間が変身と受け取ったとする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-europa-rationalization-43",
+      "en": "Europa rationalization",
+      "name": "エウロペとクノッソスのタウロス",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第15章",
+      "summary": "牛の海上移動を否定し、タウロスという人間の行為に帰する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-trojan-horse-rationalization-44",
+      "en": "Trojan horse rationalization",
+      "name": "トロイアの木馬の別解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第16章",
+      "summary": "木馬の内部ではなく城壁近くにいた兵を想定する古代の解釈。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-aeolus-rationalization-45",
+      "en": "Aeolus rationalization",
+      "name": "アイオロスの風と天体観測",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第17章",
+      "summary": "風の支配を星の運行から風を予測する知識に結びつける。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-hesperides-rationalization-46",
+      "en": "Hesperides rationalization",
+      "name": "ヘスペリデスの黄金の羊説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第18章",
+      "summary": "黄金の林檎を黄金と呼ばれた羊と読み替える。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-hecatoncheires-rationalization-47",
+      "en": "Hecatoncheires rationalization",
+      "name": "百手巨人の地名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第19章",
+      "summary": "百手という呼称を人間たちの出身都市名に帰する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-scylla-rationalization-48",
+      "en": "Scylla rationalization",
+      "name": "スキュラの船名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第20章",
+      "summary": "怪物を船の名に置き換え、海上の遭遇として説明する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-daedalus-statues-rationalization-49",
+      "en": "Daedalus statues rationalization",
+      "name": "ダイダロスの歩く像の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第21章",
+      "summary": "像が歩くという語りを、片足を前に出した造形から説明する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-glaucus-horses-rationalization-50",
+      "en": "Glaucus horses rationalization",
+      "name": "グラウコスと馬の財産喪失説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第25章",
+      "summary": "馬に食べられたという表現を飼育費による破産として読む。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-glaucus-sea-rationalization-51",
+      "en": "Glaucus sea rationalization",
+      "name": "海のグラウコスの漁師説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第27章",
+      "summary": "海で長く過ごした漁師に海神の伝承の起源を求める。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-pegasus-rationalization-52",
+      "en": "Pegasus rationalization",
+      "name": "ペガソスとキマイラの船・山の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第28章",
+      "summary": "ペガソスを船名、キマイラを火の出る山と解する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-pelops-winged-horses-rationalization-53",
+      "en": "Pelops winged horses rationalization",
+      "name": "ペロプスの翼ある馬の船名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第29章",
+      "summary": "翼ある馬を船の表示に由来する表現とする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-golden-fleece-rationalization-54",
+      "en": "Golden fleece rationalization",
+      "name": "金羊毛を黄金像とする解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "summary": "羊の皮ではなく黄金像をコルキスへの旅の中心とする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-gorgons-rationalization-55",
+      "en": "Gorgons rationalization",
+      "name": "ゴルゴンと黄金像の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第31章",
+      "summary": "三姉妹の財宝と黄金の像を怪物伝承の由来とする。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-orpheus-rationalization-56",
+      "en": "Orpheus rationalization",
+      "name": "オルペウスと森の移動の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第33章",
+      "summary": "音楽によって樹木が動く話に人間の行為を想定する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-pandora-rationalization-57",
+      "en": "Pandora rationalization",
+      "name": "パンドラの土と化粧の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第34章",
+      "summary": "土から作られた女性の話を化粧の使用に結びつける。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-meliai-rationalization-58",
+      "en": "Meliai rationalization",
+      "name": "メリアイの人間の系譜説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第35章",
+      "summary": "トネリコから人が生まれる話を祖先の名前で説明する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-cetus-rationalization-59",
+      "en": "Cetus rationalization",
+      "name": "ケトスの王名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第37章",
+      "summary": "海の怪物を海上で貢納を要求する王の呼称と解する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-hydra-rationalization-60",
+      "en": "Hydra rationalization",
+      "name": "ヒュドラの都市名説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "summary": "多頭の蛇を都市の守備兵に由来する伝承と解釈する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-cerberus-rationalization-61",
+      "en": "Cerberus rationalization",
+      "name": "ケルベロスの地名・洞窟説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第39章",
+      "summary": "三つの頭や冥界の話を犬の出身地と洞窟に結びつける。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-alcestis-rationalization-62",
+      "en": "Alcestis rationalization",
+      "name": "アルケスティスの生還の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第40章",
+      "summary": "死者の復活ではなく、捕らえられた人物の救出と解釈する。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-omphale-rationalization-63",
+      "en": "Omphale rationalization",
+      "name": "オンパレとヘラクレスの奉仕の解釈",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第44章",
+      "summary": "奴隷としての奉仕を愛情から相手の求めに応じたことと読む。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-amalthea-horn-rationalization-64",
+      "en": "Amalthea horn rationalization",
+      "name": "アマルテイアの角の宿屋説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第45章",
+      "summary": "豊穣の角を宿屋の女性による歓待と結びつける。 パライパトス自身の合理化であって史実認定ではない。"
+    },
+    {
+      "id": "gr-v40-taurus-65",
+      "en": "Taurus",
+      "name": "タウロス（ミノスの従者とする解釈）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第2章",
+      "summary": "パシパエの子の父とする合理化。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-drakon-66",
+      "en": "Drakon",
+      "name": "ドラコン（テーバイ王とする解釈）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第3章",
+      "summary": "カドモス以前の王とする合理化。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-alopex-67",
+      "en": "Alopex",
+      "name": "アロペクス（狐伝承の人物説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第5章",
+      "summary": "狐という呼称を持つテーバイの人物。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-taurus-68",
+      "en": "Taurus",
+      "name": "タウロス（クノッソスの人物とする解釈）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第15章",
+      "summary": "エウロペの物語に登場する人間。第2章の人物との同一性は断定しない。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-drakon-69",
+      "en": "Drakon",
+      "name": "ドラコン（黄金の羊の番人説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第18章",
+      "summary": "ヘスペリデスの伝承の合理化に登場。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-krios-70",
+      "en": "Krios",
+      "name": "クリオス（アタマスの財産管理者説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "summary": "金羊毛の物語の合理化に登場。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-kos-71",
+      "en": "Kos",
+      "name": "コス（メロプスの母とする解釈）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第30章",
+      "summary": "黄金像の由来として語られる人物。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-melios-72",
+      "en": "Melios",
+      "name": "メリオス（メリアイの名祖説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第35章",
+      "summary": "メリアイをその子孫とする解釈。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-ceton-73",
+      "en": "Ceton",
+      "name": "ケトン（海の怪物の王名説）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第37章",
+      "summary": "ケトスを人間の王と解する。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-lernos-74",
+      "en": "Lernos",
+      "name": "レルノス（ヒュドラの合理化）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "summary": "エウリュステウスと争う王として記される。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-karkinos-75",
+      "en": "Karkinos",
+      "name": "カルキノス（ヒュドラの合理化）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第38章",
+      "summary": "カリアの援軍の指揮者とする。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-molottos-76",
+      "en": "Molottos",
+      "name": "モロットス（ケルベロスの合理化）",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v40-palaephatus",
+      "loc": "第39章",
+      "summary": "犬を洞窟に隠した人物とする。 古代著者の説明であり、独立した史実人物とは断定しない。"
+    },
+    {
+      "id": "gr-v40-sphincius-77",
+      "en": "Sphincius",
+      "name": "スピンキオス（アタマスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第1話",
+      "summary": "テミストとの子として列挙される。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-cylindrus-78",
+      "en": "Cylindrus",
+      "name": "キュリンドロス（プリクソスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第3話",
+      "summary": "第3・21話でプリクソスの子として登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-phrontides-79",
+      "en": "Phrontides",
+      "name": "プロンティデス（プリクソスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第21話",
+      "summary": "プリクソスとカルキオペの子として列挙される。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-hippea-80",
+      "en": "Hippea",
+      "name": "ヒッペア（ポリュペモスの母とする説）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "summary": "アンティッポスの娘とする系譜。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-antippus-81",
+      "en": "Antippus",
+      "name": "アンティッポス（ヒッペアの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "summary": "アルゴ船乗員の母系に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-eupolemia-82",
+      "en": "Eupolemia",
+      "name": "エウポレミア（アイタリデスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14話",
+      "summary": "ミュルミドンの娘とされる。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-hodoedocus-83",
+      "en": "Hodoedocus",
+      "name": "ホドイドコス（オイレウスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "summary": "オイレウスの父と記される。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-agrianome-84",
+      "en": "Agrianome",
+      "name": "アグリアノメ（オイレウスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "summary": "ペルセオンの娘とする系譜。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-perseon-85",
+      "en": "Perseon",
+      "name": "ペルセオン（アグリアノメの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.2話",
+      "summary": "アルゴ船の乗員系譜に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-nausidame-86",
+      "en": "Nausidame",
+      "name": "ナウシダメ（アウゲイアスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "summary": "アンピダマスの娘とする系譜。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-laocoon-87",
+      "en": "Laocoon",
+      "name": "ラオコオン（オイネウスの兄弟）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "summary": "ポルタオンの子として列挙される。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-blanirus-88",
+      "en": "Blanirus",
+      "name": "ブラニロス（ヘレネの求婚者）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第81話",
+      "summary": "求婚者一覧に現れる名。原語表記は要精査。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-melphis-89",
+      "en": "Melphis",
+      "name": "メルピス（メリオネスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "モロスとの子メリオネスの母とする説。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-demonassa-90",
+      "en": "Demonassa",
+      "name": "デモナッサ（ピロクテテスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "ポイアスとの子ピロクテテスの母とする系譜。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-lacritus-91",
+      "en": "Lacritus",
+      "name": "ラクリトス（レイトスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "レイトスの父とする系譜。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-areilycus-92",
+      "en": "Areilycus",
+      "name": "アレイリュコス（アルケシラオスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "トロイア遠征参加者の系譜に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-theobula-93",
+      "en": "Theobula",
+      "name": "テオブラ（アルケシラオスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "アルケシラオスの母とされる。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-pernis-94",
+      "en": "Pernis",
+      "name": "ペルニス（イアルメノスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "イアルメノスの出生異説に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-imanerete-95",
+      "en": "Imanerete",
+      "name": "イマネレテ（エレペノルの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "遠征参加者の系譜に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-iotis-96",
+      "en": "Iotis",
+      "name": "イオティス（アガペノルの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "アンカイオスとの子アガペノルの母。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-onesimachus-97",
+      "en": "Onesimachus",
+      "name": "オネシマコス（アマリュンケウスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "アマリュンケウスの父と記される。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-peloris-98",
+      "en": "Peloris",
+      "name": "ペロリス（ポリュクセノスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "アガステネスとの子の母とする説。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-eustyoche-99",
+      "en": "Eustyoche",
+      "name": "エウステュオケ（メゲスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "ピュレウスとの子メゲスの母とする説。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-ocitus-100",
+      "en": "Ocitus",
+      "name": "オキトス（キュクノスの父）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "遠征参加者一覧の系譜に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-aurophites-101",
+      "en": "Aurophites",
+      "name": "アウロピテス（キュクノスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "遠征参加者一覧の系譜に登場。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-aglaie-102",
+      "en": "Aglaie",
+      "name": "アグライエ（ニレウスの母）",
+      "type": "精霊",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "カロポスとの子ニレウスの母とされる。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-diaphorus-103",
+      "en": "Diaphorus",
+      "name": "ディアポロス（遠征の裁判役）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第97話",
+      "summary": "トロイア遠征参加者の一覧に登場する裁判役。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-cothonea-104",
+      "en": "Cothonea",
+      "name": "コトネア（トリプトレモスの母）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "summary": "エレウシヌスの妻とする異説。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-eleusinus-105",
+      "en": "Eleusinus",
+      "name": "エレウシヌス（トリプトレモスの父）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "summary": "デメテルが訪れる王とする異説。 ヒュギヌスのラテン語系伝承として扱う。"
+    },
+    {
+      "id": "gr-v40-juno-and-the-sandal-106",
+      "en": "Juno and the sandal",
+      "name": "ユノとイアソンの片方の履物",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第13話",
+      "summary": "老女姿のユノを助けた行為を片方の履物の由来とする。 ローマ時代の文献に基づく。"
+    },
+    {
+      "id": "gr-v40-proserpina-etna-107",
+      "en": "Proserpina Etna",
+      "name": "プロセルピナのエトナ山での誘拐説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第146話",
+      "summary": "花摘みの舞台をエトナ山とし、母と冥界で半年ずつ過ごすとする。 ローマ時代の文献に基づく。"
+    },
+    {
+      "id": "gr-v40-triptolemus-eleusinus-108",
+      "en": "Triptolemus Eleusinus",
+      "name": "トリプトレモスの出生・養育異説",
+      "type": "伝承の解釈・異説",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第147話",
+      "summary": "コトネアとエレウシヌスの子として養育され、穀物を広める伝承。 ローマ時代の文献に基づく。"
+    },
+    {
+      "id": "gr-v40-piren-109",
+      "en": "Piren",
+      "name": "ピレン（イオの父とする異説）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.1.3",
+      "summary": "ヘシオドスとアクシラオスに帰される、イオの父についての異説。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gr-v40-oenone-prophecy-19",
+      "to": "gr-oenone",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第4話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-oenone-prophecy-19",
+      "to": "gr-paris",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第4話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-oenone-prophecy-19",
+      "to": "gr-philoctetes",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第4話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pallene-marriage-contest-20",
+      "to": "gr-v40-pallene-2",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pallene-marriage-contest-20",
+      "to": "gr-v40-sithon-1",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pallene-marriage-contest-20",
+      "to": "gr-v40-clitus-4",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pallene-marriage-contest-20",
+      "to": "gr-v40-dryas-3",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-antileon-of-heraclea-21",
+      "to": "gr-v40-antileon-6",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第7話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-antileon-of-heraclea-21",
+      "to": "gr-v40-hipparinus-5",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第7話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-herippe-and-xanthus-22",
+      "to": "gr-v40-herippe-7",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-herippe-and-xanthus-22",
+      "to": "gr-v40-xanthus-8",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-daphne-daughter-of-amyclas-23",
+      "to": "gr-amyclas",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第15話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-daphne-daughter-of-amyclas-23",
+      "to": "gr-v40-leucippus-10",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第15話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-daphne-daughter-of-amyclas-23",
+      "to": "gr-apollo",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第15話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-nanis-and-sardis-25",
+      "to": "gr-v40-nanis-11",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第22話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-chilonis-of-sparta-26",
+      "to": "gr-v40-chilonis-12",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第23話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-chilonis-of-sparta-26",
+      "to": "gr-v40-cleonymus-13",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第23話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-chilonis-of-sparta-26",
+      "to": "gr-v40-acrotatus-14",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第23話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-hipparinus-of-syracuse-27",
+      "to": "gr-v40-achaeus-16",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第24話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-phayllus-and-the-necklace-28",
+      "to": "gr-v40-phayllus-17",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第25話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-phayllus-and-the-necklace-28",
+      "to": "gr-v40-ariston-18",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第25話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-phayllus-and-the-necklace-28",
+      "to": "gr-eriphyle",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第25話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pallene-2",
+      "to": "gr-v40-clitus-4",
+      "kind": "婚姻（資料別）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第6話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-herippe-7",
+      "to": "gr-v40-xanthus-8",
+      "kind": "婚姻（資料別）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第8話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-chilonis-12",
+      "to": "gr-v40-cleonymus-13",
+      "kind": "婚姻（資料別）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第23話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-minotaur-rationalization-30",
+      "to": "gr-minotaur",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第2章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-minotaur-rationalization-30",
+      "to": "gr-minos",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第2章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-minotaur-rationalization-30",
+      "to": "gr-pasiphae",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第2章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-spartoi-rationalization-31",
+      "to": "gr-cadmus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第3章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-sphinx-rationalization-32",
+      "to": "gr-sphinx",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第4章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-sphinx-rationalization-32",
+      "to": "gr-oedipus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第4章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-sphinx-rationalization-32",
+      "to": "gr-cadmus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第4章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-actaeon-rationalization-34",
+      "to": "gr-actaeon",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第6章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-diomedes-horses-rationalization-35",
+      "to": "gr-mares-diomedes",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第7章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-caeneus-rationalization-38",
+      "to": "gr-caeneus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第10章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-cycnus-rationalization-39",
+      "to": "gr-v35-cycnus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第11章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-icarus-rationalization-40",
+      "to": "gr-icarus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第12章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-icarus-rationalization-40",
+      "to": "gr-daedalus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第12章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-atalanta-rationalization-41",
+      "to": "gr-atalanta",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第13章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-atalanta-rationalization-41",
+      "to": "gr-melanion",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第13章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-trojan-horse-rationalization-44",
+      "to": "gr-trojan-horse",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第16章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-aeolus-rationalization-45",
+      "to": "gr-odysseus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第17章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-hesperides-rationalization-46",
+      "to": "gr-hesperides",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第18章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-hesperides-rationalization-46",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第18章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-hecatoncheires-rationalization-47",
+      "to": "gr-cottus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第19章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-scylla-rationalization-48",
+      "to": "gr-odysseus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第20章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-daedalus-statues-rationalization-49",
+      "to": "gr-daedalus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第21章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pegasus-rationalization-52",
+      "to": "gr-pegasus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第28章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pegasus-rationalization-52",
+      "to": "gr-chimera",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第28章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pegasus-rationalization-52",
+      "to": "gr-bellerophon",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第28章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pelops-winged-horses-rationalization-53",
+      "to": "gr-pelops",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第29章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-golden-fleece-rationalization-54",
+      "to": "gr-golden-fleece",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第30章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-golden-fleece-rationalization-54",
+      "to": "gr-phrixus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第30章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-golden-fleece-rationalization-54",
+      "to": "gr-jason",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第30章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-orpheus-rationalization-56",
+      "to": "gr-orpheus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第33章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-pandora-rationalization-57",
+      "to": "gr-pandora",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第34章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-cetus-rationalization-59",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第37章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-hydra-rationalization-60",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第38章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-cerberus-rationalization-61",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第39章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-alcestis-rationalization-62",
+      "to": "gr-admetus",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第40章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-alcestis-rationalization-62",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第40章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-omphale-rationalization-63",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第44章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-amalthea-horn-rationalization-64",
+      "to": "gr-heracles",
+      "kind": "合理化の対象",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v40-palaephatus",
+          "loc": "第45章"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-juno-and-the-sandal-106",
+      "to": "gr-jason",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-juno-and-the-sandal-106",
+      "to": "gr-hera",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-proserpina-etna-107",
+      "to": "gr-persephone",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第146話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-proserpina-etna-107",
+      "to": "gr-demeter",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第146話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-proserpina-etna-107",
+      "to": "gr-hades",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第146話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-triptolemus-eleusinus-108",
+      "to": "gr-triptolemus",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第147話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-triptolemus-eleusinus-108",
+      "to": "gr-v40-cothonea-104",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第147話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v40-triptolemus-eleusinus-108",
+      "to": "gr-v40-eleusinus-105",
+      "kind": "関連する伝承",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-hyginus",
+          "loc": "第147話"
+        }
+      ]
+    }
+  ],
+  "families": [
+    [
+      "gr-v40-sithon-1",
+      "gr-v40-pallene-2",
+      "src-gr-v39-parthenius",
+      "第6話"
+    ]
+  ],
+  "audit": [
+    {
+      "id": "gr-v39-antiochus-src-gr-v33-library-tei-2-4-5-1",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-mestor-src-gr-v33-library-tei-2-4-5-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-amphimachus-src-gr-v33-library-tei-2-4-5-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-archelaus-src-gr-v33-library-tei-2-4-5-4",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-alcyone-src-gr-v33-library-tei-2-4-5-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-medusa-src-gr-v33-library-tei-2-4-5-6",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eurymedon-src-gr-v33-library-tei-3-1-2-7",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-chryses-src-gr-v33-library-tei-3-1-2-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-antiphus-src-gr-v33-library-tei-3-12-5-9",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hipponous-src-gr-v33-library-tei-3-12-5-10",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-melanippus-src-gr-v33-library-tei-3-12-5-11",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hippothous-src-gr-v33-library-tei-3-12-5-12",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-chersidamas-src-gr-v33-library-tei-3-12-5-14",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-evagoras-src-gr-v33-library-tei-3-12-5-15",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-mestor-src-gr-v33-library-tei-3-12-5-16",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lycaon-src-gr-v33-library-tei-3-12-5-17",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-dryops-src-gr-v33-library-tei-3-12-5-18",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-bias-src-gr-v33-library-tei-3-12-5-19",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-chromius-src-gr-v33-library-tei-3-12-5-20",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-echephron-src-gr-v33-library-tei-3-12-5-21",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-idomeneus-src-gr-v33-library-tei-3-12-5-22",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hyperion-src-gr-v33-library-tei-3-12-5-23",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-ascanius-src-gr-v33-library-tei-3-12-5-24",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-aretus-src-gr-v33-library-tei-3-12-5-25",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-medusa-src-gr-v33-library-tei-3-12-5-26",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lysimache-src-gr-v33-library-tei-3-12-5-27",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-amphidamas-src-gr-v33-library-tei-3-9-2-28",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.9.2",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-procris-src-gr-v33-library-tei-2-7-8-29",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eumedes-src-gr-v33-library-tei-2-7-8-30",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eurybia-src-gr-v33-library-tei-2-7-8-31",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-archemachus-src-gr-v33-library-tei-2-7-8-32",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-laomedon-src-gr-v33-library-tei-2-7-8-33",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eurypylus-src-gr-v33-library-tei-2-7-8-34",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-chryseis-src-gr-v33-library-tei-2-7-8-35",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hippo-src-gr-v33-library-tei-2-7-8-36",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-olympus-src-gr-v33-library-tei-2-7-8-37",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-stratonice-src-gr-v33-library-tei-2-7-8-38",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-iphis-src-gr-v33-library-tei-2-7-8-39",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-antiphus-src-gr-v33-library-tei-2-7-8-40",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-antiope-src-gr-v33-library-tei-2-7-8-41",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-erato-src-gr-v33-library-tei-2-7-8-42",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-nicippe-src-gr-v33-library-tei-2-7-8-43",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-praxithea-src-gr-v33-library-tei-2-7-8-44",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-bucolus-src-gr-v33-library-tei-2-7-8-46",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "英訳名・章節一致",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lyrcus-src-gr-v39-parthenius--1--48",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-heilebia-src-gr-v39-parthenius--1--49",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-aegialus-src-gr-v39-parthenius--1--50",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-basilus-src-gr-v39-parthenius--1--51",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-polymela-src-gr-v39-parthenius--2--52",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-diores-src-gr-v39-parthenius--2--53",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-euhippe-src-gr-v39-parthenius--3--54",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-tyrimmas-src-gr-v39-parthenius--3--55",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-euryalus-src-gr-v39-parthenius--3--56",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-xanthius-src-gr-v39-parthenius--5--57",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第5話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-polycrite-src-gr-v39-parthenius--9--58",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-diognetus-src-gr-v39-parthenius--9--59",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-polycles-src-gr-v39-parthenius--9--60",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-cyanippus-src-gr-v39-parthenius--10--61",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-pharax-src-gr-v39-parthenius--10--62",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-leucone-src-gr-v39-parthenius--10--63",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-tragasia-src-gr-v39-parthenius--11--64",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第11話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-calchus-src-gr-v39-parthenius--12--65",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第12話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-therager-src-gr-v39-parthenius--13--66",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-harpalyce-src-gr-v39-parthenius--13--67",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-phobius-src-gr-v39-parthenius--14--68",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-phrygius-src-gr-v39-parthenius--14--69",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-philobia-src-gr-v39-parthenius--16--70",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-munitus-src-gr-v39-parthenius--16--71",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hypsicreon-src-gr-v39-parthenius--18--72",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第18話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-promedon-src-gr-v39-parthenius--18--73",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第18話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-scellis-src-gr-v39-parthenius--19--74",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-agassamenus-src-gr-v39-parthenius--19--75",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-hecetor-src-gr-v39-parthenius--19--76",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-pancrato-src-gr-v39-parthenius--19--77",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-helice-src-gr-v39-parthenius--20--78",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第20話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-pisidice-src-gr-v39-parthenius--21--79",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第21話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-trambelus-src-gr-v39-parthenius--26--80",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-apriate-src-gr-v39-parthenius--26--81",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-alcinoe-src-gr-v39-parthenius--27--82",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-nicandra-src-gr-v39-parthenius--27--83",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "status": "選定話の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-larisa-src-gr-v39-parthenius--28--84",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第28話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-piasus-src-gr-v39-parthenius--28--85",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第28話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-echenais-src-gr-v39-parthenius--29--86",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第29話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-bretannus-src-gr-v39-parthenius--30--87",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-celtine-src-gr-v39-parthenius--30--88",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-celtus-src-gr-v39-parthenius--30--89",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-dimoetes-src-gr-v39-parthenius--31--90",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第31話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-evopis-src-gr-v39-parthenius--31--91",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第31話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-anthippe-src-gr-v39-parthenius--32--92",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-cichyrus-src-gr-v39-parthenius--32--93",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-epirus-src-gr-v39-parthenius--32--94",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-assaon-src-gr-v39-parthenius--33--95",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-philottus-src-gr-v39-parthenius--33--96",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-corythus-src-gr-v39-parthenius--34--97",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第34話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lycastus-src-gr-v39-parthenius--35--98",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eulimene-src-gr-v39-parthenius--35--99",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-apterus-src-gr-v39-parthenius--35--100",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-cydon-src-gr-v39-parthenius--35--101",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-arganthone-src-gr-v39-parthenius--36--102",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第36話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lyrcus-oracle-src-gr-v39-parthenius--1--103",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-polymela-and-odysseus-src-gr-v39-parthenius--2--104",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-euhippe-and-euryalus-src-gr-v39-parthenius--3--105",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-cyanippus-and-leucone-src-gr-v39-parthenius--10--106",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-calchus-and-circe-src-gr-v39-parthenius--12--107",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第12話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-harpalyce-transformation-src-gr-v39-parthenius--13--108",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-antheus-of-miletus-src-gr-v39-parthenius--14--109",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-laodice-and-acamas-src-gr-v39-parthenius--16--110",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-pancrato-of-naxos-src-gr-v39-parthenius--19--111",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-apriate-and-trambelus-src-gr-v39-parthenius--26--112",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-alcinoe-and-athena-src-gr-v39-parthenius--27--113",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-celtine-and-heracles-src-gr-v39-parthenius--30--114",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-cichyrus-founding-src-gr-v39-parthenius--32--115",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-assaon-and-niobe-src-gr-v39-parthenius--33--116",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-eulimene-oracle-src-gr-v39-parthenius--35--117",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-arganthone-and-rhesus-src-gr-v39-parthenius--36--118",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第36話",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-epiphron-src-gr-v39-hyginus-0-2-119",
+      "source": "src-gr-v39-hyginus",
+      "loc": "0.2",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lysimeles-src-gr-v39-hyginus-0-2-120",
+      "source": "src-gr-v39-hyginus",
+      "loc": "0.2",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-emphytus-src-gr-v39-hyginus-p-4-121",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-theodamas-src-gr-v39-hyginus-p-4-122",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-colophonus-src-gr-v39-hyginus-p-4-123",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-stilbo-src-gr-v39-hyginus-p-5-124",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lyris-src-gr-v39-hyginus-p-5-125",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-limnoria-src-gr-v39-hyginus-p-7-126",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-iaera-src-gr-v39-hyginus-p-7-127",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-amphithoe-src-gr-v39-hyginus-p-7-128",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-dexamene-src-gr-v39-hyginus-p-7-129",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-callianassa-src-gr-v39-hyginus-p-7-130",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-apseudes-src-gr-v39-hyginus-p-7-131",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-ianassa-src-gr-v39-hyginus-p-7-132",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-amathia-src-gr-v39-hyginus-p-7-133",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-drymo-src-gr-v39-hyginus-p-7-134",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-ligea-src-gr-v39-hyginus-p-7-135",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-phyllodoce-src-gr-v39-hyginus-p-7-136",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-lycorias-src-gr-v39-hyginus-p-7-137",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-deiopea-src-gr-v39-hyginus-p-7-138",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-creneis-src-gr-v39-hyginus-p-7-139",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-molpe-src-gr-v39-hyginus-p-30-140",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.30",
+      "status": "選定序文の英訳名確認",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-helie-src-gr-v39-hyginus-p-35-141",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.35",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    },
+    {
+      "id": "gr-v39-aetherie-src-gr-v39-hyginus-p-35-142",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.35",
+      "status": "個別本文の再照合待ち",
+      "note": "名称・所在のみ。説明・同一性・全系譜の正確性は別途確認。"
+    }
+  ],
+  "review": [
+    {
+      "en": "Oria",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "status": "表記確認・保留",
+      "note": "英訳TEIの連結表記を確認。原語・校訂版との照合が必要。",
+      "target": null
+    },
+    {
+      "en": "Pyrippe",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "status": "表記確認・保留",
+      "note": "英訳TEIの連結表記を確認。原語・校訂版との照合が必要。",
+      "target": null
+    },
+    {
+      "en": "Piren",
+      "loc": "2.1.3",
+      "source": "src-gr-v33-library-tei",
+      "status": "新規登録",
+      "note": "偽アポロドロスの該当節に名前と関係を確認。",
+      "target": "gr-v40-piren-109"
+    },
+    {
+      "en": "Hippolyte",
+      "loc": "第34話",
+      "source": "src-gr-v34b-al",
+      "status": "継続保留",
+      "note": "原語・表記・同一性の確認待ち",
+      "target": null
+    },
+    {
+      "en": "Deino",
+      "loc": "第22話",
+      "source": "src-gr-v34b-al",
+      "status": "継続保留",
+      "note": "原語・表記・同一性の確認待ち",
+      "target": null
+    },
+    {
+      "en": "Teleus",
+      "loc": "第13話",
+      "source": "src-gr-v39-parthenius",
+      "status": "継続保留",
+      "note": "原語・表記・同一性の確認待ち",
+      "target": null
+    },
+    {
+      "en": "Aero",
+      "loc": "第20話",
+      "source": "src-gr-v39-parthenius",
+      "status": "継続保留",
+      "note": "原語・表記・同一性の確認待ち",
+      "target": null
+    },
+    {
+      "en": "Elentes",
+      "loc": "p.4",
+      "source": "src-gr-v39-hyginus",
+      "status": "英訳名確認・保留",
+      "note": "ヒュギヌス序文の英訳に表記を確認したが、校訂・同一性が未確定。",
+      "target": null
+    },
+    {
+      "en": "Mophius",
+      "loc": "p.4",
+      "source": "src-gr-v39-hyginus",
+      "status": "英訳名確認・保留",
+      "note": "ヒュギヌス序文の英訳に表記を確認したが、校訂・同一性が未確定。",
+      "target": null
+    },
+    {
+      "en": "Themoises",
+      "loc": "p.4",
+      "source": "src-gr-v39-hyginus",
+      "status": "英訳名確認・保留",
+      "note": "ヒュギヌス序文の英訳に表記を確認したが、校訂・同一性が未確定。",
+      "target": null
+    },
+    {
+      "en": "Teschinoeno",
+      "loc": "p.5",
+      "source": "src-gr-v39-hyginus",
+      "status": "英訳名確認・保留",
+      "note": "ヒュギヌス序文の英訳に表記を確認したが、校訂・同一性が未確定。",
+      "target": null
+    },
+    {
+      "en": "Clitenneste",
+      "loc": "p.5",
+      "source": "src-gr-v39-hyginus",
+      "status": "英訳名確認・保留",
+      "note": "ヒュギヌス序文の英訳に表記を確認したが、校訂・同一性が未確定。",
+      "target": null
+    }
+  ],
+  "withheld": [
+    {
+      "en": "Leucippe",
+      "name": "レウキッペ（イピクロスの母とする説）",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "reason": "既存候補・同名の精査待ち",
+      "ids": [
+        "gr-v35-leucippe"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "source": "src-gr-v39-parthenius",
+      "selected": [
+        "第4話",
+        "第6話",
+        "第7話",
+        "第8話",
+        "第15話",
+        "第17話",
+        "第22話",
+        "第23話",
+        "第24話",
+        "第25話"
+      ],
+      "total": 36,
+      "note": "前版未採用10話の本文に基づく異説・人物の追加。全36話の網羅的精査ではない。"
+    },
+    {
+      "source": "src-gr-v40-palaephatus",
+      "selected": [
+        "第1章",
+        "第2章",
+        "第3章",
+        "第4章",
+        "第5章",
+        "第6章",
+        "第7章",
+        "第8章",
+        "第9章",
+        "第10章",
+        "第11章",
+        "第12章",
+        "第13章",
+        "第14章",
+        "第15章",
+        "第16章",
+        "第17章",
+        "第18章",
+        "第19章",
+        "第20章",
+        "第21章",
+        "第25章",
+        "第27章",
+        "第28章",
+        "第29章",
+        "第30章",
+        "第31章",
+        "第33章",
+        "第34章",
+        "第35章",
+        "第37章",
+        "第38章",
+        "第39章",
+        "第40章",
+        "第44章",
+        "第45章"
+      ],
+      "total": 45,
+      "note": "合理化解釈を選定。史実とは区別。46–52章は後代の付加とされる。"
+    },
+    {
+      "source": "src-gr-v39-hyginus",
+      "selected": [
+        "第1話",
+        "第3話",
+        "第21話",
+        "第14話",
+        "第14.2話",
+        "第14.3話",
+        "第81話",
+        "第97話",
+        "第147話",
+        "第13話",
+        "第146話"
+      ],
+      "total": null,
+      "note": "本編の選定話のみ。"
+    }
+  ],
+  "links": [
+    {
+      "source": "src-gr-v39-parthenius",
+      "status": "本文取得確認",
+      "url": "https://topostext.org/work.php?work_id=550"
+    },
+    {
+      "source": "src-gr-v39-hyginus",
+      "status": "本文取得確認",
+      "url": "https://topostext.org/work/206"
+    },
+    {
+      "source": "src-gr-v40-palaephatus",
+      "status": "本文取得確認",
+      "url": "https://topostext.org/work/808"
+    }
+  ]
+}
