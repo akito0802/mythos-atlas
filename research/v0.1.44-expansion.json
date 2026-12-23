@@ -1,0 +1,3578 @@
+{
+  "scope": "220項目の部分実装。『イリアス』英訳TEIに登場する未登録候補を人名・文脈照合し、古代宗教資料と讃歌の選定記述を追加。目録・照合表の加算なし。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v44-iliad-tei",
+      "title": "ホメロス『イリアス』Murray英訳 TEI",
+      "publisher": "Perseus Digital Library / A. T. Murray (1924)",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-eng3.xml",
+      "locator": "歌・TEI card開始行（card内の該当人物）",
+      "note": "英訳本文取得・人名所在と周辺文脈を照合。原語校合未実施。card開始行は該当箇所そのものの厳密な行番号ではない。"
+    },
+    {
+      "id": "src-gr-v44-gold-getty",
+      "title": "黄金板と冥界信仰（Getty解説）",
+      "publisher": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/news/golden-tickets-to-the-underworld/",
+      "locator": "Petelia tablet and afterlife instructions",
+      "note": "博物館解説（二次資料）。碑文原語・各黄金板の異読は未校合。"
+    },
+    {
+      "id": "src-gr-v44-derveni-unesco",
+      "title": "デルヴェニ・パピルス（UNESCO世界の記憶）",
+      "publisher": "UNESCO / Archaeological Museum of Thessaloniki",
+      "url": "https://www.unesco.org/en/memory-world/derveni-papyrus-oldest-book-europe?hub=1081",
+      "locator": "登録資料概要",
+      "note": "公式資料解説。原著の全文校訂版ではない。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v44-exadius-1",
+      "en": "Exadius",
+      "name": "エクサディオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "1.245（TEI card開始行）",
+      "summary": "ネストルがかつて交わった勇者の一人として挙げる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "1.245"
+    },
+    {
+      "id": "gr-v44-talthybius-2",
+      "en": "Talthybius",
+      "name": "タルテュビオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "1.312（TEI card開始行）",
+      "summary": "アガメムノンの伝令でエウリュバテスとともに使いを命じられる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "1.312"
+    },
+    {
+      "id": "gr-v44-azeus-3",
+      "en": "Azeus",
+      "name": "アゼウス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "2.511（TEI card開始行）",
+      "summary": "アクトルの父としてアスカラポスらの系譜に現れる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "2.511"
+    },
+    {
+      "id": "gr-v44-selepus-4",
+      "en": "Selepus",
+      "name": "セレポス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "2.653（TEI card開始行）",
+      "summary": "エウエノスの父、ミュネスらの祖父として語られる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "2.653"
+    },
+    {
+      "id": "gr-v44-teutamus-5",
+      "en": "Teutamus",
+      "name": "テウタモス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "2.819（TEI card開始行）",
+      "summary": "ペラスゴイのレトスの父として軍勢一覧に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "2.819"
+    },
+    {
+      "id": "gr-v44-ceas-6",
+      "en": "Ceas",
+      "name": "ケアス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "2.819（TEI card開始行）",
+      "summary": "トロイゼノスの父、キコネス指揮者エウペモスの祖父とされる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "2.819"
+    },
+    {
+      "id": "gr-v44-troezenus-7",
+      "en": "Troezenus",
+      "name": "トロイゼノス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "2.819（TEI card開始行）",
+      "summary": "ケアスの子で、キコネス指揮者エウペモスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "2.819"
+    },
+    {
+      "id": "gr-v44-helicaon-8",
+      "en": "Helicaon",
+      "name": "ヘリカオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "3.111（TEI card開始行）",
+      "summary": "アンテノルの子で、プリアモスの娘ラオディケの夫。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "3.111"
+    },
+    {
+      "id": "gr-v44-peiraeus-9",
+      "en": "Peiraeus",
+      "name": "ペイライオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.223（TEI card開始行）",
+      "summary": "プトレマイオスの父。アガメムノンの従者エウリュメドンの祖父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.223"
+    },
+    {
+      "id": "gr-v44-ptolemaeus-10",
+      "en": "Ptolemaeus",
+      "name": "プトレマイオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.223（TEI card開始行）",
+      "summary": "ペイライオスの子で、従者エウリュメドンの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.223"
+    },
+    {
+      "id": "gr-v44-ereuthalion-11",
+      "en": "Ereuthalion",
+      "name": "エレウタリオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.310（TEI card開始行）",
+      "summary": "若いネストルが対決した勇者として回想される。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.310"
+    },
+    {
+      "id": "gr-v44-maeon-12",
+      "en": "Maeon",
+      "name": "マイオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.350（TEI card開始行）",
+      "summary": "ハイモンの子で、テュデウスを待ち伏せした部隊の指揮者。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.350"
+    },
+    {
+      "id": "gr-v44-autophonus-13",
+      "en": "Autophonus",
+      "name": "アウトポノス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.350（TEI card開始行）",
+      "summary": "待ち伏せ部隊の指揮者ポリュポンテスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.350"
+    },
+    {
+      "id": "gr-v44-echepolus-14",
+      "en": "Echepolus",
+      "name": "エケポロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.446（TEI card開始行）",
+      "summary": "タリュシオスの子でトロイア側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.446"
+    },
+    {
+      "id": "gr-v44-thalysius-15",
+      "en": "Thalysius",
+      "name": "タリュシオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.446（TEI card開始行）",
+      "summary": "トロイア側の戦士エケポロスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.446"
+    },
+    {
+      "id": "gr-v44-anthemion-16",
+      "en": "Anthemion",
+      "name": "アンテミオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.446（TEI card開始行）",
+      "summary": "シモエイシオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.446"
+    },
+    {
+      "id": "gr-v44-simoeisius-17",
+      "en": "Simoeisius",
+      "name": "シモエイシオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.446（TEI card開始行）",
+      "summary": "アンテミオンの子。シモエイス川のほとりで生まれたと語られる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.446"
+    },
+    {
+      "id": "gr-v44-leucus-18",
+      "en": "Leucus",
+      "name": "レウコス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.488（TEI card開始行）",
+      "summary": "オデュッセウスの仲間として戦闘場面に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.488"
+    },
+    {
+      "id": "gr-v44-imbrasus-19",
+      "en": "Imbrasus",
+      "name": "インブラソス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "4.517（TEI card開始行）",
+      "summary": "トラキア側指揮者ペイロスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "4.517"
+    },
+    {
+      "id": "gr-v44-dares-20",
+      "en": "Dares",
+      "name": "ダレス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.1（TEI card開始行）",
+      "summary": "ヘパイストスの神官。ペゲウスとイダイオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.1"
+    },
+    {
+      "id": "gr-v44-borus-21",
+      "en": "Borus",
+      "name": "ボロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "マイオニア出身のパイストスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-scamandrius-22",
+      "en": "Scamandrius",
+      "name": "スカマンドリオス（ストロピオスの子）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "狩猟に秀でたストロピオスの子として登場。ヘクトルの子とは区別する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-strophius-23",
+      "en": "Strophius",
+      "name": "ストロピオス（狩人の父）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "狩人スカマンドリオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-phereclus-24",
+      "en": "Phereclus",
+      "name": "ペレクロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "テクトンの子で工芸に秀でたトロイア側の人物。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-tecton-25",
+      "en": "Tecton",
+      "name": "テクトン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "ハルモンの子でペレクロスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-harmon-26",
+      "en": "Harmon",
+      "name": "ハルモン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "テクトンの父でペレクロスの祖父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-pedaeus-27",
+      "en": "Pedaeus",
+      "name": "ペダイオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "アンテノルの子でテアノに養育されたと語られる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-hypsenor-28",
+      "en": "Hypsenor",
+      "name": "ヒュプセノル（ドロピオンの子）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "エウリュピュロスと対峙したドロピオンの子。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-dolopion-29",
+      "en": "Dolopion",
+      "name": "ドロピオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.43（TEI card開始行）",
+      "summary": "スカマンドロスの神官でヒュプセノルの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.43"
+    },
+    {
+      "id": "gr-v44-hypeiron-30",
+      "en": "Hypeiron",
+      "name": "ヒュペイロン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.121（TEI card開始行）",
+      "summary": "アステュノオスとともにディオメデスの戦闘場面に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.121"
+    },
+    {
+      "id": "gr-v44-pergasus-31",
+      "en": "Pergasus",
+      "name": "ペルガソス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.533（TEI card開始行）",
+      "summary": "アイネイアスの仲間デイコオンの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.533"
+    },
+    {
+      "id": "gr-v44-crethon-32",
+      "en": "Crethon",
+      "name": "クレトン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.533（TEI card開始行）",
+      "summary": "ディオクレスの子でギリシャ側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.533"
+    },
+    {
+      "id": "gr-v44-mydon-33",
+      "en": "Mydon",
+      "name": "ミュドン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.576（TEI card開始行）",
+      "summary": "アテュムニオスの子で御者として登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.576"
+    },
+    {
+      "id": "gr-v44-menesthes-34",
+      "en": "Menesthes",
+      "name": "メネステス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.576（TEI card開始行）",
+      "summary": "アンキアロスと同じ戦車にいたギリシャ側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.576"
+    },
+    {
+      "id": "gr-v44-anchialus-35",
+      "en": "Anchialus",
+      "name": "アンキアロス（第5歌）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.576（TEI card開始行）",
+      "summary": "メネステスと同じ戦車に乗る戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.576"
+    },
+    {
+      "id": "gr-v44-selagus-36",
+      "en": "Selagus",
+      "name": "セラゴス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.576（TEI card開始行）",
+      "summary": "パイソスに住んだアンピオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.576"
+    },
+    {
+      "id": "gr-v44-coeranus-37",
+      "en": "Coeranus",
+      "name": "コイラノス（リュキア側）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.668（TEI card開始行）",
+      "summary": "オデュッセウスと戦ったリュキア側の戦士たちの一人。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.668"
+    },
+    {
+      "id": "gr-v44-alcandrus-38",
+      "en": "Alcandrus",
+      "name": "アルカンドロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.668（TEI card開始行）",
+      "summary": "リュキア勢の一人。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.668"
+    },
+    {
+      "id": "gr-v44-halius-39",
+      "en": "Halius",
+      "name": "ハリオス（リュキア側）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.668（TEI card開始行）",
+      "summary": "リュキア勢の一人。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.668"
+    },
+    {
+      "id": "gr-v44-prytanis-40",
+      "en": "Prytanis",
+      "name": "プリュタニス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.668（TEI card開始行）",
+      "summary": "リュキア勢の一人。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.668"
+    },
+    {
+      "id": "gr-v44-pelagon-41",
+      "en": "Pelagon",
+      "name": "ペラゴン（サルペドンの仲間）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "5.668（TEI card開始行）",
+      "summary": "負傷したサルペドンを介抱する仲間として登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "5.668"
+    },
+    {
+      "id": "gr-v44-axylus-42",
+      "en": "Axylus",
+      "name": "アクシュロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "テウトラスの子。アリスベに住む裕福な人物。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-teuthras-43",
+      "en": "Teuthras",
+      "name": "テウトラス（アクシュロスの父）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "アリスベに住むアクシュロスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-dresus-44",
+      "en": "Dresus",
+      "name": "ドレソス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "エウリュアロスと戦ったトロイア側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-opheltius-45",
+      "en": "Opheltius",
+      "name": "オペルティオス（第6歌）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "ドレソスとともにエウリュアロスの戦闘場面に登場。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-astyalus-46",
+      "en": "Astyalus",
+      "name": "アステュアロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "ポリュポイテスの戦闘場面に登場。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-pidytes-47",
+      "en": "Pidytes",
+      "name": "ピデュテス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "ペルコテ出身でオデュッセウスと戦った人物。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-aretaon-48",
+      "en": "Aretaon",
+      "name": "アレタオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "テウクロスの戦闘場面に登場する戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-ablerus-49",
+      "en": "Ablerus",
+      "name": "アブレロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "アンティロコスの戦闘場面に登場する戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-elatus-50",
+      "en": "Elatus",
+      "name": "エラトス（ペダソスの戦士）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "サトニオエイス川沿いのペダソスに住んだ人物。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-melanthius-51",
+      "en": "Melanthius",
+      "name": "メランティオス（第6歌）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "6.1（TEI card開始行）",
+      "summary": "エウリュピュロスの戦闘場面に登場する戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "6.1"
+    },
+    {
+      "id": "gr-v44-areithous-52",
+      "en": "Areithous",
+      "name": "アレイトオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "7.1（TEI card開始行）",
+      "summary": "メネスティオスの父で棍棒の勇者とされる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "7.1"
+    },
+    {
+      "id": "gr-v44-menesthius-53",
+      "en": "Menesthius",
+      "name": "メネスティオス（アレイトオスの子）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "7.1（TEI card開始行）",
+      "summary": "アレイトオスとピュロメドゥサの子。アルネに住む。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "7.1"
+    },
+    {
+      "id": "gr-v44-eioneus-54",
+      "en": "Eioneus",
+      "name": "エイオネウス（第7歌）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "7.1（TEI card開始行）",
+      "summary": "ヘクトルと対峙した戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "7.1"
+    },
+    {
+      "id": "gr-v44-iphinous-55",
+      "en": "Iphinous",
+      "name": "イピノオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "7.1（TEI card開始行）",
+      "summary": "デクシオスの子。リュキアのグラウコスとの戦闘場面に登場。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "7.1"
+    },
+    {
+      "id": "gr-v44-dexios-56",
+      "en": "Dexios",
+      "name": "デクシオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "7.1（TEI card開始行）",
+      "summary": "イピノオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "7.1"
+    },
+    {
+      "id": "gr-v44-eniopeus-57",
+      "en": "Eniopeus",
+      "name": "エニオペウス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "8.112（TEI card開始行）",
+      "summary": "テバイオスの子でヘクトルの御者。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "8.112"
+    },
+    {
+      "id": "gr-v44-thebaeus-58",
+      "en": "Thebaeus",
+      "name": "テバイオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "8.112（TEI card開始行）",
+      "summary": "ヘクトルの御者エニオペウスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "8.112"
+    },
+    {
+      "id": "gr-v44-phradraon-59",
+      "en": "Phradraon",
+      "name": "プラドラオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "8.245（TEI card開始行）",
+      "summary": "トロイア側の戦士アゲラオスの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "8.245"
+    },
+    {
+      "id": "gr-v44-echius-60",
+      "en": "Echius",
+      "name": "エキオス（メキステウスの父）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "8.292（TEI card開始行）",
+      "summary": "メキステウスの父として登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "8.292"
+    },
+    {
+      "id": "gr-v44-bienor-61",
+      "en": "Bienor",
+      "name": "ビエノル（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.84（TEI card開始行）",
+      "summary": "アガメムノンの戦闘場面に登場するトロイア側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.84"
+    },
+    {
+      "id": "gr-v44-iphidamas-62",
+      "en": "Iphidamas",
+      "name": "イピダマス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.210（TEI card開始行）",
+      "summary": "アンテノルの子。トラキアで育ったと語られる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.210"
+    },
+    {
+      "id": "gr-v44-asaeus-63",
+      "en": "Asaeus",
+      "name": "アサイオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "ヘクトルの攻勢におけるギリシャ側の指揮者として列挙される。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-opites-64",
+      "en": "Opites",
+      "name": "オピテス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "ヘクトルの攻勢におけるギリシャ側の指揮者として列挙される。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-aesymnus-65",
+      "en": "Aesymnus",
+      "name": "アイシュムノス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "ヘクトルの攻勢におけるギリシャ側の指揮者として列挙される。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-orus-66",
+      "en": "Orus",
+      "name": "オロス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "ヘクトルの攻勢におけるギリシャ側の指揮者として列挙される。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-molion-67",
+      "en": "Molion",
+      "name": "モリオン（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "王族の従者としてオデュッセウスとの戦闘場面に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-hippodamus-68",
+      "en": "Hippodamus",
+      "name": "ヒッポダモス（第11歌）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "オデュッセウスとの戦闘場面に登場する戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-hypeirochus-69",
+      "en": "Hypeirochus",
+      "name": "ヒュペイロコス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.291（TEI card開始行）",
+      "summary": "ヒッポダモスとともにオデュッセウスの戦闘場面に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.291"
+    },
+    {
+      "id": "gr-v44-agastrophus-70",
+      "en": "Agastrophus",
+      "name": "アガストロポス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.336（TEI card開始行）",
+      "summary": "パイオンの子。ディオメデスの戦闘場面に登場する。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.336"
+    },
+    {
+      "id": "gr-v44-socus-71",
+      "en": "Socus",
+      "name": "ソコス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.411（TEI card開始行）",
+      "summary": "ヒッパソスの子で兄弟を助けようとした戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.411"
+    },
+    {
+      "id": "gr-v44-pandocus-72",
+      "en": "Pandocus",
+      "name": "パンドコス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.489（TEI card開始行）",
+      "summary": "大アイアスの戦闘場面に登場するトロイア側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.489"
+    },
+    {
+      "id": "gr-v44-pyrasus-73",
+      "en": "Pyrasus",
+      "name": "ピュラソス（第11歌の戦士）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.489（TEI card開始行）",
+      "summary": "大アイアスの戦闘場面に登場するトロイア側の戦士。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.489"
+    },
+    {
+      "id": "gr-v44-apisaon-74",
+      "en": "Apisaon",
+      "name": "アピサオン（パウシオスの子）（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.575（TEI card開始行）",
+      "summary": "パウシオスの子で軍勢の指揮者とされる。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.575"
+    },
+    {
+      "id": "gr-v44-phausius-75",
+      "en": "Phausius",
+      "name": "パウシオス（イリアス）",
+      "type": "神話上の人物",
+      "source": "src-gr-v44-iliad-tei",
+      "loc": "11.575（TEI card開始行）",
+      "summary": "アピサオンの父。 『イリアス』Murray英訳の該当場面に基づく。日本語表記は暫定。",
+      "card": "11.575"
+    },
+    {
+      "id": "gr-v44-petelia-gold-leaf-76",
+      "en": "Petelia gold leaf",
+      "name": "ペテリアの黄金板",
+      "type": "宗教・文化資料",
+      "source": "src-gr-v44-gold-getty",
+      "loc": "Petelia gold tablet",
+      "summary": "南イタリア出土の冥界案内の黄金板。死者に泉の選択と記憶の水に関する指示を与える。Gettyの博物館解説に基づく。碑文の原語校合未実施。"
+    },
+    {
+      "id": "gr-v44-derveni-papyrus-77",
+      "en": "Derveni Papyrus",
+      "name": "デルヴェニ・パピルス",
+      "type": "宗教・文化資料",
+      "source": "src-gr-v44-derveni-unesco",
+      "loc": "登録資料概要",
+      "summary": "古代ギリシャ宗教・哲学を研究するための重要な写本。オルペウスに帰された詩の古い成立を示す資料としてUNESCO世界の記憶に2015年登録。本文の翻訳・断片復元は未収録。"
+    },
+    {
+      "id": "gr-v44-ouranos-parent-of-time-hymn-78",
+      "en": "Ouranos parent of time hymn",
+      "name": "天空を時の父とする讃歌",
+      "type": "宗教・文化資料",
+      "source": "src-gr-v42-orphic",
+      "loc": "第4篇",
+      "summary": "天空を時の父、世界を包む永続的な力として呼ぶ。 Taylor英訳の該当本文を参照。"
+    },
+    {
+      "id": "gr-v44-selene-dual-form-hymn-79",
+      "en": "Selene dual form hymn",
+      "name": "月の二性と借りた光（讃歌）",
+      "type": "宗教・文化資料",
+      "source": "src-gr-v42-orphic",
+      "loc": "第9篇",
+      "summary": "月の神を男女両性と表現し、借り受けた光および満ち欠けを語る。 Taylor英訳の該当本文を参照。"
+    },
+    {
+      "id": "gr-v44-nature-self-parent-hymn-80",
+      "en": "Nature self parent hymn",
+      "name": "自然の自己生成と宇宙の結合",
+      "type": "宗教・文化資料",
+      "source": "src-gr-v42-orphic",
+      "loc": "第10篇",
+      "summary": "自然を父なき自己の父、世界を結ぶ力と表現する。 Taylor英訳の該当本文を参照。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "gr-v44-exadius-1",
+      "to": "gr-v25-i1",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "1.245（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-talthybius-2",
+      "to": "gr-agamemnon",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "1.312（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-talthybius-2",
+      "to": "gr-v25-i1",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "1.312（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-azeus-3",
+      "to": "gr-v25-i2",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "2.511（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-selepus-4",
+      "to": "gr-v25-i2",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "2.653（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-teutamus-5",
+      "to": "gr-v25-i2",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "2.819（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ceas-6",
+      "to": "gr-v25-i2",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "2.819（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-troezenus-7",
+      "to": "gr-v25-i2",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "2.819（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-helicaon-8",
+      "to": "gr-antenor",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "3.111（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-helicaon-8",
+      "to": "gr-v25-i3",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "3.111（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-peiraeus-9",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.223（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ptolemaeus-10",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.223（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ereuthalion-11",
+      "to": "gr-nestor",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.310（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ereuthalion-11",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.310（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-maeon-12",
+      "to": "gr-tydeus",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.350（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-maeon-12",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.350（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-autophonus-13",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.350（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-echepolus-14",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.446（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-thalysius-15",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.446（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-anthemion-16",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.446（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-simoeisius-17",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.446（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-leucus-18",
+      "to": "gr-odysseus",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.488（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-leucus-18",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.488（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-imbrasus-19",
+      "to": "gr-v25-i4",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "4.517（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-dares-20",
+      "to": "gr-hephaestus",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-dares-20",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-borus-21",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-scamandrius-22",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-strophius-23",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-phereclus-24",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-tecton-25",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-harmon-26",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pedaeus-27",
+      "to": "gr-antenor",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pedaeus-27",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-hypsenor-28",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-dolopion-29",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.43（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-hypeiron-30",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.121（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pergasus-31",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.533（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-crethon-32",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.533（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-mydon-33",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.576（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-menesthes-34",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.576（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-anchialus-35",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.576（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-selagus-36",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.576（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-coeranus-37",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-alcandrus-38",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-halius-39",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-prytanis-40",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pelagon-41",
+      "to": "gr-sarpedon",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pelagon-41",
+      "to": "gr-v25-i5",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "5.668（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-axylus-42",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-teuthras-43",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-dresus-44",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-opheltius-45",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-astyalus-46",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pidytes-47",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-aretaon-48",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ablerus-49",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-elatus-50",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-melanthius-51",
+      "to": "gr-v25-i6",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "6.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-areithous-52",
+      "to": "gr-v25-i7",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "7.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-menesthius-53",
+      "to": "gr-v25-i7",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "7.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-eioneus-54",
+      "to": "gr-v25-i7",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "7.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-iphinous-55",
+      "to": "gr-v25-i7",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "7.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-dexios-56",
+      "to": "gr-v25-i7",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "7.1（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-eniopeus-57",
+      "to": "gr-hector",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "8.112（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-eniopeus-57",
+      "to": "gr-v25-i8",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "8.112（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-thebaeus-58",
+      "to": "gr-v25-i8",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "8.112（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-phradraon-59",
+      "to": "gr-v25-i8",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "8.245（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-echius-60",
+      "to": "gr-v25-i8",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "8.292（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-bienor-61",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.84（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-iphidamas-62",
+      "to": "gr-antenor",
+      "kind": "伝承の関連",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.210（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-iphidamas-62",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.210（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-asaeus-63",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-opites-64",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-aesymnus-65",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-orus-66",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-molion-67",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-hippodamus-68",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-hypeirochus-69",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.291（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-agastrophus-70",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.336（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-socus-71",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.411（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pandocus-72",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.489（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-pyrasus-73",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.489（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-apisaon-74",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.575（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-phausius-75",
+      "to": "gr-v25-i11",
+      "kind": "登場する歌",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v44-iliad-tei",
+          "loc": "11.575（TEI card開始行）"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-ouranos-parent-of-time-hymn-78",
+      "to": "gr-uranus",
+      "kind": "讃歌の関連",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v42-orphic",
+          "loc": "第4篇"
+        }
+      ]
+    },
+    {
+      "from": "gr-v44-selene-dual-form-hymn-79",
+      "to": "gr-selene",
+      "kind": "讃歌の関連",
+      "cat": "variant",
+      "refs": [
+        {
+          "id": "src-gr-v42-orphic",
+          "loc": "第9篇"
+        }
+      ]
+    }
+  ],
+  "families": [
+    [
+      "gr-v44-ceas-6",
+      "gr-v44-troezenus-7",
+      "src-gr-v44-iliad-tei",
+      "2.819（TEI card開始行）"
+    ],
+    [
+      "gr-v44-peiraeus-9",
+      "gr-v44-ptolemaeus-10",
+      "src-gr-v44-iliad-tei",
+      "4.223（TEI card開始行）"
+    ],
+    [
+      "gr-v44-thalysius-15",
+      "gr-v44-echepolus-14",
+      "src-gr-v44-iliad-tei",
+      "4.446（TEI card開始行）"
+    ],
+    [
+      "gr-v44-anthemion-16",
+      "gr-v44-simoeisius-17",
+      "src-gr-v44-iliad-tei",
+      "4.446（TEI card開始行）"
+    ],
+    [
+      "gr-v44-strophius-23",
+      "gr-v44-scamandrius-22",
+      "src-gr-v44-iliad-tei",
+      "5.43（TEI card開始行）"
+    ],
+    [
+      "gr-v44-harmon-26",
+      "gr-v44-tecton-25",
+      "src-gr-v44-iliad-tei",
+      "5.43（TEI card開始行）"
+    ],
+    [
+      "gr-v44-tecton-25",
+      "gr-v44-phereclus-24",
+      "src-gr-v44-iliad-tei",
+      "5.43（TEI card開始行）"
+    ],
+    [
+      "gr-v44-dolopion-29",
+      "gr-v44-hypsenor-28",
+      "src-gr-v44-iliad-tei",
+      "5.43（TEI card開始行）"
+    ],
+    [
+      "gr-v44-teuthras-43",
+      "gr-v44-axylus-42",
+      "src-gr-v44-iliad-tei",
+      "6.1（TEI card開始行）"
+    ],
+    [
+      "gr-v44-areithous-52",
+      "gr-v44-menesthius-53",
+      "src-gr-v44-iliad-tei",
+      "7.1（TEI card開始行）"
+    ],
+    [
+      "gr-v44-dexios-56",
+      "gr-v44-iphinous-55",
+      "src-gr-v44-iliad-tei",
+      "7.1（TEI card開始行）"
+    ],
+    [
+      "gr-v44-thebaeus-58",
+      "gr-v44-eniopeus-57",
+      "src-gr-v44-iliad-tei",
+      "8.112（TEI card開始行）"
+    ],
+    [
+      "gr-v44-phausius-75",
+      "gr-v44-apisaon-74",
+      "src-gr-v44-iliad-tei",
+      "11.575（TEI card開始行）"
+    ]
+  ],
+  "hymns": [
+    {
+      "n": 1,
+      "name": "ヘカテ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "序歌末尾",
+      "summary": "道・墓・海・天空に関わる女神を招き、世界の鍵を持つ守護者として儀礼への参加を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-0-3"
+    },
+    {
+      "n": 2,
+      "name": "プロテュライア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "1",
+      "summary": "出産の苦痛を和らげ、母と子を守る女神への祈り。供香はストラクスと記される。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-0-3"
+    },
+    {
+      "n": 3,
+      "name": "ニュクス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "2",
+      "summary": "神々と人の起源であり休息をもたらす夜に、薄闇の恐れを取り去るよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-0-3"
+    },
+    {
+      "n": 4,
+      "name": "ウラノス",
+      "status": "今回英訳本文の該当箇所確認",
+      "taylor": "3",
+      "summary": "天空を世界の起源・万物の父、宇宙を囲う力として称え、秘儀への恩恵を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-4-7"
+    },
+    {
+      "n": 5,
+      "name": "アイテル",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "4",
+      "summary": "天空の輝きと生命を育む熱を司るアイテルへの祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-4-7"
+    },
+    {
+      "n": 6,
+      "name": "プロトゴノス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "5",
+      "summary": "原初の卵から生まれる光の神を宇宙生成の力として讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-4-7"
+    },
+    {
+      "n": 7,
+      "name": "星々",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "6",
+      "summary": "夜の子である星々を運命に関わる聖なる光として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-4-7"
+    },
+    {
+      "n": 8,
+      "name": "ヘリオス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "7",
+      "summary": "太陽の戦車、季節の支配、正義と生命の光を一つの神的働きとして讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-8-11"
+    },
+    {
+      "n": 9,
+      "name": "セレネ",
+      "status": "今回英訳本文の該当箇所確認",
+      "taylor": "8",
+      "summary": "角を持つ月の女神を夜の光、満ち欠け、生命の実りと平和に結びつける。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-8-11"
+    },
+    {
+      "n": 10,
+      "name": "自然",
+      "status": "今回英訳本文の該当箇所確認",
+      "taylor": "9",
+      "summary": "自然を万物の母、自己に由来する父、世界全体を結ぶ生命の力と称える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-8-11"
+    },
+    {
+      "n": 11,
+      "name": "パン",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "10",
+      "summary": "山羊の足を持つパンを自然全体に及ぶ宇宙的な力として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-8-11"
+    },
+    {
+      "n": 12,
+      "name": "ヘラクレス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "11",
+      "summary": "昼夜を支える力と十二の功業を讃え、病や災いの軽減を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-12-16"
+    },
+    {
+      "n": 13,
+      "name": "クロノス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "12",
+      "summary": "生滅を繰り返す万物の根源としてクロノスを呼び、良い生涯と最期を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-12-16"
+    },
+    {
+      "n": 14,
+      "name": "レア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "13",
+      "summary": "プロトゴノスの娘とされるレアに、山野と獅子の車、神々の母として豊穣を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-12-16"
+    },
+    {
+      "n": 15,
+      "name": "ゼウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "14",
+      "summary": "大地と海と天を統べる始原・終極のゼウスに浄めと恩恵を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-12-16"
+    },
+    {
+      "n": 16,
+      "name": "ヘラ",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "15",
+      "summary": "大気と生命に関わるヘラの力を称え、儀礼への加護を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-12-16"
+    },
+    {
+      "n": 17,
+      "name": "ポセイドン",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "16",
+      "summary": "海と大地に及ぶポセイドンの力を讃え、航海や生活の安穏を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-17-21"
+    },
+    {
+      "n": 18,
+      "name": "冥界の王",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "17",
+      "summary": "冥界の王を大地の鍵と実りの支配者として呼び、ペルセポネとの伝承を語る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-17-21"
+    },
+    {
+      "n": 19,
+      "name": "雷鳴のゼウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "18",
+      "summary": "天地を震わせる雷鳴のゼウスに、その威力を人から遠ざけ平和を与えるよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-17-21"
+    },
+    {
+      "n": 20,
+      "name": "稲妻のゼウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "19",
+      "summary": "稲妻の光と破壊力を神聖なものとして呼び、好意を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-17-21"
+    },
+    {
+      "n": 21,
+      "name": "雲",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "20",
+      "summary": "雲の生成と雨の恵みに関わる力に大地の実りを願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-17-21"
+    },
+    {
+      "n": 22,
+      "name": "テテュス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "21",
+      "summary": "海の母テテュスに、波と水を巡る自然の働きを讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-22-26"
+    },
+    {
+      "n": 23,
+      "name": "ネレウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "22",
+      "summary": "五十のニンフを従え海底を司るネレウスに、震動を鎮め健康をもたらすよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-22-26"
+    },
+    {
+      "n": 24,
+      "name": "ネレイデス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "23",
+      "summary": "海の五十の娘たちを讃え、ディオニュソスやペルセポネの儀礼を明かした存在として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-22-26"
+    },
+    {
+      "n": 25,
+      "name": "プロテウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "24",
+      "summary": "形を変える物質と過去・現在・未来の知識をプロテウスに結びつける。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-22-26"
+    },
+    {
+      "n": 26,
+      "name": "ガイア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "25",
+      "summary": "万物を生み養う大地に豊作を願う。豆と香料を除く種子の供えを記す。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-22-26"
+    },
+    {
+      "n": 27,
+      "name": "神々の母",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "26",
+      "summary": "太鼓とフリュギアの母神のイメージを用い、祭礼への恩恵を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-27-31"
+    },
+    {
+      "n": 28,
+      "name": "ヘルメス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "27",
+      "summary": "ゼウスとマイアの子の伝令に、言葉・記憶・仕事の成功を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-27-31"
+    },
+    {
+      "n": 29,
+      "name": "ペルセポネ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "28",
+      "summary": "冥界の女王をディオニュソスの母、生命と死、春の実りの支配者として讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-27-31"
+    },
+    {
+      "n": 30,
+      "name": "ディオニュソス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "29",
+      "summary": "ゼウスとペルセポネから生まれる多形のディオニュソスを呼び、実りと無垢な生活を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-27-31"
+    },
+    {
+      "n": 31,
+      "name": "クレテス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "30",
+      "summary": "クレテスの武装した踊りと神聖な守護の力を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-27-31"
+    },
+    {
+      "n": 32,
+      "name": "アテナ",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "31",
+      "summary": "知恵・戦い・技芸に関わるアテナを呼び、儀礼への助けを願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-32-36"
+    },
+    {
+      "n": 33,
+      "name": "ニケ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "32",
+      "summary": "勝利を授け争いを終わらせるニケに、功績の成就を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-32-36"
+    },
+    {
+      "n": 34,
+      "name": "アポロン",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "33",
+      "summary": "神託と癒やしに加えて竪琴の調律による季節の秩序をアポロンに結びつける。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-32-36"
+    },
+    {
+      "n": 35,
+      "name": "レト",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "34",
+      "summary": "双子の母レトを呼び、アルテミスのオルテュギアとアポロンのデロスでの出生を述べる。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-32-36"
+    },
+    {
+      "n": 36,
+      "name": "アルテミス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "35",
+      "summary": "狩猟・山野と出産に関わるアルテミスへの加護の祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-32-36"
+    },
+    {
+      "n": 37,
+      "name": "ティタン",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "36",
+      "summary": "天地の古い神々であるティタンへの呼びかけ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-37-41"
+    },
+    {
+      "n": 38,
+      "name": "クレテス（別篇）",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "37",
+      "summary": "サモトラケに結びつくクレテスを、武装舞踊、航海保護、秘儀の伝授者として讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-37-41"
+    },
+    {
+      "n": 39,
+      "name": "コリュバス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "38",
+      "summary": "夜と不安に関わるコリュバスに怒りを鎮め恐怖を除くよう願う。デメテルの蛇形の描写を含む。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-37-41"
+    },
+    {
+      "n": 40,
+      "name": "デメテル",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "39",
+      "summary": "エレウシスのデメテルを穀物と農耕の授与者として呼び、平和と収穫を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-37-41"
+    },
+    {
+      "n": 41,
+      "name": "アンタイアの母",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "40",
+      "summary": "母神と秘儀の伝承を結びつけ、儀礼の成功を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-37-41"
+    },
+    {
+      "n": 42,
+      "name": "ミセ",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "41",
+      "summary": "ミセの多様な神的形象とディオニュソス的な信仰を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-42-46"
+    },
+    {
+      "n": 43,
+      "name": "ホーライ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "42",
+      "summary": "ゼウスとテミスの娘たちを季節と秩序の神として呼び、ペルセポネの帰還と豊穣を語る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-42-46"
+    },
+    {
+      "n": 44,
+      "name": "セメレ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "43",
+      "summary": "雷のなかでのディオニュソスの出生とセメレの祭礼への参加を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-42-46"
+    },
+    {
+      "n": 45,
+      "name": "ディオニュソス・バッサレウス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "44",
+      "summary": "雷に由来する牡牛の顔のディオニュソスに、熱狂する儀礼への来臨を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-42-46"
+    },
+    {
+      "n": 46,
+      "name": "ディオニュソス・リクニテス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "45",
+      "summary": "葡萄の神リクニテスをペルセポネの養育とニンフの舞踊に結びつける。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-42-46"
+    },
+    {
+      "n": 47,
+      "name": "ディオニュソス・ペリキオニオス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "46",
+      "summary": "雷に襲われるカドモスの家の柱を支えるディオニュソスの力を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-47-51"
+    },
+    {
+      "n": 48,
+      "name": "サバジオス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "47",
+      "summary": "サバジオスがディオニュソスを大腿に宿したという宗教的描写。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-47-51"
+    },
+    {
+      "n": 49,
+      "name": "ヒッパ",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "48",
+      "summary": "ディオニュソスの乳母ヒッパをフリュギアと夜の祭儀に結びつける。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-47-51"
+    },
+    {
+      "n": 50,
+      "name": "ディオニュソス・リュシオス・レナイオス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "49",
+      "summary": "葡萄酒と労苦からの休息、豊穣をディオニュソスに願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-47-51"
+    },
+    {
+      "n": 51,
+      "name": "ニンフ",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "50",
+      "summary": "水や山野を住処とするニンフたちへの祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-47-51"
+    },
+    {
+      "n": 52,
+      "name": "ディオニュソス・トリエテリコス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "51",
+      "summary": "周期的祭儀におけるディオニュソスの来臨と恵みを求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-52-56"
+    },
+    {
+      "n": 53,
+      "name": "ディオニュソス・アンピエテス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "52",
+      "summary": "冥界での眠りから目覚めたディオニュソスとニンフたちが祭儀を再開する。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-52-56"
+    },
+    {
+      "n": 54,
+      "name": "シレノスとサテュロス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "53",
+      "summary": "養育者シレノスとサテュロス、女性祭司を呼び、夜の祭礼の歓喜を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-52-56"
+    },
+    {
+      "n": 55,
+      "name": "アプロディテ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "54",
+      "summary": "海から生まれたアプロディテを生成・結合の力とし、キプロスやシリアなどの信仰を挙げる。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-52-56"
+    },
+    {
+      "n": 56,
+      "name": "アドニス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "55",
+      "summary": "アドニスの周期的な沈降と再出現、豊穣を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-52-56"
+    },
+    {
+      "n": 57,
+      "name": "冥界のヘルメス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "56",
+      "summary": "冥界のヘルメスを、ペルセポネに委ねられた魂の導き手として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-57-61"
+    },
+    {
+      "n": 58,
+      "name": "エロス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "57",
+      "summary": "エロスを天・地・海・冥界にも及ぶ力として呼び、逸脱した欲望を避けるよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-57-61"
+    },
+    {
+      "n": 59,
+      "name": "モイライ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "58",
+      "summary": "夜の娘であるモイライが人の生涯を定めることを語り、苦難の回避を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-57-61"
+    },
+    {
+      "n": 60,
+      "name": "カリテス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "59",
+      "summary": "ゼウスとエウノミアの娘である三美神を喜びと歓楽の源として讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-57-61"
+    },
+    {
+      "n": 61,
+      "name": "ネメシス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "60",
+      "summary": "人の行いや内心を見通すネメシスに、理性を助け傲慢を遠ざけるよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-57-61"
+    },
+    {
+      "n": 62,
+      "name": "ディケ",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "61",
+      "summary": "正義の女神に不正への裁きと公正な生き方を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-62-66"
+    },
+    {
+      "n": 63,
+      "name": "ディカイオシュネ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "62",
+      "summary": "公平と良心、節度、争いを避ける心をディカイオシュネに願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-62-66"
+    },
+    {
+      "n": 64,
+      "name": "ノモス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "63",
+      "summary": "ノモスを星々の秩序と人の生活を保つ法として讃え、正しい道を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-62-66"
+    },
+    {
+      "n": 65,
+      "name": "アレス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "64",
+      "summary": "戦いの神アレスに争いを鎮め、農耕と平和へ向かわせるよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-62-66"
+    },
+    {
+      "n": 66,
+      "name": "ヘパイストス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "65",
+      "summary": "火と技術のヘパイストスに、破壊的な火を抑え生命の火を保つよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-62-66"
+    },
+    {
+      "n": 67,
+      "name": "アスクレピオス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "66",
+      "summary": "医神アスクレピオスへの治癒と健康の祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-67-71"
+    },
+    {
+      "n": 68,
+      "name": "ヒュギエイア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "67",
+      "summary": "健康を人間の営みを支える条件とし、病を遠ざけるようヒュギエイアに願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-67-71"
+    },
+    {
+      "n": 69,
+      "name": "エリニュス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "68",
+      "summary": "三柱の復讐女神を夜と冥界の力として呼び、怒りを鎮めるよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-67-71"
+    },
+    {
+      "n": 70,
+      "name": "エウメニデス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "69",
+      "summary": "冥界のゼウスとペルセポネから生まれる復讐女神に不正への裁きを求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-67-71"
+    },
+    {
+      "n": 71,
+      "name": "メリノエ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "70",
+      "summary": "メリノエの出生と夜の幻影を語り、心の恐れを取り去るよう願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-67-71"
+    },
+    {
+      "n": 72,
+      "name": "テュケ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "71",
+      "summary": "運の分配によって人間の繁栄と困窮が変わるとして、恵みを求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-72-76"
+    },
+    {
+      "n": 73,
+      "name": "ダイモン",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "72",
+      "summary": "ダイモンを生と苦楽に関わる力として呼び、心労からの解放を祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-72-76"
+    },
+    {
+      "n": 74,
+      "name": "レウコテア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "73",
+      "summary": "カドモスの娘でディオニュソスの乳母でもあるレウコテアに、嵐の海での船の救済を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-72-76"
+    },
+    {
+      "n": 75,
+      "name": "パライモン",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "74",
+      "summary": "ディオニュソスとともに養われたパライモンを、航海者の守護者として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-72-76"
+    },
+    {
+      "n": 76,
+      "name": "ムーサ",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "75",
+      "summary": "九柱のムーサを知性、教育、音楽、秘儀の知識の源として讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-72-76"
+    },
+    {
+      "n": 77,
+      "name": "ムネモシュネ",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "76",
+      "summary": "記憶の女神に秘儀の記憶を保ち忘却を遠ざけるよう求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 78,
+      "name": "エオス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "77",
+      "summary": "夜明けの光と日々の営みを司るエオスへの祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 79,
+      "name": "テミス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "78",
+      "summary": "テミスの神託とアポロンへの霊感の伝授を讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 80,
+      "name": "ボレアス",
+      "status": "英訳掲載ページ取得・個別記述照合待ち",
+      "taylor": "79",
+      "summary": "北風ボレアスの働きに関する祈り。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 81,
+      "name": "ゼピュロス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "80",
+      "summary": "西風ゼピュロスに穏やかな風と安全な航海を願う。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 82,
+      "name": "ノトス",
+      "status": "前版の参照記録（今回未再照合）",
+      "taylor": "81",
+      "summary": "南風ノトスに実りをもたらす雨を求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-77-82"
+    },
+    {
+      "n": 83,
+      "name": "オケアノス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "82",
+      "summary": "大地を囲み、河川・海・泉を生じさせるオケアノスを讃える。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-83-87"
+    },
+    {
+      "n": 84,
+      "name": "ヘスティア",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "83",
+      "summary": "クロノスの娘ヘスティアを炉火と神々の住まいの安定した基盤として呼ぶ。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-83-87"
+    },
+    {
+      "n": 85,
+      "name": "ヒュプノス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "84",
+      "summary": "睡眠の神に疲れや苦しみを和らげるよう祈り、死と忘却をその兄弟と述べる。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-83-87"
+    },
+    {
+      "n": 86,
+      "name": "夢",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "85",
+      "summary": "夢を未来や神々の意志の知らせとして呼び、適切な兆しを求める。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-83-87"
+    },
+    {
+      "n": 87,
+      "name": "タナトス",
+      "status": "選定英訳抜粋を今回照合",
+      "taylor": "86",
+      "summary": "死をあらゆる人に及ぶ必然として讃え、寿命を全うできるよう祈る。",
+      "url": "https://www.greekmythology.com/sources/orpheus/orphic-hymns/hymns-83-87"
+    }
+  ],
+  "audit": [
+    {
+      "id": "gr-v43-equuleus-1",
+      "source": "src-gr-v42-ptolemy",
+      "loc": "星表 北天・Equuleus",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-canis-minor-2",
+      "source": "src-gr-v42-astronomica",
+      "loc": "2.36.1",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-lupus-3",
+      "source": "src-gr-v42-ptolemy",
+      "loc": "星表 南天・Lupus",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-ara-4",
+      "source": "src-gr-v42-astronomica",
+      "loc": "2.39.1",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-corona-australis-5",
+      "source": "src-gr-v42-ptolemy",
+      "loc": "星表 南天・Corona Australis",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-piscis-austrinus-6",
+      "source": "src-gr-v42-ptolemy",
+      "loc": "星表 南天・Piscis Austrinus",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-hecate-cosmic-key-7",
+      "source": "src-gr-v42-orphic",
+      "loc": "第1篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-prothyraea-childbirth-cult-8",
+      "source": "src-gr-v42-orphic",
+      "loc": "第2篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-orphic-night-divine-origin-9",
+      "source": "src-gr-v42-orphic",
+      "loc": "第3篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-orphic-cronus-restoration-10",
+      "source": "src-gr-v42-orphic",
+      "loc": "第13篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-orphic-rhea-parentage-11",
+      "source": "src-gr-v42-orphic",
+      "loc": "第14篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-orphic-hades-keys-fruit-12",
+      "source": "src-gr-v42-orphic",
+      "loc": "第18篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-nereids-transmission-of-mysteries-13",
+      "source": "src-gr-v42-orphic",
+      "loc": "第24篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-proteus-omniform-matter-14",
+      "source": "src-gr-v42-orphic",
+      "loc": "第25篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-gaia-seed-fumigation-15",
+      "source": "src-gr-v42-orphic",
+      "loc": "第26篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-persephone-mother-bacchus-16",
+      "source": "src-gr-v42-orphic",
+      "loc": "第29篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-apollo-lyre-seasons-17",
+      "source": "src-gr-v42-orphic",
+      "loc": "第34篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-leto-ortygia-delos-twin-birth-18",
+      "source": "src-gr-v42-orphic",
+      "loc": "第35篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-curetes-samothrace-sea-rescue-19",
+      "source": "src-gr-v42-orphic",
+      "loc": "第38篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-corybas-demeter-serpent-20",
+      "source": "src-gr-v42-orphic",
+      "loc": "第39篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-horae-persephone-return-dance-21",
+      "source": "src-gr-v42-orphic",
+      "loc": "第43篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-semele-triennial-remembrance-22",
+      "source": "src-gr-v42-orphic",
+      "loc": "第44篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-liknites-persephone-nurse-23",
+      "source": "src-gr-v42-orphic",
+      "loc": "第46篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-amphietes-underworld-sleep-24",
+      "source": "src-gr-v42-orphic",
+      "loc": "第53篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-silenus-night-mysteries-25",
+      "source": "src-gr-v42-orphic",
+      "loc": "第54篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-aphrodite-cosmic-union-26",
+      "source": "src-gr-v42-orphic",
+      "loc": "第55篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-hermes-chthonios-soul-escort-27",
+      "source": "src-gr-v42-orphic",
+      "loc": "第57篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-moirai-daughters-night-28",
+      "source": "src-gr-v42-orphic",
+      "loc": "第59篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-charites-eunomia-genealogy-29",
+      "source": "src-gr-v42-orphic",
+      "loc": "第60篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-nomos-cosmic-order-30",
+      "source": "src-gr-v42-orphic",
+      "loc": "第64篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-ares-peace-invocation-31",
+      "source": "src-gr-v42-orphic",
+      "loc": "第65篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-hephaestus-vital-flame-32",
+      "source": "src-gr-v42-orphic",
+      "loc": "第66篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-leucothea-mariner-invocation-33",
+      "source": "src-gr-v42-orphic",
+      "loc": "第74篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-palaemon-maritime-cult-34",
+      "source": "src-gr-v42-orphic",
+      "loc": "第75篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-ocean-source-springs-35",
+      "source": "src-gr-v42-orphic",
+      "loc": "第83篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-hypnos-lethe-thanatos-siblings-36",
+      "source": "src-gr-v42-orphic",
+      "loc": "第85篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-orphic-dream-revelation-37",
+      "source": "src-gr-v42-orphic",
+      "loc": "第86篇",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-semiramis-ninos-daughter-38",
+      "source": "src-gr-v41-conon",
+      "loc": "第9話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-korythos-oinone-conon-39",
+      "source": "src-gr-v41-conon",
+      "loc": "第23話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-karnos-oracle-dorian-exile-40",
+      "source": "src-gr-v41-conon",
+      "loc": "第26話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-conon-hellen-tribal-names-41",
+      "source": "src-gr-v41-conon",
+      "loc": "第27話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-magnetes-migration-vow-42",
+      "source": "src-gr-v41-conon",
+      "loc": "第29話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-conon-tereus-bird-forms-43",
+      "source": "src-gr-v41-conon",
+      "loc": "第31話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-tauromenion-oath-tale-44",
+      "source": "src-gr-v41-conon",
+      "loc": "第38話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-aeneas-aineia-foundation-45",
+      "source": "src-gr-v41-conon",
+      "loc": "第46話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-conon-rome-joint-founders-46",
+      "source": "src-gr-v41-conon",
+      "loc": "第48話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-thebe-pherae-tyranny-anecdote-47",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-semiramis-48",
+      "source": "src-gr-v41-conon",
+      "loc": "第9話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-ninos-49",
+      "source": "src-gr-v41-conon",
+      "loc": "第9話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-karnos-50",
+      "source": "src-gr-v41-conon",
+      "loc": "第26話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-hippotes-51",
+      "source": "src-gr-v41-conon",
+      "loc": "第26話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-aletes-52",
+      "source": "src-gr-v41-conon",
+      "loc": "第26話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-oxynios-53",
+      "source": "src-gr-v41-conon",
+      "loc": "第46話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-skamandros-54",
+      "source": "src-gr-v41-conon",
+      "loc": "第46話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-phaistylos-55",
+      "source": "src-gr-v41-conon",
+      "loc": "第48話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-thebe-56",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-tisiphonos-57",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-lykophron-58",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-pytholaos-59",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-eualkes-60",
+      "source": "src-gr-v41-conon",
+      "loc": "第50話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-merops-61",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "status": "個別記述の再照合待ち"
+    },
+    {
+      "id": "gr-v43-periphetes-62",
+      "source": "src-gr-v41-conon",
+      "loc": "第10話",
+      "status": "個別記述の再照合待ち"
+    }
+  ],
+  "review": [
+    {
+      "en": "Oria",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Pyrippe",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Hippolyte",
+      "source": "src-gr-v34b-al",
+      "loc": "第34話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Deino",
+      "source": "src-gr-v34b-al",
+      "loc": "第22話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Teleus",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Aero",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第20話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Elentes",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Mophius",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Themoises",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Teschinoeno",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Clitenneste",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Leucippe",
+      "source": "src-gr-v39-hyginus",
+      "loc": "第14.3話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    },
+    {
+      "en": "Eurypyle",
+      "source": "src-gr-v41-conon",
+      "loc": "第14話",
+      "status": "継続保留",
+      "target": null,
+      "note": "個別原典・原語と同一性の再照合未完了"
+    }
+  ],
+  "withheld": [],
+  "sky": [
+    {
+      "en": "Ursa Minor",
+      "jp": "こぐま座",
+      "zone": "北天",
+      "id": "gr-cynosura-bear",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Ursa Major",
+      "jp": "おおぐま座",
+      "zone": "北天",
+      "id": "gr-helice-bear",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Draco",
+      "jp": "りゅう座",
+      "zone": "北天",
+      "id": "gr-draco-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Cepheus",
+      "jp": "ケフェウス座",
+      "zone": "北天",
+      "id": "gr-cepheus-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Boötes",
+      "jp": "うしかい座",
+      "zone": "北天",
+      "id": "gr-bootes-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Corona Borealis",
+      "jp": "かんむり座",
+      "zone": "北天",
+      "id": "gr-crown-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Hercules",
+      "jp": "ヘルクレス座",
+      "zone": "北天",
+      "id": "gr-engonasin",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Lyra",
+      "jp": "こと座",
+      "zone": "北天",
+      "id": "gr-lyre-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Cygnus",
+      "jp": "はくちょう座",
+      "zone": "北天",
+      "id": "gr-bird-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Cassiopeia",
+      "jp": "カシオペヤ座",
+      "zone": "北天",
+      "id": "gr-cassiepeia-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Perseus",
+      "jp": "ペルセウス座",
+      "zone": "北天",
+      "id": "gr-perseus-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Auriga",
+      "jp": "ぎょしゃ座",
+      "zone": "北天",
+      "id": "gr-charioteer-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Ophiuchus",
+      "jp": "へびつかい座",
+      "zone": "北天",
+      "id": "gr-ophiuchus-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Serpens",
+      "jp": "へび座",
+      "zone": "北天",
+      "id": "gr-serpent-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Sagitta",
+      "jp": "や座",
+      "zone": "北天",
+      "id": "gr-arrow-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Aquila",
+      "jp": "わし座",
+      "zone": "北天",
+      "id": "gr-eagle-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Delphinus",
+      "jp": "いるか座",
+      "zone": "北天",
+      "id": "gr-dolphin-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Equuleus",
+      "jp": "こうま座",
+      "zone": "北天",
+      "id": "gr-v43-equuleus-1",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Pegasus",
+      "jp": "ペガスス座",
+      "zone": "北天",
+      "id": "gr-horse-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Andromeda",
+      "jp": "アンドロメダ座",
+      "zone": "北天",
+      "id": "gr-andromeda-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Triangulum",
+      "jp": "さんかく座",
+      "zone": "北天",
+      "id": "gr-triangle-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Aries",
+      "jp": "おひつじ座",
+      "zone": "黄道",
+      "id": "gr-ram-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Taurus",
+      "jp": "おうし座",
+      "zone": "黄道",
+      "id": "gr-bull-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Gemini",
+      "jp": "ふたご座",
+      "zone": "黄道",
+      "id": "gr-twins-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Cancer",
+      "jp": "かに座",
+      "zone": "黄道",
+      "id": "gr-crab-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Leo",
+      "jp": "しし座",
+      "zone": "黄道",
+      "id": "gr-lion-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Virgo",
+      "jp": "おとめ座",
+      "zone": "黄道",
+      "id": "gr-maiden-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Libra",
+      "jp": "てんびん座",
+      "zone": "黄道",
+      "id": "gr-claws-aratus",
+      "note": "アラトスでは蠍の鋏。後代の天秤の形象と区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Scorpius",
+      "jp": "さそり座",
+      "zone": "黄道",
+      "id": "gr-scorpion-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Sagittarius",
+      "jp": "いて座",
+      "zone": "黄道",
+      "id": "gr-archer-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Capricornus",
+      "jp": "やぎ座",
+      "zone": "黄道",
+      "id": "gr-aegoceros-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Aquarius",
+      "jp": "みずがめ座",
+      "zone": "黄道",
+      "id": "gr-water-pourer-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Pisces",
+      "jp": "うお座",
+      "zone": "黄道",
+      "id": "gr-fishes-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Cetus",
+      "jp": "くじら座",
+      "zone": "南天",
+      "id": "gr-cetus-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Orion",
+      "jp": "オリオン座",
+      "zone": "南天",
+      "id": "gr-orion-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Eridanus",
+      "jp": "エリダヌス座",
+      "zone": "南天",
+      "id": "gr-eridanus-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Lepus",
+      "jp": "うさぎ座",
+      "zone": "南天",
+      "id": "gr-hare-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Canis Major",
+      "jp": "おおいぬ座",
+      "zone": "南天",
+      "id": "gr-great-dog-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Canis Minor",
+      "jp": "こいぬ座",
+      "zone": "南天",
+      "id": "gr-v43-canis-minor-2",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Argo Navis",
+      "jp": "アルゴ船座",
+      "zone": "南天",
+      "id": "gr-argo-aratus",
+      "note": "現代のりゅうこつ・ほ・とも座と対応する古代の大きな星座。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Hydra",
+      "jp": "うみへび座",
+      "zone": "南天",
+      "id": "gr-hydra-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Crater",
+      "jp": "コップ座",
+      "zone": "南天",
+      "id": "gr-crater-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Corvus",
+      "jp": "からす座",
+      "zone": "南天",
+      "id": "gr-raven-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Centaurus",
+      "jp": "ケンタウルス座",
+      "zone": "南天",
+      "id": "gr-centaur-aratus",
+      "note": "既存のアラトス項目と対応。境界の一致を意味しない。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Lupus",
+      "jp": "おおかみ座",
+      "zone": "南天",
+      "id": "gr-v43-lupus-3",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Ara",
+      "jp": "さいだん座",
+      "zone": "南天",
+      "id": "gr-v43-ara-4",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Corona Australis",
+      "jp": "みなみのかんむり座",
+      "zone": "南天",
+      "id": "gr-v43-corona-australis-5",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    },
+    {
+      "en": "Piscis Austrinus",
+      "jp": "みなみのうお座",
+      "zone": "南天",
+      "id": "gr-v43-piscis-austrinus-6",
+      "note": "v0.1.43で個別図鑑項目を登録。現代の境界とは区別。",
+      "review": "既存IDの維持確認・原典座標および個別記述の再照合待ち"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "src-gr-v44-iliad-tei",
+      "selected": [
+        "1.245",
+        "1.312",
+        "2.511",
+        "2.653",
+        "2.819",
+        "3.111",
+        "4.223",
+        "4.310",
+        "4.350",
+        "4.446",
+        "4.488",
+        "4.517",
+        "5.1",
+        "5.43",
+        "5.121",
+        "5.533",
+        "5.576",
+        "5.668",
+        "6.1",
+        "7.1",
+        "8.112",
+        "8.245",
+        "8.292",
+        "11.84",
+        "11.210",
+        "11.291",
+        "11.336",
+        "11.411",
+        "11.489",
+        "11.575"
+      ],
+      "note": "歌・card開始行。英訳の表記・文脈。日本語名と原語の校合は未完。"
+    },
+    {
+      "source": "src-gr-v42-orphic",
+      "selected": [
+        4,
+        9,
+        10
+      ],
+      "note": "未照合19篇の掲載ページ取得、うち3篇の該当本文を確認。残16篇は個別記述照合待ち。"
+    },
+    {
+      "source": "src-gr-v44-gold-getty",
+      "selected": [
+        "Petelia"
+      ],
+      "note": "博物館の解説。碑文の独自校訂ではない。"
+    },
+    {
+      "source": "src-gr-v44-derveni-unesco",
+      "selected": [
+        "登録資料概要"
+      ],
+      "note": "UNESCO公式の概要。パピルス全文の精読ではない。"
+    }
+  ]
+}
