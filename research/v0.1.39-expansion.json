@@ -1,0 +1,5380 @@
+{
+  "scope": "120項目の部分実装。パルテニオス・ヒュギヌスを新規資料として収録。前版の保留111件を原典名称・既存文脈別に分類。原典索引の追加なし。",
+  "rows": [
+    {
+      "id": "gr-v39-antiochus-src-gr-v33-library-tei-2-4-5-1",
+      "en": "Antiochus",
+      "name": "アンティオコス（プテレラオスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "プテレラオスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-mestor-src-gr-v33-library-tei-2-4-5-2",
+      "en": "Mestor",
+      "name": "メストル（プテレラオスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "プテレラオスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-amphimachus-src-gr-v33-library-tei-2-4-5-3",
+      "en": "Amphimachus",
+      "name": "アンピマコス（エレクトリュオンの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "エレクトリュオンの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-archelaus-src-gr-v33-library-tei-2-4-5-4",
+      "en": "Archelaus",
+      "name": "アルケラオス（エレクトリュオンの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "エレクトリュオンの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-alcyone-src-gr-v33-library-tei-2-4-5-5",
+      "en": "Alcyone",
+      "name": "アルキュオネ（ステネロスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "ステネロスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-medusa-src-gr-v33-library-tei-2-4-5-6",
+      "en": "Medusa",
+      "name": "メドゥサ（ステネロスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "summary": "ステネロスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-eurymedon-src-gr-v33-library-tei-3-1-2-7",
+      "en": "Eurymedon",
+      "name": "エウリュメドン（ミノスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "summary": "ミノスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-chryses-src-gr-v33-library-tei-3-1-2-8",
+      "en": "Chryses",
+      "name": "クリュセス（ミノスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "summary": "ミノスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-antiphus-src-gr-v33-library-tei-3-12-5-9",
+      "en": "Antiphus",
+      "name": "アンティポス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-hipponous-src-gr-v33-library-tei-3-12-5-10",
+      "en": "Hipponous",
+      "name": "ヒッポノオス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-melanippus-src-gr-v33-library-tei-3-12-5-11",
+      "en": "Melanippus",
+      "name": "メラニッポス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-hippothous-src-gr-v33-library-tei-3-12-5-12",
+      "en": "Hippothous",
+      "name": "ヒッポトオス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13",
+      "en": "Glaucus",
+      "name": "グラウコス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-chersidamas-src-gr-v33-library-tei-3-12-5-14",
+      "en": "Chersidamas",
+      "name": "ケルシダマス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-evagoras-src-gr-v33-library-tei-3-12-5-15",
+      "en": "Evagoras",
+      "name": "エウアゴラス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-mestor-src-gr-v33-library-tei-3-12-5-16",
+      "en": "Mestor",
+      "name": "メストル（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-lycaon-src-gr-v33-library-tei-3-12-5-17",
+      "en": "Lycaon",
+      "name": "リュカオン（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-dryops-src-gr-v33-library-tei-3-12-5-18",
+      "en": "Dryops",
+      "name": "ドリュオプス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-bias-src-gr-v33-library-tei-3-12-5-19",
+      "en": "Bias",
+      "name": "ビアス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-chromius-src-gr-v33-library-tei-3-12-5-20",
+      "en": "Chromius",
+      "name": "クロミオス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-echephron-src-gr-v33-library-tei-3-12-5-21",
+      "en": "Echephron",
+      "name": "エケプロン（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-idomeneus-src-gr-v33-library-tei-3-12-5-22",
+      "en": "Idomeneus",
+      "name": "イドメネウス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-hyperion-src-gr-v33-library-tei-3-12-5-23",
+      "en": "Hyperion",
+      "name": "ヒュペリオン（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-ascanius-src-gr-v33-library-tei-3-12-5-24",
+      "en": "Ascanius",
+      "name": "アスカニオス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-aretus-src-gr-v33-library-tei-3-12-5-25",
+      "en": "Aretus",
+      "name": "アレトス（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-medusa-src-gr-v33-library-tei-3-12-5-26",
+      "en": "Medusa",
+      "name": "メドゥサ（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-lysimache-src-gr-v33-library-tei-3-12-5-27",
+      "en": "Lysimache",
+      "name": "リュシマケ（プリアモスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "summary": "プリアモスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-amphidamas-src-gr-v33-library-tei-3-9-2-28",
+      "en": "Amphidamas",
+      "name": "アンピダマス（リュクルゴスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.9.2",
+      "summary": "リュクルゴスの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-procris-src-gr-v33-library-tei-2-7-8-29",
+      "en": "Procris",
+      "name": "プロクリス（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-eumedes-src-gr-v33-library-tei-2-7-8-30",
+      "en": "Eumedes",
+      "name": "エウメデス（ヘラクレスとリュセの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとリュセの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-eurybia-src-gr-v33-library-tei-2-7-8-31",
+      "en": "Eurybia",
+      "name": "エウリュビア（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-archemachus-src-gr-v33-library-tei-2-7-8-32",
+      "en": "Archemachus",
+      "name": "アルケマコス（ヘラクレスとパトロの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとパトロの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-laomedon-src-gr-v33-library-tei-2-7-8-33",
+      "en": "Laomedon",
+      "name": "ラオメドン（ヘラクレスとメリネの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとメリネの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-eurypylus-src-gr-v33-library-tei-2-7-8-34",
+      "en": "Eurypylus",
+      "name": "エウリュピュロス（ヘラクレスとエウボテの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとエウボテの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-chryseis-src-gr-v33-library-tei-2-7-8-35",
+      "en": "Chryseis",
+      "name": "クリュセイス（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-hippo-src-gr-v33-library-tei-2-7-8-36",
+      "en": "Hippo",
+      "name": "ヒッポ（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-olympus-src-gr-v33-library-tei-2-7-8-37",
+      "en": "Olympus",
+      "name": "オリュンポス（ヘラクレスとエウボイアの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとエウボイアの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-stratonice-src-gr-v33-library-tei-2-7-8-38",
+      "en": "Stratonice",
+      "name": "ストラトニケ（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-iphis-src-gr-v33-library-tei-2-7-8-39",
+      "en": "Iphis",
+      "name": "イピス（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-antiphus-src-gr-v33-library-tei-2-7-8-40",
+      "en": "Antiphus",
+      "name": "アンティポス（ヘラクレスとラオトエの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとラオトエの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-antiope-src-gr-v33-library-tei-2-7-8-41",
+      "en": "Antiope",
+      "name": "アンティオペ（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-erato-src-gr-v33-library-tei-2-7-8-42",
+      "en": "Erato",
+      "name": "エラト（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-nicippe-src-gr-v33-library-tei-2-7-8-43",
+      "en": "Nicippe",
+      "name": "ニキッペ（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-praxithea-src-gr-v33-library-tei-2-7-8-44",
+      "en": "Praxithea",
+      "name": "プラクシテア（テスピオスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "テスピオスの娘として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45",
+      "en": "Lycurgus",
+      "name": "リュクルゴス（ヘラクレスとトクシクラテの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとトクシクラテの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-bucolus-src-gr-v33-library-tei-2-7-8-46",
+      "en": "Bucolus",
+      "name": "ブコロス（ヘラクレスとマルセの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとマルセの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+      "en": "Leucippus",
+      "name": "レウキッポス（ヘラクレスとエウリュテレの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "summary": "ヘラクレスとエウリュテレの子として原典に記される。同名の別文脈の人物と区別。"
+    },
+    {
+      "id": "gr-v39-lyrcus-src-gr-v39-parthenius--1--48",
+      "en": "Lyrcus",
+      "name": "リュルコス（ポロネウスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "summary": "イオ探索の後カウノスに定住。"
+    },
+    {
+      "id": "gr-v39-heilebia-src-gr-v39-parthenius--1--49",
+      "en": "Heilebia",
+      "name": "ヘイレビア",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "summary": "リュルコスの妻。"
+    },
+    {
+      "id": "gr-v39-aegialus-src-gr-v39-parthenius--1--50",
+      "en": "Aegialus",
+      "name": "アイギアロス（カウノス王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "summary": "ヘイレビアの父。"
+    },
+    {
+      "id": "gr-v39-basilus-src-gr-v39-parthenius--1--51",
+      "en": "Basilus",
+      "name": "バシロス",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "summary": "リュルコスとヘミテアの子。"
+    },
+    {
+      "id": "gr-v39-polymela-src-gr-v39-parthenius--2--52",
+      "en": "Polymela",
+      "name": "ポリュメラ（風の王の娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "summary": "オデュッセウスの帰還伝承に登場。"
+    },
+    {
+      "id": "gr-v39-diores-src-gr-v39-parthenius--2--53",
+      "en": "Diores",
+      "name": "ディオレス（ポリュメラの兄弟）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "summary": "ポリュメラの兄弟で夫。"
+    },
+    {
+      "id": "gr-v39-euhippe-src-gr-v39-parthenius--3--54",
+      "en": "Euhippe",
+      "name": "エウヒッペ（テュリンマスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "summary": "エピロスの帰還伝承に登場。"
+    },
+    {
+      "id": "gr-v39-tyrimmas-src-gr-v39-parthenius--3--55",
+      "en": "Tyrimmas",
+      "name": "テュリンマス",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "summary": "エウヒッペの父。"
+    },
+    {
+      "id": "gr-v39-euryalus-src-gr-v39-parthenius--3--56",
+      "en": "Euryalus",
+      "name": "エウリュアロス（エウヒッペの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "summary": "オデュッセウスとエウヒッペの子。"
+    },
+    {
+      "id": "gr-v39-xanthius-src-gr-v39-parthenius--5--57",
+      "en": "Xanthius",
+      "name": "クサンティオス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第5話",
+      "summary": "レウキッポスの父。"
+    },
+    {
+      "id": "gr-v39-polycrite-src-gr-v39-parthenius--9--58",
+      "en": "Polycrite",
+      "name": "ポリュクリテ",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "summary": "ナクソスの救援伝承に登場。"
+    },
+    {
+      "id": "gr-v39-diognetus-src-gr-v39-parthenius--9--59",
+      "en": "Diognetus",
+      "name": "ディオグネトス",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "summary": "エリュトライ勢の指揮官。"
+    },
+    {
+      "id": "gr-v39-polycles-src-gr-v39-parthenius--9--60",
+      "en": "Polycles",
+      "name": "ポリュクレス（ポリュクリテの兄弟）",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第9話",
+      "summary": "ナクソスの伝承に登場。"
+    },
+    {
+      "id": "gr-v39-cyanippus-src-gr-v39-parthenius--10--61",
+      "en": "Cyanippus",
+      "name": "キュアニッポス（パラクスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "summary": "テッサリアの狩人。"
+    },
+    {
+      "id": "gr-v39-pharax-src-gr-v39-parthenius--10--62",
+      "en": "Pharax",
+      "name": "パラクス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "summary": "キュアニッポスの父。"
+    },
+    {
+      "id": "gr-v39-leucone-src-gr-v39-parthenius--10--63",
+      "en": "Leucone",
+      "name": "レウコネ（狩人の妻）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "summary": "キュアニッポスの妻。"
+    },
+    {
+      "id": "gr-v39-tragasia-src-gr-v39-parthenius--11--64",
+      "en": "Tragasia",
+      "name": "トラガシア",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第11話",
+      "summary": "ミレトスの妻とする異説。"
+    },
+    {
+      "id": "gr-v39-calchus-src-gr-v39-parthenius--12--65",
+      "en": "Calchus",
+      "name": "カルコス（ダウニアの王）",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第12話",
+      "summary": "キルケの魔法譚に登場。"
+    },
+    {
+      "id": "gr-v39-therager-src-gr-v39-parthenius--13--66",
+      "en": "Therager",
+      "name": "テラゲル",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "summary": "クリュメノスの子。"
+    },
+    {
+      "id": "gr-v39-harpalyce-src-gr-v39-parthenius--13--67",
+      "en": "Harpalyce",
+      "name": "ハルパリュケ（アルゴスの王女）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "summary": "鳥への変身伝承に登場。"
+    },
+    {
+      "id": "gr-v39-phobius-src-gr-v39-parthenius--14--68",
+      "en": "Phobius",
+      "name": "ポビオス",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "summary": "ミレトスを治めたとされる。"
+    },
+    {
+      "id": "gr-v39-phrygius-src-gr-v39-parthenius--14--69",
+      "en": "Phrygius",
+      "name": "プリュギオス",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "summary": "ポビオスの後継者。"
+    },
+    {
+      "id": "gr-v39-philobia-src-gr-v39-parthenius--16--70",
+      "en": "Philobia",
+      "name": "ピロビア",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "summary": "ラオディケとアカマスの仲介者。"
+    },
+    {
+      "id": "gr-v39-munitus-src-gr-v39-parthenius--16--71",
+      "en": "Munitus",
+      "name": "ムニトス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "summary": "アカマスとラオディケの子。"
+    },
+    {
+      "id": "gr-v39-hypsicreon-src-gr-v39-parthenius--18--72",
+      "en": "Hypsicreon",
+      "name": "ヒュプシクレオン",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第18話",
+      "summary": "ミレトスのネアイラの夫。"
+    },
+    {
+      "id": "gr-v39-promedon-src-gr-v39-parthenius--18--73",
+      "en": "Promedon",
+      "name": "プロメドン",
+      "type": "地方伝承上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第18話",
+      "summary": "ナクソスの人物。"
+    },
+    {
+      "id": "gr-v39-scellis-src-gr-v39-parthenius--19--74",
+      "en": "Scellis",
+      "name": "スケリス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "summary": "ヘケトルの子。"
+    },
+    {
+      "id": "gr-v39-agassamenus-src-gr-v39-parthenius--19--75",
+      "en": "Agassamenus",
+      "name": "アガッサメノス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "summary": "スケリスの兄弟。"
+    },
+    {
+      "id": "gr-v39-hecetor-src-gr-v39-parthenius--19--76",
+      "en": "Hecetor",
+      "name": "ヘケトル",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "summary": "スケリスらの父。"
+    },
+    {
+      "id": "gr-v39-pancrato-src-gr-v39-parthenius--19--77",
+      "en": "Pancrato",
+      "name": "パンクラト",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "summary": "イピメデの娘。"
+    },
+    {
+      "id": "gr-v39-helice-src-gr-v39-parthenius--20--78",
+      "en": "Helice",
+      "name": "ヘリケ（アエロの母）",
+      "type": "精霊",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第20話",
+      "summary": "アエロの母とするニンフ。"
+    },
+    {
+      "id": "gr-v39-pisidice-src-gr-v39-parthenius--21--79",
+      "en": "Pisidice",
+      "name": "ピシディケ（メテュムナの王女）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第21話",
+      "summary": "アキレウスのレスボス遠征伝承に登場。"
+    },
+    {
+      "id": "gr-v39-trambelus-src-gr-v39-parthenius--26--80",
+      "en": "Trambelus",
+      "name": "トランベロス",
+      "type": "英雄",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "summary": "テラモンの子。"
+    },
+    {
+      "id": "gr-v39-apriate-src-gr-v39-parthenius--26--81",
+      "en": "Apriate",
+      "name": "アプリアテ",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "summary": "レスボスの地方伝承に登場。"
+    },
+    {
+      "id": "gr-v39-alcinoe-src-gr-v39-parthenius--27--82",
+      "en": "Alcinoe",
+      "name": "アルキノエ（ポリュボスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "summary": "アテナの神罰伝承に登場。"
+    },
+    {
+      "id": "gr-v39-nicandra-src-gr-v39-parthenius--27--83",
+      "en": "Nicandra",
+      "name": "ニカンドラ",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "summary": "アルキノエの雇った紡ぎ手。"
+    },
+    {
+      "id": "gr-v39-larisa-src-gr-v39-parthenius--28--84",
+      "en": "Larisa",
+      "name": "ラリサ（ピアソスの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第28話",
+      "summary": "キュジコスの妻とする異説。"
+    },
+    {
+      "id": "gr-v39-piasus-src-gr-v39-parthenius--28--85",
+      "en": "Piasus",
+      "name": "ピアソス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第28話",
+      "summary": "ラリサの父。"
+    },
+    {
+      "id": "gr-v39-echenais-src-gr-v39-parthenius--29--86",
+      "en": "Echenais",
+      "name": "エケナイス",
+      "type": "精霊",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第29話",
+      "summary": "ダプニスの伝承に登場するニンフ。"
+    },
+    {
+      "id": "gr-v39-bretannus-src-gr-v39-parthenius--30--87",
+      "en": "Bretannus",
+      "name": "ブレタンノス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "summary": "ケルティネの父。"
+    },
+    {
+      "id": "gr-v39-celtine-src-gr-v39-parthenius--30--88",
+      "en": "Celtine",
+      "name": "ケルティネ",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "summary": "ヘラクレスとの子ケルトスの母。"
+    },
+    {
+      "id": "gr-v39-celtus-src-gr-v39-parthenius--30--89",
+      "en": "Celtus",
+      "name": "ケルトス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "summary": "ケルト人の神話的名祖。"
+    },
+    {
+      "id": "gr-v39-dimoetes-src-gr-v39-parthenius--31--90",
+      "en": "Dimoetes",
+      "name": "ディモイテス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第31話",
+      "summary": "エウオピスの伝承に登場。"
+    },
+    {
+      "id": "gr-v39-evopis-src-gr-v39-parthenius--31--91",
+      "en": "Evopis",
+      "name": "エウオピス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第31話",
+      "summary": "トロイゼンの娘。"
+    },
+    {
+      "id": "gr-v39-anthippe-src-gr-v39-parthenius--32--92",
+      "en": "Anthippe",
+      "name": "アンティッペ（カオニア）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "summary": "カオニアの都市由来伝承に登場。"
+    },
+    {
+      "id": "gr-v39-cichyrus-src-gr-v39-parthenius--32--93",
+      "en": "Cichyrus",
+      "name": "キキュロス",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "summary": "都市キキュロスの神話的名祖。"
+    },
+    {
+      "id": "gr-v39-epirus-src-gr-v39-parthenius--32--94",
+      "en": "Epirus",
+      "name": "エピロス（エキオンの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "summary": "エピロスの名祖とする異説。"
+    },
+    {
+      "id": "gr-v39-assaon-src-gr-v39-parthenius--33--95",
+      "en": "Assaon",
+      "name": "アッサオン",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "summary": "ニオベの父とする別伝。"
+    },
+    {
+      "id": "gr-v39-philottus-src-gr-v39-parthenius--33--96",
+      "en": "Philottus",
+      "name": "ピロットス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "summary": "ニオベの夫とする別伝。"
+    },
+    {
+      "id": "gr-v39-corythus-src-gr-v39-parthenius--34--97",
+      "en": "Corythus",
+      "name": "コリュトス（パリスの子）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第34話",
+      "summary": "母にオイノネまたはヘレネを挙げる異説。"
+    },
+    {
+      "id": "gr-v39-lycastus-src-gr-v39-parthenius--35--98",
+      "en": "Lycastus",
+      "name": "リュカストス（エウリメネの伝承）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "summary": "クレタのエウリメネの恋人。"
+    },
+    {
+      "id": "gr-v39-eulimene-src-gr-v39-parthenius--35--99",
+      "en": "Eulimene",
+      "name": "エウリメネ（キュドンの娘）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "summary": "クレタの神託伝承に登場。"
+    },
+    {
+      "id": "gr-v39-apterus-src-gr-v39-parthenius--35--100",
+      "en": "Apterus",
+      "name": "アプテロス",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "summary": "エウリメネの婚約者。"
+    },
+    {
+      "id": "gr-v39-cydon-src-gr-v39-parthenius--35--101",
+      "en": "Cydon",
+      "name": "キュドン",
+      "type": "伝説上の王族",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "summary": "エウリメネの父。"
+    },
+    {
+      "id": "gr-v39-arganthone-src-gr-v39-parthenius--36--102",
+      "en": "Arganthone",
+      "name": "アルガントネ",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第36話",
+      "summary": "レソスの妻。"
+    },
+    {
+      "id": "gr-v39-lyrcus-oracle-src-gr-v39-parthenius--1--103",
+      "en": "Lyrcus oracle",
+      "name": "リュルコスの神託とカウノス王権",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第1話",
+      "summary": "子を求める神託が王家の争いと後継者の帰還につながる。"
+    },
+    {
+      "id": "gr-v39-polymela-and-odysseus-src-gr-v39-parthenius--2--104",
+      "en": "Polymela and Odysseus",
+      "name": "ポリュメラとオデュッセウス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第2話",
+      "summary": "風の王の島での出会いと帰還後の婚姻伝承。"
+    },
+    {
+      "id": "gr-v39-euhippe-and-euryalus-src-gr-v39-parthenius--3--105",
+      "en": "Euhippe and Euryalus",
+      "name": "エウヒッペとエウリュアロス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第3話",
+      "summary": "エピロスとイタケを結ぶ帰還異説。"
+    },
+    {
+      "id": "gr-v39-cyanippus-and-leucone-src-gr-v39-parthenius--10--106",
+      "en": "Cyanippus and Leucone",
+      "name": "キュアニッポスとレウコネ",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第10話",
+      "summary": "狩人夫婦の悲劇。"
+    },
+    {
+      "id": "gr-v39-calchus-and-circe-src-gr-v39-parthenius--12--107",
+      "en": "Calchus and Circe",
+      "name": "カルコスとキルケの魔法",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第12話",
+      "summary": "ダウニア王が魔法を受ける地方伝承。"
+    },
+    {
+      "id": "gr-v39-harpalyce-transformation-src-gr-v39-parthenius--13--108",
+      "en": "Harpalyce transformation",
+      "name": "ハルパリュケの変身",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第13話",
+      "summary": "アルゴスの家族悲劇と鳥への変身。"
+    },
+    {
+      "id": "gr-v39-antheus-of-miletus-src-gr-v39-parthenius--14--109",
+      "en": "Antheus of Miletus",
+      "name": "ミレトスのアンテウス伝承",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第14話",
+      "summary": "人質をめぐる悲劇と王権交代。"
+    },
+    {
+      "id": "gr-v39-laodice-and-acamas-src-gr-v39-parthenius--16--110",
+      "en": "Laodice and Acamas",
+      "name": "ラオディケとアカマス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第16話",
+      "summary": "トロイア戦争に関わる出生伝承。"
+    },
+    {
+      "id": "gr-v39-pancrato-of-naxos-src-gr-v39-parthenius--19--111",
+      "en": "Pancrato of Naxos",
+      "name": "パンクラトとナクソスの兄弟",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第19話",
+      "summary": "島の伝承における争い。"
+    },
+    {
+      "id": "gr-v39-apriate-and-trambelus-src-gr-v39-parthenius--26--112",
+      "en": "Apriate and Trambelus",
+      "name": "アプリアテとトランベロス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第26話",
+      "summary": "レスボスの英雄伝承と墓の由来。"
+    },
+    {
+      "id": "gr-v39-alcinoe-and-athena-src-gr-v39-parthenius--27--113",
+      "en": "Alcinoe and Athena",
+      "name": "アルキノエとアテナの神罰",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第27話",
+      "summary": "賃金の不払いに端を発する神罰の物語。"
+    },
+    {
+      "id": "gr-v39-celtine-and-heracles-src-gr-v39-parthenius--30--114",
+      "en": "Celtine and Heracles",
+      "name": "ケルティネとヘラクレス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第30話",
+      "summary": "ケルト人の名祖に関する伝承。"
+    },
+    {
+      "id": "gr-v39-cichyrus-founding-src-gr-v39-parthenius--32--115",
+      "en": "Cichyrus founding",
+      "name": "キキュロスの都市由来譚",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第32話",
+      "summary": "カオニアの都市名にまつわる伝承。"
+    },
+    {
+      "id": "gr-v39-assaon-and-niobe-src-gr-v39-parthenius--33--116",
+      "en": "Assaon and Niobe",
+      "name": "アッサオンを父とするニオベの異説",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第33話",
+      "summary": "ニオベの家族関係と災厄の別伝。"
+    },
+    {
+      "id": "gr-v39-eulimene-oracle-src-gr-v39-parthenius--35--117",
+      "en": "Eulimene oracle",
+      "name": "エウリメネとクレタの神託",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第35話",
+      "summary": "クレタの神託と王家の悲劇。"
+    },
+    {
+      "id": "gr-v39-arganthone-and-rhesus-src-gr-v39-parthenius--36--118",
+      "en": "Arganthone and Rhesus",
+      "name": "アルガントネとレソス",
+      "type": "地方伝承",
+      "source": "src-gr-v39-parthenius",
+      "loc": "第36話",
+      "summary": "ビテュニアとトロイア戦争を結ぶ恋愛伝承。"
+    },
+    {
+      "id": "gr-v39-epiphron-src-gr-v39-hyginus-0-2-119",
+      "en": "Epiphron",
+      "name": "エピプロン（ヒュギヌスの序文）（ヒュギヌスの伝承）",
+      "type": "抽象概念・冥界の神格",
+      "source": "src-gr-v39-hyginus",
+      "loc": "0.2",
+      "summary": "夜から生まれた存在として列挙。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-lysimeles-src-gr-v39-hyginus-0-2-120",
+      "en": "Lysimeles",
+      "name": "リュシメレス（ヒュギヌスの伝承）",
+      "type": "抽象概念・冥界の神格",
+      "source": "src-gr-v39-hyginus",
+      "loc": "0.2",
+      "summary": "序文に愛に関わる名として現れる。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-emphytus-src-gr-v39-hyginus-p-4-121",
+      "en": "Emphytus",
+      "name": "エンピュトゥス（ヒュギヌスの伝承）",
+      "type": "神話生物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "summary": "巨人一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-theodamas-src-gr-v39-hyginus-p-4-122",
+      "en": "Theodamas",
+      "name": "テオダマス（ヒュギヌスの伝承）",
+      "type": "神話生物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "summary": "巨人一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-colophonus-src-gr-v39-hyginus-p-4-123",
+      "en": "Colophonus",
+      "name": "コロポノス（ヒュギヌスの伝承）",
+      "type": "神話生物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "summary": "巨人一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-stilbo-src-gr-v39-hyginus-p-5-124",
+      "en": "Stilbo",
+      "name": "スティルボ（ヒュギヌスの伝承）",
+      "type": "水の精霊・オケアニデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "summary": "オケアノスとテテュスの娘の一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-lyris-src-gr-v39-hyginus-p-5-125",
+      "en": "Lyris",
+      "name": "リュリス（ヒュギヌスの伝承）",
+      "type": "水の精霊・オケアニデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "summary": "オケアニデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-limnoria-src-gr-v39-hyginus-p-7-126",
+      "en": "Limnoria",
+      "name": "リムノリア（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレウスとドリスの娘の一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-iaera-src-gr-v39-hyginus-p-7-127",
+      "en": "Iaera",
+      "name": "イアイラ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-amphithoe-src-gr-v39-hyginus-p-7-128",
+      "en": "Amphithoe",
+      "name": "アンピトエ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-dexamene-src-gr-v39-hyginus-p-7-129",
+      "en": "Dexamene",
+      "name": "デクサメネ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-callianassa-src-gr-v39-hyginus-p-7-130",
+      "en": "Callianassa",
+      "name": "カリアナッサ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-apseudes-src-gr-v39-hyginus-p-7-131",
+      "en": "Apseudes",
+      "name": "アプセウデス（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-ianassa-src-gr-v39-hyginus-p-7-132",
+      "en": "Ianassa",
+      "name": "イアナッサ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-amathia-src-gr-v39-hyginus-p-7-133",
+      "en": "Amathia",
+      "name": "アマティア（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-drymo-src-gr-v39-hyginus-p-7-134",
+      "en": "Drymo",
+      "name": "ドリュモ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-ligea-src-gr-v39-hyginus-p-7-135",
+      "en": "Ligea",
+      "name": "リゲイア（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-phyllodoce-src-gr-v39-hyginus-p-7-136",
+      "en": "Phyllodoce",
+      "name": "ピュロドケ（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-lycorias-src-gr-v39-hyginus-p-7-137",
+      "en": "Lycorias",
+      "name": "リュコリアス（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-deiopea-src-gr-v39-hyginus-p-7-138",
+      "en": "Deiopea",
+      "name": "デイオペア（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-creneis-src-gr-v39-hyginus-p-7-139",
+      "en": "Creneis",
+      "name": "クレネイス（ヒュギヌスの伝承）",
+      "type": "水の精霊・ネレイデス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.7",
+      "summary": "ネレイデスの一覧に記載。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-molpe-src-gr-v39-hyginus-p-30-140",
+      "en": "Molpe",
+      "name": "モルペ（ヒュギヌスの伝承）",
+      "type": "神話生物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.30",
+      "summary": "セイレンの一名として記される。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-helie-src-gr-v39-hyginus-p-35-141",
+      "en": "Helie",
+      "name": "ヘリエ（ヒュギヌスの伝承）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.35",
+      "summary": "パエトンの姉妹として列挙。 ローマ時代の資料に基づく。"
+    },
+    {
+      "id": "gr-v39-aetherie-src-gr-v39-hyginus-p-35-142",
+      "en": "Aetherie",
+      "name": "アイテリエ（ヒュギヌスの伝承）",
+      "type": "神話上の人物",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.35",
+      "summary": "パエトンの姉妹として列挙。 ローマ時代の資料に基づく。"
+    }
+  ],
+  "families": [
+    [
+      "gr-electryon",
+      "gr-v39-amphimachus-src-gr-v33-library-tei-2-4-5-3",
+      "src-gr-v33-library-tei",
+      "2.4.5"
+    ],
+    [
+      "gr-electryon",
+      "gr-v39-archelaus-src-gr-v33-library-tei-2-4-5-4",
+      "src-gr-v33-library-tei",
+      "2.4.5"
+    ],
+    [
+      "gr-sthenelus-perseus",
+      "gr-v39-alcyone-src-gr-v33-library-tei-2-4-5-5",
+      "src-gr-v33-library-tei",
+      "2.4.5"
+    ],
+    [
+      "gr-sthenelus-perseus",
+      "gr-v39-medusa-src-gr-v33-library-tei-2-4-5-6",
+      "src-gr-v33-library-tei",
+      "2.4.5"
+    ],
+    [
+      "gr-minos",
+      "gr-v39-eurymedon-src-gr-v33-library-tei-3-1-2-7",
+      "src-gr-v33-library-tei",
+      "3.1.2"
+    ],
+    [
+      "gr-minos",
+      "gr-v39-chryses-src-gr-v33-library-tei-3-1-2-8",
+      "src-gr-v33-library-tei",
+      "3.1.2"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-antiphus-src-gr-v33-library-tei-3-12-5-9",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-hipponous-src-gr-v33-library-tei-3-12-5-10",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-melanippus-src-gr-v33-library-tei-3-12-5-11",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-hippothous-src-gr-v33-library-tei-3-12-5-12",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-chersidamas-src-gr-v33-library-tei-3-12-5-14",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-evagoras-src-gr-v33-library-tei-3-12-5-15",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-mestor-src-gr-v33-library-tei-3-12-5-16",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-lycaon-src-gr-v33-library-tei-3-12-5-17",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-dryops-src-gr-v33-library-tei-3-12-5-18",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-bias-src-gr-v33-library-tei-3-12-5-19",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-chromius-src-gr-v33-library-tei-3-12-5-20",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-echephron-src-gr-v33-library-tei-3-12-5-21",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-idomeneus-src-gr-v33-library-tei-3-12-5-22",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-hyperion-src-gr-v33-library-tei-3-12-5-23",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-ascanius-src-gr-v33-library-tei-3-12-5-24",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-aretus-src-gr-v33-library-tei-3-12-5-25",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-medusa-src-gr-v33-library-tei-3-12-5-26",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-priam",
+      "gr-v39-lysimache-src-gr-v33-library-tei-3-12-5-27",
+      "src-gr-v33-library-tei",
+      "3.12.5"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-eumedes-src-gr-v33-library-tei-2-7-8-30",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-archemachus-src-gr-v33-library-tei-2-7-8-32",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-laomedon-src-gr-v33-library-tei-2-7-8-33",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-eurypylus-src-gr-v33-library-tei-2-7-8-34",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-olympus-src-gr-v33-library-tei-2-7-8-37",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-antiphus-src-gr-v33-library-tei-2-7-8-40",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-bucolus-src-gr-v33-library-tei-2-7-8-46",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+      "src-gr-v33-library-tei",
+      "2.7.8"
+    ],
+    [
+      "gr-v39-lyrcus-src-gr-v39-parthenius--1--48",
+      "gr-v39-basilus-src-gr-v39-parthenius--1--51",
+      "src-gr-v39-parthenius",
+      "第1話"
+    ],
+    [
+      "gr-v39-aegialus-src-gr-v39-parthenius--1--50",
+      "gr-v39-heilebia-src-gr-v39-parthenius--1--49",
+      "src-gr-v39-parthenius",
+      "第1話"
+    ],
+    [
+      "gr-v39-tyrimmas-src-gr-v39-parthenius--3--55",
+      "gr-v39-euhippe-src-gr-v39-parthenius--3--54",
+      "src-gr-v39-parthenius",
+      "第3話"
+    ],
+    [
+      "gr-v39-euhippe-src-gr-v39-parthenius--3--54",
+      "gr-v39-euryalus-src-gr-v39-parthenius--3--56",
+      "src-gr-v39-parthenius",
+      "第3話"
+    ],
+    [
+      "gr-v39-pharax-src-gr-v39-parthenius--10--62",
+      "gr-v39-cyanippus-src-gr-v39-parthenius--10--61",
+      "src-gr-v39-parthenius",
+      "第10話"
+    ],
+    [
+      "gr-v39-hecetor-src-gr-v39-parthenius--19--76",
+      "gr-v39-scellis-src-gr-v39-parthenius--19--74",
+      "src-gr-v39-parthenius",
+      "第19話"
+    ],
+    [
+      "gr-v39-hecetor-src-gr-v39-parthenius--19--76",
+      "gr-v39-agassamenus-src-gr-v39-parthenius--19--75",
+      "src-gr-v39-parthenius",
+      "第19話"
+    ],
+    [
+      "gr-v39-bretannus-src-gr-v39-parthenius--30--87",
+      "gr-v39-celtine-src-gr-v39-parthenius--30--88",
+      "src-gr-v39-parthenius",
+      "第30話"
+    ],
+    [
+      "gr-v39-celtine-src-gr-v39-parthenius--30--88",
+      "gr-v39-celtus-src-gr-v39-parthenius--30--89",
+      "src-gr-v39-parthenius",
+      "第30話"
+    ],
+    [
+      "gr-v39-piasus-src-gr-v39-parthenius--28--85",
+      "gr-v39-larisa-src-gr-v39-parthenius--28--84",
+      "src-gr-v39-parthenius",
+      "第28話"
+    ],
+    [
+      "gr-v39-cydon-src-gr-v39-parthenius--35--101",
+      "gr-v39-eulimene-src-gr-v39-parthenius--35--99",
+      "src-gr-v39-parthenius",
+      "第35話"
+    ],
+    [
+      "gr-heracles",
+      "gr-v39-celtus-src-gr-v39-parthenius--30--89",
+      "src-gr-v39-parthenius",
+      "第30話"
+    ],
+    [
+      "gr-telamon",
+      "gr-v39-trambelus-src-gr-v39-parthenius--26--80",
+      "src-gr-v39-parthenius",
+      "第26話"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "gr-v39-lyrcus-src-gr-v39-parthenius--1--48",
+      "to": "gr-v39-heilebia-src-gr-v39-parthenius--1--49",
+      "kind": "婚姻（パルテニオスの伝承）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第1話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-polymela-src-gr-v39-parthenius--2--52",
+      "to": "gr-v39-diores-src-gr-v39-parthenius--2--53",
+      "kind": "婚姻（パルテニオスの伝承）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-cyanippus-src-gr-v39-parthenius--10--61",
+      "to": "gr-v39-leucone-src-gr-v39-parthenius--10--63",
+      "kind": "婚姻（パルテニオスの伝承）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-dimoetes-src-gr-v39-parthenius--31--90",
+      "to": "gr-v39-evopis-src-gr-v39-parthenius--31--91",
+      "kind": "婚姻（パルテニオスの伝承）",
+      "cat": "family",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第31話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-lyrcus-oracle-src-gr-v39-parthenius--1--103",
+      "to": "gr-v39-lyrcus-src-gr-v39-parthenius--1--48",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第1話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-lyrcus-oracle-src-gr-v39-parthenius--1--103",
+      "to": "gr-v39-heilebia-src-gr-v39-parthenius--1--49",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第1話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-lyrcus-oracle-src-gr-v39-parthenius--1--103",
+      "to": "gr-v39-basilus-src-gr-v39-parthenius--1--51",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第1話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-polymela-and-odysseus-src-gr-v39-parthenius--2--104",
+      "to": "gr-v39-polymela-src-gr-v39-parthenius--2--52",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-polymela-and-odysseus-src-gr-v39-parthenius--2--104",
+      "to": "gr-v39-diores-src-gr-v39-parthenius--2--53",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-polymela-and-odysseus-src-gr-v39-parthenius--2--104",
+      "to": "gr-odysseus",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第2話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-euhippe-and-euryalus-src-gr-v39-parthenius--3--105",
+      "to": "gr-v39-euhippe-src-gr-v39-parthenius--3--54",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-euhippe-and-euryalus-src-gr-v39-parthenius--3--105",
+      "to": "gr-v39-euryalus-src-gr-v39-parthenius--3--56",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-euhippe-and-euryalus-src-gr-v39-parthenius--3--105",
+      "to": "gr-odysseus",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第3話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-cyanippus-and-leucone-src-gr-v39-parthenius--10--106",
+      "to": "gr-v39-cyanippus-src-gr-v39-parthenius--10--61",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-cyanippus-and-leucone-src-gr-v39-parthenius--10--106",
+      "to": "gr-v39-leucone-src-gr-v39-parthenius--10--63",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第10話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-calchus-and-circe-src-gr-v39-parthenius--12--107",
+      "to": "gr-v39-calchus-src-gr-v39-parthenius--12--65",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第12話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-harpalyce-transformation-src-gr-v39-parthenius--13--108",
+      "to": "gr-v39-harpalyce-src-gr-v39-parthenius--13--67",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-harpalyce-transformation-src-gr-v39-parthenius--13--108",
+      "to": "gr-v39-therager-src-gr-v39-parthenius--13--66",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第13話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-antheus-of-miletus-src-gr-v39-parthenius--14--109",
+      "to": "gr-v39-phobius-src-gr-v39-parthenius--14--68",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-antheus-of-miletus-src-gr-v39-parthenius--14--109",
+      "to": "gr-v39-phrygius-src-gr-v39-parthenius--14--69",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第14話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-laodice-and-acamas-src-gr-v39-parthenius--16--110",
+      "to": "gr-v39-philobia-src-gr-v39-parthenius--16--70",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第16話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-laodice-and-acamas-src-gr-v39-parthenius--16--110",
+      "to": "gr-v39-munitus-src-gr-v39-parthenius--16--71",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第16話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-pancrato-of-naxos-src-gr-v39-parthenius--19--111",
+      "to": "gr-v39-pancrato-src-gr-v39-parthenius--19--77",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第19話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-pancrato-of-naxos-src-gr-v39-parthenius--19--111",
+      "to": "gr-v39-scellis-src-gr-v39-parthenius--19--74",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第19話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-pancrato-of-naxos-src-gr-v39-parthenius--19--111",
+      "to": "gr-v39-agassamenus-src-gr-v39-parthenius--19--75",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第19話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-apriate-and-trambelus-src-gr-v39-parthenius--26--112",
+      "to": "gr-v39-apriate-src-gr-v39-parthenius--26--81",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第26話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-apriate-and-trambelus-src-gr-v39-parthenius--26--112",
+      "to": "gr-v39-trambelus-src-gr-v39-parthenius--26--80",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第26話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-alcinoe-and-athena-src-gr-v39-parthenius--27--113",
+      "to": "gr-v39-alcinoe-src-gr-v39-parthenius--27--82",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第27話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-alcinoe-and-athena-src-gr-v39-parthenius--27--113",
+      "to": "gr-v39-nicandra-src-gr-v39-parthenius--27--83",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第27話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-alcinoe-and-athena-src-gr-v39-parthenius--27--113",
+      "to": "gr-athena",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第27話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-celtine-and-heracles-src-gr-v39-parthenius--30--114",
+      "to": "gr-v39-celtine-src-gr-v39-parthenius--30--88",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第30話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-celtine-and-heracles-src-gr-v39-parthenius--30--114",
+      "to": "gr-v39-celtus-src-gr-v39-parthenius--30--89",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第30話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-celtine-and-heracles-src-gr-v39-parthenius--30--114",
+      "to": "gr-heracles",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第30話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-cichyrus-founding-src-gr-v39-parthenius--32--115",
+      "to": "gr-v39-cichyrus-src-gr-v39-parthenius--32--93",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第32話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-cichyrus-founding-src-gr-v39-parthenius--32--115",
+      "to": "gr-v39-anthippe-src-gr-v39-parthenius--32--92",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第32話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-assaon-and-niobe-src-gr-v39-parthenius--33--116",
+      "to": "gr-v39-assaon-src-gr-v39-parthenius--33--95",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第33話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-assaon-and-niobe-src-gr-v39-parthenius--33--116",
+      "to": "gr-v39-philottus-src-gr-v39-parthenius--33--96",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第33話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-eulimene-oracle-src-gr-v39-parthenius--35--117",
+      "to": "gr-v39-eulimene-src-gr-v39-parthenius--35--99",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第35話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-eulimene-oracle-src-gr-v39-parthenius--35--117",
+      "to": "gr-v39-lycastus-src-gr-v39-parthenius--35--98",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第35話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-eulimene-oracle-src-gr-v39-parthenius--35--117",
+      "to": "gr-v39-apterus-src-gr-v39-parthenius--35--100",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第35話"
+        }
+      ]
+    },
+    {
+      "from": "gr-v39-arganthone-and-rhesus-src-gr-v39-parthenius--36--118",
+      "to": "gr-v39-arganthone-src-gr-v39-parthenius--36--102",
+      "kind": "物語の登場人物",
+      "cat": "story",
+      "refs": [
+        {
+          "id": "src-gr-v39-parthenius",
+          "loc": "第36話"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "ordinal": 1,
+      "en": "Antiochus",
+      "name": "アンティオコス（プテレラオスの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-melas-antiochus",
+          "name": "アンティオコス（メラスの子）",
+          "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-antiochus-src-gr-v33-library-tei-2-4-5-1",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 2,
+      "en": "Mestor",
+      "name": "メストル（プテレラオスの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-mestor-perseus",
+          "name": "メストル（ペルセウスの子）",
+          "summary": "ペルセウス王家の一員。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-mestor-src-gr-v33-library-tei-2-4-5-2",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 3,
+      "en": "Amphimachus",
+      "name": "アンピマコス（エレクトリュオンの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-amphimachus-caria",
+          "name": "アンピマコス（カリア）",
+          "summary": "カリアの共同指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-amphimachus-src-gr-v33-library-tei-2-4-5-3",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 4,
+      "en": "Archelaus",
+      "name": "アルケラオス（エレクトリュオンの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-son-archelaus-22",
+          "name": "アルケラオス（アイギュプトスの子・アナクシビアとの婚姻伝承）",
+          "summary": "アイギュプトスの子として列挙される。アナクシビアとの婚姻組に属する。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-archelaus-src-gr-v33-library-tei-2-4-5-4",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 5,
+      "en": "Alcyone",
+      "name": "アルキュオネ（ステネロスの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-alcyone-aeolus",
+          "name": "アルキュオネ（アイオロスの娘）",
+          "summary": "ケユクスの妻。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-alcyone-src-gr-v33-library-tei-2-4-5-5",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 6,
+      "en": "Medusa",
+      "name": "メドゥサ（ステネロスの子）",
+      "loc": "2.4.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-medusa",
+          "name": "メデューサ",
+          "summary": "ゴルゴン三姉妹のうち死すべき存在。ペルセウスに倒され、クリュサオルとペガサスが生じる。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-medusa-src-gr-v33-library-tei-2-4-5-6",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 7,
+      "en": "Eurymedon",
+      "name": "エウリュメドン（ミノスの子）",
+      "loc": "3.1.2",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-eurymedon-giants",
+          "name": "エウリュメドン（巨人の王）",
+          "summary": "ペリボイアの父。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-eurymedon-src-gr-v33-library-tei-3-1-2-7",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 8,
+      "en": "Chryses",
+      "name": "クリュセス（ミノスの子）",
+      "loc": "3.1.2",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-chryses",
+          "name": "クリュセス",
+          "summary": "アポロンの祭司。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-chryses-src-gr-v33-library-tei-3-1-2-8",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 9,
+      "en": "Antiphus",
+      "name": "アンティポス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-antiphus-maeonia",
+          "name": "アンティポス（マイオニア）",
+          "summary": "マイオニアの共同指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-antiphus-src-gr-v33-library-tei-3-12-5-9",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 10,
+      "en": "Hipponous",
+      "name": "ヒッポノオス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-hipponous-capaneus",
+          "name": "ヒッポノオス（カパネウスの父）",
+          "summary": "カパネウスの父。"
+        },
+        {
+          "id": "gr-v36-hipponous-polyphonte",
+          "name": "ヒッポノオス（ポリュポンテの父）",
+          "summary": "トリバロスの息子。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-hipponous-src-gr-v33-library-tei-3-12-5-10",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 11,
+      "en": "Melanippus",
+      "name": "メラニッポス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-agrius-melanippus",
+          "name": "メラニッポス（アグリオスの子）",
+          "summary": "アグリオスの子として列挙される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-melanippus-src-gr-v33-library-tei-3-12-5-11",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 12,
+      "en": "Hippothous",
+      "name": "ヒッポトオス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-hippothous",
+          "name": "ヒッポトオス",
+          "summary": "ペラスゴイの指揮官。"
+        },
+        {
+          "id": "gr-hippothous-hippocoon",
+          "name": "ヒッポトオス（ヒッポコオンの子）",
+          "summary": "ヒッポコオンの子の一人。父の王権争いに関わる。"
+        },
+        {
+          "id": "gr-v37-son-hippothous-14",
+          "name": "ヒッポトオス（アイギュプトスの子・ゴルゲとの婚姻伝承）",
+          "summary": "アイギュプトスの子として列挙される。ゴルゲとの婚姻組に属する。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-hippothous-src-gr-v33-library-tei-3-12-5-12",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 13,
+      "en": "Glaucus",
+      "name": "グラウコス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-glaucus-lycia",
+          "name": "グラウコス（リュキア）",
+          "summary": "リュキアの共同指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 14,
+      "en": "Chersidamas",
+      "name": "ケルシダマス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v38-chersidamas-2-4-5",
+          "name": "ケルシダマス（プテレラオスの子）",
+          "summary": "プテレラオスの子として列挙される。偽アポロドロスの伝承に基づく。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-chersidamas-src-gr-v33-library-tei-3-12-5-14",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 15,
+      "en": "Evagoras",
+      "name": "エウアゴラス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-neleus-evagoras",
+          "name": "エウアゴラス（ネレウスの子）",
+          "summary": "ネレウスの子として列挙される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-evagoras-src-gr-v33-library-tei-3-12-5-15",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 16,
+      "en": "Mestor",
+      "name": "メストル（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-mestor-perseus",
+          "name": "メストル（ペルセウスの子）",
+          "summary": "ペルセウス王家の一員。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-mestor-src-gr-v33-library-tei-3-12-5-16",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 17,
+      "en": "Lycaon",
+      "name": "リュカオン（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-lycaon-pandarus",
+          "name": "リュカオン（パンダロスの父）",
+          "summary": "パンダロスの父。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-lycaon-src-gr-v33-library-tei-3-12-5-17",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 18,
+      "en": "Dryops",
+      "name": "ドリュオプス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-dryops-pan",
+          "name": "ドリュオプス（パンの母方の祖父）",
+          "summary": "パン讃歌においてパンの母の父として言及される。同名の人物と自動統合しない。"
+        },
+        {
+          "id": "gr-v35-dryops-crag",
+          "name": "ドリュオプス（クラガレウスの父）",
+          "summary": "クラガレウスの父として言及される。同名の祖先との同一性は保留。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-dryops-src-gr-v33-library-tei-3-12-5-18",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 19,
+      "en": "Bias",
+      "name": "ビアス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-bias-pylas",
+          "name": "ビアス（ピュラスの伯父）",
+          "summary": "メガラ王ピュラスの父方の伯叔父。"
+        },
+        {
+          "id": "gr-bias-amythaon",
+          "name": "ビアス（アミュタオンの子）",
+          "summary": "メランプスの兄弟。ペロの求婚者。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-bias-src-gr-v33-library-tei-3-12-5-19",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 20,
+      "en": "Chromius",
+      "name": "クロミオス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v38-chromius-2-4-5",
+          "name": "クロミオス（プテレラオスの子）",
+          "summary": "プテレラオスの子として列挙される。偽アポロドロスの伝承に基づく。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-chromius-src-gr-v33-library-tei-3-12-5-20",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 21,
+      "en": "Echephron",
+      "name": "エケプロン（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-nestor-echephron",
+          "name": "エケプロン（ネストルの子）",
+          "summary": "ネストルの子として列挙される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-echephron-src-gr-v33-library-tei-3-12-5-21",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 22,
+      "en": "Idomeneus",
+      "name": "イドメネウス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-idomeneus",
+          "name": "イドメネウス",
+          "summary": "クレタの指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-idomeneus-src-gr-v33-library-tei-3-12-5-22",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 23,
+      "en": "Hyperion",
+      "name": "ヒュペリオン（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-hyperion",
+          "name": "ヒュペリオン",
+          "summary": "ガイアとウラノスの子。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-hyperion-src-gr-v33-library-tei-3-12-5-23",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 24,
+      "en": "Ascanius",
+      "name": "アスカニオス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-ascanius-phrygia",
+          "name": "アスカニオス（プリュギア）",
+          "summary": "プリュギアの共同指揮官。"
+        },
+        {
+          "id": "gr-v37-al-ascanius",
+          "name": "アスカニオス（ヒュラス伝承の河川神）",
+          "summary": "ヒュラスを迎えたニンフたちの父とされる。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-ascanius-src-gr-v33-library-tei-3-12-5-24",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 25,
+      "en": "Aretus",
+      "name": "アレトス（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-nestor-aretus",
+          "name": "アレトス（ネストルの子）",
+          "summary": "ネストルの子として列挙される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-aretus-src-gr-v33-library-tei-3-12-5-25",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 26,
+      "en": "Medusa",
+      "name": "メドゥサ（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-medusa",
+          "name": "メデューサ",
+          "summary": "ゴルゴン三姉妹のうち死すべき存在。ペルセウスに倒され、クリュサオルとペガサスが生じる。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-medusa-src-gr-v33-library-tei-3-12-5-26",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 27,
+      "en": "Lysimache",
+      "name": "リュシマケ（プリアモスの子）",
+      "loc": "3.12.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-lysimache-talaus",
+          "name": "リュシマケ（タラオスの妻）",
+          "summary": "アバスの娘。タラオスとの子らの母。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-lysimache-src-gr-v33-library-tei-3-12-5-27",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 28,
+      "en": "Amphidamas",
+      "name": "アンピダマス（リュクルゴスの子）",
+      "loc": "3.9.2",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-amphidamas-helmet",
+          "name": "アンピダマス（キュテラ）",
+          "summary": "兜を受け取りモロスに贈る。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-amphidamas-src-gr-v33-library-tei-3-9-2-28",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 29,
+      "en": "Melanion",
+      "name": "メラニオン（アンピダマスの子）",
+      "loc": "3.9.2",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-melanion",
+          "name": "メラニオン",
+          "summary": "パルテノパイオスの父。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-melanion",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 30,
+      "en": "Pandorus",
+      "name": "パンドロス（エレクテウスの子）",
+      "loc": "3.15.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-pandorus",
+          "name": "パンドロス",
+          "summary": "エレクテウスの子。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-pandorus",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 31,
+      "en": "Metion",
+      "name": "メティオン（エレクテウスの子）",
+      "loc": "3.15.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-metion",
+          "name": "メティオン",
+          "summary": "エウパラモスの父。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-metion",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 32,
+      "en": "Melaeneus",
+      "name": "メライネウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-melaeneus-lycaon",
+          "name": "メライネウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-melaeneus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 33,
+      "en": "Thesprotus",
+      "name": "テスプロトス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-thesprotus-lycaon",
+          "name": "テスプロトス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-thesprotus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 34,
+      "en": "Helix",
+      "name": "ヘリクス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-helix-lycaon",
+          "name": "ヘリクス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-helix-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 35,
+      "en": "Nyctimus",
+      "name": "ニュクティモス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-nyctimus-lycaon",
+          "name": "ニュクティモス（リュカオンの子）",
+          "summary": "偽アポロドロスでは王の末子。大地の介入によって助かり王位を継ぐ。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-nyctimus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 36,
+      "en": "Peucetius",
+      "name": "ペウケティオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-peucetius-lycaon",
+          "name": "ペウケティオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        },
+        {
+          "id": "gr-v36-peucetius",
+          "name": "ペウケティオス",
+          "summary": "ペウケティア人の祖とされる。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-peucetius-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 37,
+      "en": "Caucon",
+      "name": "カウコン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-caucon-lycaon",
+          "name": "カウコン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-caucon-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 38,
+      "en": "Mecisteus",
+      "name": "メキステウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-mecisteus",
+          "name": "メキステウス",
+          "summary": "エウリュアロスの父。"
+        },
+        {
+          "id": "gr-mecisteus-lycaon",
+          "name": "メキステウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-mecisteus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 39,
+      "en": "Hopleus",
+      "name": "ホプレウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-hopleus-lycaon",
+          "name": "ホプレウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-hopleus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 40,
+      "en": "Macareus",
+      "name": "マカレウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-macareus-lycaon",
+          "name": "マカレウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-macareus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 41,
+      "en": "Macednus",
+      "name": "マケドノス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-macednus-lycaon",
+          "name": "マケドノス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-macednus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 42,
+      "en": "Horus",
+      "name": "ホロス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-horus-lycaon",
+          "name": "ホロス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-horus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 43,
+      "en": "Polichus",
+      "name": "ポリコス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-polichus-lycaon",
+          "name": "ポリコス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-polichus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 44,
+      "en": "Acontes",
+      "name": "アコンテス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-acontes-lycaon",
+          "name": "アコンテス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-acontes-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 45,
+      "en": "Evaemon",
+      "name": "エウアイモン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-evaemon-lycaon",
+          "name": "エウアイモン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-evaemon-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 46,
+      "en": "Ancyor",
+      "name": "アンキュオル（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-ancyor-lycaon",
+          "name": "アンキュオル（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-ancyor-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 47,
+      "en": "Archebates",
+      "name": "アルケバテス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-archebates-lycaon",
+          "name": "アルケバテス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-archebates-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 48,
+      "en": "Carteron",
+      "name": "カルテロン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-carteron-lycaon",
+          "name": "カルテロン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-carteron-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 49,
+      "en": "Aegaeon",
+      "name": "アイガイオン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-aegaeon-lycaon",
+          "name": "アイガイオン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-aegaeon-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 50,
+      "en": "Pallas",
+      "name": "パラス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-pallas-titan",
+          "name": "パラス（ティタンの子孫）",
+          "summary": "クレイオスとエウリュビアの子。ステュクスとの間に四柱の子をもうける。"
+        },
+        {
+          "id": "gr-pallas-pandion",
+          "name": "パラス（パンディオンの子）",
+          "summary": "アテナイ統治の分割に関わる。"
+        },
+        {
+          "id": "gr-pallas-lycaon",
+          "name": "パラス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-pallas-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 51,
+      "en": "Eumon",
+      "name": "エウモン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-eumon-lycaon",
+          "name": "エウモン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-eumon-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 52,
+      "en": "Canethus",
+      "name": "カネトス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-canethus-lycaon",
+          "name": "カネトス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-canethus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 53,
+      "en": "Prothous",
+      "name": "プロトオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-prothous",
+          "name": "プロトオス",
+          "summary": "マグネシアの指揮官。"
+        },
+        {
+          "id": "gr-prothous-lycaon",
+          "name": "プロトオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-prothous-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 54,
+      "en": "Linus",
+      "name": "リノス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-linus-calliope",
+          "name": "リノス（カリオペの子）",
+          "summary": "偽アポロドロス1.3.2ではカリオペの子で、父についてオイアグロスまたは名目上アポロンとされる。ヘラクレスに殺される。オルペウスも同じ節に記される。"
+        },
+        {
+          "id": "gr-linus-lycaon",
+          "name": "リノス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-linus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 55,
+      "en": "Coretho",
+      "name": "コレト（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-coretho-lycaon",
+          "name": "コレトス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-coretho-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 56,
+      "en": "Maenalus",
+      "name": "マイナロス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-maenalus-lycaon",
+          "name": "マイナロス（リュカオンの子）",
+          "summary": "偽アポロドロスが列挙する王の息子。不敬を働く兄弟たちの行為をそそのかしたとされる。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-maenalus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 57,
+      "en": "Teleboas",
+      "name": "テレボアス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-teleboas-lycaon",
+          "name": "テレボアス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-teleboas-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 58,
+      "en": "Physius",
+      "name": "ピュシオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-physius-lycaon",
+          "name": "ピュシオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-physius-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 59,
+      "en": "Phassus",
+      "name": "パッソス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-phassus-lycaon",
+          "name": "パッソス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-phassus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 60,
+      "en": "Phthius",
+      "name": "プティオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-phthius-lycaon",
+          "name": "プティオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-phthius-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 61,
+      "en": "Lycius",
+      "name": "リュキオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-lycius-lycaon",
+          "name": "リュキオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        },
+        {
+          "id": "gr-v36-lycius-clinis",
+          "name": "リュキオス（クリニスの子）",
+          "summary": "クリニスの息子。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-lycius-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 62,
+      "en": "Halipherus",
+      "name": "ハリペロス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-halipherus-lycaon",
+          "name": "ハリペロス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-halipherus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 63,
+      "en": "Genetor",
+      "name": "ゲネトル（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-genetor-lycaon",
+          "name": "ゲネトル（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-genetor-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 64,
+      "en": "Bucolion",
+      "name": "ブコリオン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-bucolion-lycaon",
+          "name": "ブコリオン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-bucolion-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 65,
+      "en": "Socleus",
+      "name": "ソクレウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-socleus-lycaon",
+          "name": "ソクレウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-socleus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 66,
+      "en": "Phineus",
+      "name": "ピネウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-phineus",
+          "name": "ピネウス",
+          "summary": "クレオパトラの夫。"
+        },
+        {
+          "id": "gr-phineus-lycaon",
+          "name": "ピネウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-phineus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 67,
+      "en": "Eumetes",
+      "name": "エウメテス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-eumetes-lycaon",
+          "name": "エウメテス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-eumetes-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 68,
+      "en": "Harpaleus",
+      "name": "ハルパレウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-harpaleus-lycaon",
+          "name": "ハルパレウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-harpaleus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 69,
+      "en": "Portheus",
+      "name": "ポルテウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-portheus-lycaon",
+          "name": "ポルテウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-portheus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 70,
+      "en": "Plato",
+      "name": "プラトン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-plato-lycaon",
+          "name": "プラトン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-plato-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 71,
+      "en": "Haemo",
+      "name": "ハイモ（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-haemo-lycaon",
+          "name": "ハイモン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-haemo-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 72,
+      "en": "Cynaethus",
+      "name": "キュナイトス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-cynaethus-lycaon",
+          "name": "キュナイトス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-cynaethus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 73,
+      "en": "Leo",
+      "name": "レオン（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-leo-lycaon",
+          "name": "レオン（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-leo-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 74,
+      "en": "Harpalycus",
+      "name": "ハルパリュコス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-harpalycus-lycaon",
+          "name": "ハルパリュコス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-harpalycus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 75,
+      "en": "Heraeeus",
+      "name": "ヘライオス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-heraeeus-lycaon",
+          "name": "ヘライオス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-heraeeus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 76,
+      "en": "Titanas",
+      "name": "ティタナス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-titanas-lycaon",
+          "name": "ティタナス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-titanas-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 77,
+      "en": "Mantineus",
+      "name": "マンティネウス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-mantineus-lycaon",
+          "name": "マンティネウス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-mantineus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 78,
+      "en": "Clitor",
+      "name": "クリトル（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-clitor-lycaon",
+          "name": "クリトル（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-clitor-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 79,
+      "en": "Stymphalus",
+      "name": "ステュンパロス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-stymphalus-lycaon",
+          "name": "ステュムパロス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-stymphalus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 80,
+      "en": "Orchomenus",
+      "name": "オルコメノス（リュカオンの子）",
+      "loc": "3.8.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-orchomenus-contingent",
+          "name": "オルコメノス軍",
+          "summary": "イリアス第2歌の軍勢一覧に基づく勢力。収録済みの指揮官・関係者を表示。全構成員の網羅ではない。"
+        },
+        {
+          "id": "gr-orchomenus-thyestes",
+          "name": "オルコメノス（テュエステスの子）",
+          "summary": "テュエステスの子。同名の地名と区別。"
+        },
+        {
+          "id": "gr-orchomenus-lycaon",
+          "name": "オルコメノス（リュカオンの子）",
+          "summary": "偽アポロドロスがアルカディア王リュカオンの息子として列挙する人物。同名の別人物との同定は行わない。"
+        }
+      ],
+      "decision": "既存項目に対応",
+      "target": "gr-orchomenus-lycaon",
+      "note": "リュカオンの子として既存の文脈が一致。既存IDを維持。"
+    },
+    {
+      "ordinal": 81,
+      "en": "Procris",
+      "name": "プロクリス（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-procris",
+          "name": "プロクリス",
+          "summary": "狩猟の伝承に登場する。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-procris-src-gr-v33-library-tei-2-7-8-29",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 82,
+      "en": "Eumedes",
+      "name": "エウメデス（ヘラクレスとリュセの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-melas-eumedes",
+          "name": "エウメデス（メラスの子）",
+          "summary": "メラスの子として列挙される。散逸叙事詩『アルクマイオニス』の引用伝承。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-eumedes-src-gr-v33-library-tei-2-7-8-30",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 83,
+      "en": "Eurybia",
+      "name": "エウリュビア（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-eurybia",
+          "name": "エウリュビア",
+          "summary": "ポントスとガイアの娘。クレイオスとの間にアストライオス、パラス、ペルセスをもうける。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-eurybia-src-gr-v33-library-tei-2-7-8-31",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 84,
+      "en": "Archemachus",
+      "name": "アルケマコス（ヘラクレスとパトロの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v38-archemachus-3-12-5",
+          "name": "アルケマコス（プリアモスの子）",
+          "summary": "プリアモスの子として列挙される。偽アポロドロスの伝承に基づく。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-archemachus-src-gr-v33-library-tei-2-7-8-32",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 85,
+      "en": "Laomedon",
+      "name": "ラオメドン（ヘラクレスとメリネの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-laomedon",
+          "name": "ラオメドン",
+          "summary": "プリアモスの父。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-laomedon-src-gr-v33-library-tei-2-7-8-33",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 86,
+      "en": "Eurypylus",
+      "name": "エウリュピュロス（ヘラクレスとエウボテの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-eurypylus-euaemon",
+          "name": "エウリュピュロス（エウアイモンの子）",
+          "summary": "オルメニオン方面の指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-eurypylus-src-gr-v33-library-tei-2-7-8-34",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 87,
+      "en": "Chryseis",
+      "name": "クリュセイス（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-oceanid-chryseis",
+          "name": "クリュセイス",
+          "summary": "オケアノスとテテュスの娘として神統記に名が挙がる。個別の権能はこの列挙だけでは確定できない。"
+        },
+        {
+          "id": "gr-chryseis",
+          "name": "クリュセイス（祭司の娘）",
+          "summary": "クリュセスの娘。同名の水の精霊とは区別。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-chryseis-src-gr-v33-library-tei-2-7-8-35",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 88,
+      "en": "Oria",
+      "name": "Oria",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": false,
+      "candidates": [],
+      "decision": "保留継続",
+      "target": null,
+      "note": "同一性・表記・文脈の精査が必要。"
+    },
+    {
+      "ordinal": 89,
+      "en": "Hippo",
+      "name": "ヒッポ（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-oceanid-hippo",
+          "name": "ヒッポ",
+          "summary": "オケアノスとテテュスの娘として神統記に名が挙がる。個別の権能はこの列挙だけでは確定できない。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-hippo-src-gr-v33-library-tei-2-7-8-36",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 90,
+      "en": "Olympus",
+      "name": "オリュンポス（ヘラクレスとエウボイアの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-olympus-realm",
+          "name": "オリュンポス（神々の領域）",
+          "summary": "三兄弟の領域分担の発言では大地とともに共有される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-olympus-src-gr-v33-library-tei-2-7-8-37",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 91,
+      "en": "Stratonice",
+      "name": "ストラトニケ（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-v37-genealogy-pleuron-stratonice",
+          "name": "ストラトニケ（プレウロンの子）",
+          "summary": "プレウロンの子として列挙される。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-stratonice-src-gr-v33-library-tei-2-7-8-38",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 92,
+      "en": "Iphis",
+      "name": "イピス（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-iphis-argos",
+          "name": "イピス（アルゴス）",
+          "summary": "エテオクロスの父。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-iphis-src-gr-v33-library-tei-2-7-8-39",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 93,
+      "en": "Antiphus",
+      "name": "アンティポス（ヘラクレスとラオトエの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-antiphus-maeonia",
+          "name": "アンティポス（マイオニア）",
+          "summary": "マイオニアの共同指揮官。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-antiphus-src-gr-v33-library-tei-2-7-8-40",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 94,
+      "en": "Antiope",
+      "name": "アンティオペ（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-antiope-nycteus",
+          "name": "アンティオペ（ニュクテウスの娘）",
+          "summary": "ゼウスとの双子の母。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-antiope-src-gr-v33-library-tei-2-7-8-41",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 95,
+      "en": "Erato",
+      "name": "エラト（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-nereid-erato",
+          "name": "エラト（ネレイデス）",
+          "summary": "ネレウスとドリスの娘として神統記に名が挙がる。"
+        },
+        {
+          "id": "gr-erato",
+          "name": "エラト（ムーサ）",
+          "summary": "ゼウスとムネモシュネの娘で、ムーサ九姉妹の一柱。 個別の専門分野はこの原典の記述だけで固定しない。"
+        },
+        {
+          "id": "gr-v37-daughter-erato-60",
+          "name": "エラト（ダナオスの娘）",
+          "summary": "ダナオスの娘として列挙される。母系集団に属する。個別の婚姻相手は確定しない。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-erato-src-gr-v33-library-tei-2-7-8-42",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 96,
+      "en": "Nicippe",
+      "name": "ニキッペ（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-nicippe",
+          "name": "ニキッペ",
+          "summary": "エウリュステウスの母。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-nicippe-src-gr-v33-library-tei-2-7-8-43",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 97,
+      "en": "Pyrippe",
+      "name": "Pyrippe",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": false,
+      "candidates": [],
+      "decision": "保留継続",
+      "target": null,
+      "note": "同一性・表記・文脈の精査が必要。"
+    },
+    {
+      "ordinal": 98,
+      "en": "Praxithea",
+      "name": "プラクシテア（テスピオスの娘）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-praxithea-erichthonius",
+          "name": "プラクシテア（エリクトニオスの妻）",
+          "summary": "パンドィオン一世の母。"
+        },
+        {
+          "id": "gr-praxithea-erechtheus",
+          "name": "プラクシテア（エレクテウスの妻）",
+          "summary": "ケクロプス二世らの母。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-praxithea-src-gr-v33-library-tei-2-7-8-44",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 99,
+      "en": "Lycurgus",
+      "name": "リュクルゴス（ヘラクレスとトクシクラテの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-lycurgus-nemea",
+          "name": "リュクルゴス（ネメア王）",
+          "summary": "ネメアの王。"
+        },
+        {
+          "id": "gr-lycurgus-pronax",
+          "name": "リュクルゴス（プロナクスの子）",
+          "summary": "ネメア王の同名人物とは区別する。"
+        },
+        {
+          "id": "gr-lycurgus-nonnus",
+          "name": "リュクルゴス（ノンノスのアラビア王）",
+          "summary": "遠征中の神に敵対する王。エドノイ王と資料別に扱う。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 100,
+      "en": "Bucolus",
+      "name": "ブコロス（ヘラクレスとマルセの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-bucolus-hippocoon",
+          "name": "ブコロス",
+          "summary": "ヒッポコオンの子の一人。父の王権争いに関わる。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-bucolus-src-gr-v33-library-tei-2-7-8-46",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 101,
+      "en": "Leucippus",
+      "name": "レウキッポス（ヘラクレスとエウリュテレの子）",
+      "loc": "2.7.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-leucippus",
+          "name": "レウキッポス",
+          "summary": "アルシノエの父として記される。"
+        },
+        {
+          "id": "gr-v34b-leucippus-phaestus",
+          "name": "レウキッポス（パイストスの変身伝承）",
+          "summary": "母の祈りによってレトが性別を変えたとされる子。"
+        }
+      ],
+      "decision": "文脈別の新規項目",
+      "target": "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+      "note": "原典の系譜と既存候補の異なる役割を区別。"
+    },
+    {
+      "ordinal": 102,
+      "en": "Periopis",
+      "name": "ペリオピス（パトロクロスの母とする説）",
+      "loc": "3.13.8",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-periopis",
+          "name": "ペリオピス",
+          "summary": "パトロクロスの母の候補。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-periopis",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 103,
+      "en": "Phrasimus",
+      "name": "プラシモス（プラクシテアの父）",
+      "loc": "3.15.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-phrasimus",
+          "name": "プラシモス",
+          "summary": "プラクシテアの父。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-phrasimus",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 104,
+      "en": "Diogenia",
+      "name": "ディオゲネイア（ケピソスの娘）",
+      "loc": "3.15.1",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-diogenia",
+          "name": "ディオゲネイア",
+          "summary": "プラクシテアの母。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-diogenia",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 105,
+      "en": "Metiadusa",
+      "name": "メティアドゥサ（ケクロプスの妻）",
+      "loc": "3.15.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-metiadusa",
+          "name": "メティアドゥサ",
+          "summary": "パンディオン二世の母。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-metiadusa",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 106,
+      "en": "Pylia",
+      "name": "ピュリア（パンディオンの妻）",
+      "loc": "3.15.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-pylia",
+          "name": "ピュリア",
+          "summary": "パンディオン二世の妻。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-pylia",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 107,
+      "en": "Pylas",
+      "name": "ピュラス（メガラの王）",
+      "loc": "3.15.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-pylas",
+          "name": "ピュラス",
+          "summary": "メガラの王。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-pylas",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 108,
+      "en": "Scyrius",
+      "name": "スキュリオス（アイゲウスの父とする説）",
+      "loc": "3.15.5",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [
+        {
+          "id": "gr-scyrius",
+          "name": "スキュリオス",
+          "summary": "アイゲウスの父とする異説がある。"
+        }
+      ],
+      "decision": "既存候補を特定",
+      "target": "gr-scyrius",
+      "note": "既存の英名候補。統合や新規登録はせず、既存記述の詳細を再確認する。"
+    },
+    {
+      "ordinal": 109,
+      "en": "Piren",
+      "name": "ピレン（イオの父とする説）",
+      "loc": "2.1.3",
+      "source": "src-gr-v33-library-tei",
+      "sourceNameFound": true,
+      "candidates": [],
+      "decision": "保留継続",
+      "target": null,
+      "note": "同一性・表記・文脈の精査が必要。"
+    },
+    {
+      "ordinal": 110,
+      "en": "Hippolyte",
+      "name": "ヒッポリュテ（スミュルナの乳母）",
+      "loc": "第34話",
+      "source": "src-gr-v34b-al",
+      "sourceNameFound": false,
+      "candidates": [
+        {
+          "id": "gr-hippolyte",
+          "name": "ヒッポリュテ",
+          "summary": "アマゾンの女王。"
+        }
+      ],
+      "decision": "保留継続",
+      "target": null,
+      "note": "同一性・表記・文脈の精査が必要。"
+    },
+    {
+      "ordinal": 111,
+      "en": "Deino",
+      "name": "デイノ（オトリュスのニンフの母とする言説）",
+      "loc": "第22話",
+      "source": "src-gr-v34b-al",
+      "sourceNameFound": false,
+      "candidates": [
+        {
+          "id": "gr-deino-graia",
+          "name": "デイノ（グライアイ）",
+          "summary": "偽アポロドロスでグライアイの一柱とされる。神統記の列挙には名がない。"
+        }
+      ],
+      "decision": "保留継続",
+      "target": null,
+      "note": "同一性・表記・文脈の精査が必要。"
+    }
+  ],
+  "audit": [
+    {
+      "id": "gr-v38-chromius-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-tyrannus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-chersidamas-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eueres-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-stratobates-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-gorgophonus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-phylonomus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-celaeneus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lysinomus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-chirimachus-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-anactor-2-4-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.4.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-acalle-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-xenodice-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-nephalion-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-philolaus-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-euxanthius-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-pammon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-polites-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-gorgythion-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-philaemon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-agathon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hippodamas-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-atas-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-doryclus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-astygonus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-telestas-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-evander-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-cebriones-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-mylius-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-archemachus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-laodocus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-democoon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-deiopites-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-clonius-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-echemmon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hypirochus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aegeoneus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lysithous-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-polymedon-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-medesicaste-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aristodeme-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-oxyporus-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-orsedice-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-laogore-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-braesia-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-epochus-3-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-iasus-3-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-antimache-3-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-nicostratus-3-11-1",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.11.1",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-xenodamus-3-11-1",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.11.1",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-leucon-1-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-erythrius-1-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-ptous-1-9-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-asterodia-1-9-4",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.4",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aenetus-1-9-4",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.4",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-actor-1-9-4",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.4",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aria-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-antileon-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hippeus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-panope-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-threpsippas-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lyse-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-epilais-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-astyanax-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-certhe-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-iobes-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-polylaus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-patro-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-meline-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-clytippe-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eurycapys-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eubote-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aglaia-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-antiades-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-onesippus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lysidice-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-teles-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-menippis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-entelides-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-anthippe-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hippodromus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eury-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-teleutagoras-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-capylus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-euboea-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-nice-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-nicodromus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-argele-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-cleolaus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-exole-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-erythras-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-xanthis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-homolippus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-atromus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-celeustanor-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-laothoe-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-alopius-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-calametis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-astybies-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-phyleis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-tigasis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-aeschreis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-leucones-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eurypyle-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-archedicus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-dynastes-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-asopis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-mentor-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eone-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-amestrius-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-tiphyse-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lyncaeus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-olympusa-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-halocrates-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-heliconis-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-phalias-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hesychia-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-oestrobles-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-terpsicrate-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-euryopes-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-elachia-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-buleus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-antimachus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-nephus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-lysippe-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-erasippus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-toxicrate-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-marse-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eurytele-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hippocrate-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hippozygus-2-7-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.7.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-cassiepea-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-atymnius-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-paria-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-dexithea-3-1-2",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.1.2",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-agelaus-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-dymas-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-asterope-3-12-5",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.12.5",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-astynous-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-sandocus-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-pharnace-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-megassares-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-metharme-3-14-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.14.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-clitonymus-3-13-8",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.13.8",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-pteleon-3-15-1",
+      "source": "src-gr-v33-library-tei",
+      "loc": "3.15.1",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-eurythemis-1-7-10",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.7.10",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-cleoboea-1-7-10",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.7.10",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-xanthippe-1-7-7",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.7.7",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-demonice-1-7-7",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.7.7",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-cratieus-1-9-9",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.9",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-hagnias-1-9-16",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.16",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-thiodamas-1-9-19",
+      "source": "src-gr-v33-library-tei",
+      "loc": "1.9.19",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-arestor-2-1-3",
+      "source": "src-gr-v33-library-tei",
+      "loc": "2.1.3",
+      "result": "英訳名・章節一致",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-tauropolos--27-",
+      "source": "src-gr-v34b-al",
+      "loc": "第27話",
+      "result": "選定話の所在確認・個別主張未精査",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-borysthenes--27-",
+      "source": "src-gr-v34b-al",
+      "loc": "第27話",
+      "result": "選定話の所在確認・個別主張未精査",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-triballos--21-",
+      "source": "src-gr-v34b-al",
+      "loc": "第21話",
+      "result": "選定話の所在確認・個別主張未精査",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    },
+    {
+      "id": "gr-v38-polydore--32-",
+      "source": "src-gr-v34b-al",
+      "loc": "第32話",
+      "result": "選定話の所在確認・個別主張未精査",
+      "note": "名称と所在の確認。全記述や原語の検証ではない。"
+    }
+  ],
+  "withheld": [
+    {
+      "en": "Teleus",
+      "name": "テレウス",
+      "loc": "第13話",
+      "source": "src-gr-v39-parthenius",
+      "reason": "既存同名・名称候補",
+      "ids": []
+    },
+    {
+      "en": "Aero",
+      "name": "アエロ",
+      "loc": "第20話",
+      "source": "src-gr-v39-parthenius",
+      "reason": "既存同名・名称候補",
+      "ids": []
+    },
+    {
+      "en": "Elentes",
+      "name": "エレンテス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "reason": "不確かな本文表記・同一性の精査待ち"
+    },
+    {
+      "en": "Mophius",
+      "name": "モピウス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "reason": "不確かな本文表記・同一性の精査待ち"
+    },
+    {
+      "en": "Themoises",
+      "name": "テモイセス",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.4",
+      "reason": "不確かな本文表記・同一性の精査待ち"
+    },
+    {
+      "en": "Teschinoeno",
+      "name": "テスキノエノ",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "reason": "不確かな本文表記・同一性の精査待ち"
+    },
+    {
+      "en": "Clitenneste",
+      "name": "クリテンネステ",
+      "source": "src-gr-v39-hyginus",
+      "loc": "p.5",
+      "reason": "不確かな本文表記・同一性の精査待ち"
+    }
+  ],
+  "sourceRows": [
+    {
+      "id": "src-gr-v39-parthenius",
+      "title": "パルテニオス『恋愛悲話集』",
+      "publisher": "Stephen Gaselee (1916) / ToposText",
+      "url": "https://topostext.org/work/550",
+      "locator": "第1–36話（選定話）",
+      "note": "英訳の選定話を参照。原語校合未実施。"
+    },
+    {
+      "id": "src-gr-v39-hyginus",
+      "title": "ヒュギヌス『神話集』",
+      "publisher": "Mary Grant / ToposText",
+      "url": "https://topostext.org/work/206",
+      "locator": "序文（選定系譜）",
+      "note": "ラテン語系統の伝承。選定箇所のみ参照。原語校合未実施。"
+    }
+  ],
+  "coverage": [
+    {
+      "id": "src-gr-v39-parthenius",
+      "unit": "話",
+      "total": 36,
+      "selected": [
+        "第1話",
+        "第2話",
+        "第3話",
+        "第5話",
+        "第9話",
+        "第10話",
+        "第11話",
+        "第12話",
+        "第13話",
+        "第14話",
+        "第16話",
+        "第18話",
+        "第19話",
+        "第20話",
+        "第21話",
+        "第26話",
+        "第27話",
+        "第28話",
+        "第29話",
+        "第30話",
+        "第31話",
+        "第32話",
+        "第33話",
+        "第34話",
+        "第35話",
+        "第36話"
+      ],
+      "note": "選定話に基づく追加。全話・全人物の網羅率ではない。"
+    },
+    {
+      "id": "src-gr-v39-hyginus",
+      "unit": "序文区分",
+      "total": null,
+      "selected": [
+        "0.2",
+        "p.4",
+        "p.5",
+        "p.7",
+        "p.30",
+        "p.35"
+      ],
+      "note": "序文の選定箇所のみ。本編未精査。"
+    }
+  ]
+}
