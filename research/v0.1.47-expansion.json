@@ -1,0 +1,1279 @@
+{
+  "version": "0.1.47",
+  "adopted": 280,
+  "target": 4500,
+  "scope": "280項目採用の部分実装。第14巻の選定名簿を調査し、同名候補を分離。全分野の網羅は未完了。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v47-nonnus-14",
+      "title": "ノンノス『ディオニュソス譚』第14巻 Rouse英訳",
+      "publisher": "W. H. D. Rouse / Theoi Classical Texts Library",
+      "url": "https://www.theoi.com/Text/NonnusDionysiaca14.html",
+      "locator": "第14巻・英訳の区分開始行",
+      "note": "検索取得された英訳選定区分（36,52,67,96,105,186,219）を参照。直接ページ取得不可。原語と個別行は未校合。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v47-argennus-1",
+      "en": "Argennos",
+      "name": "アルゲンノス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Argennos）",
+      "role": "パーンの一族",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-aegikorus-2",
+      "en": "Aigicoros",
+      "name": "アイギコロス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Aigicoros）",
+      "role": "パーンの一族",
+      "aliases": [
+        "Aigikoros"
+      ]
+    },
+    {
+      "id": "gr-v47-eugeneius-3",
+      "en": "Eugeneios",
+      "name": "エウゲネイオス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Eugeneios）",
+      "role": "パーンの一族",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-daphnoineus-4",
+      "en": "Daphnoineus",
+      "name": "ダプノイネウス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Daphnoineus）",
+      "role": "パーンの一族",
+      "aliases": [
+        "Daphoineus"
+      ]
+    },
+    {
+      "id": "gr-v47-omester-5",
+      "en": "Omester",
+      "name": "オメステル（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Omester）",
+      "role": "パーンの一族",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-philamnus-6",
+      "en": "Philamnos",
+      "name": "ピラムノス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族としてレアの召集に応じ、遠征に加わる山野の精霊。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Philamnos）",
+      "role": "パーンの一族",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-agreus-7",
+      "en": "Agreus",
+      "name": "アグレウス（ヘルメスの子のパーン・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "ヘルメスの子として列挙されるパーンの一柱。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Agreus）",
+      "role": "ヘルメスの子のパーン",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-nomius-8",
+      "en": "Nomios",
+      "name": "ノミオス（ヘルメスの子のパーン・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "ヘルメスの子として列挙されるパーンの一柱。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Nomios）",
+      "role": "ヘルメスの子のパーン",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-sose-9",
+      "en": "Sose",
+      "name": "ソセ（山のニンフ・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "山地の予言者。ヘルメスとの間にアグレウスをもうける。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.67以降（英訳区分開始行・Sose）",
+      "role": "山のニンフ",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-leneus-10",
+      "en": "Leneus",
+      "name": "レネウス（シレノスの子・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "老シレノスの息子として遠征に加わる。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.96以降（英訳区分開始行・Leneus）",
+      "role": "シレノスの子",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-poemenius-11",
+      "en": "Poemenios",
+      "name": "ポイメニオス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Poemenios）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-thiasus-12",
+      "en": "Thiasos",
+      "name": "ティアソス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Thiasos）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-hypsikerus-13",
+      "en": "Hypsiceros",
+      "name": "ヒュプシケロス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Hypsiceros）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-phlegraeus-14",
+      "en": "Phlegraios",
+      "name": "プレグライオス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Phlegraios）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-napaeus-15",
+      "en": "Napaios",
+      "name": "ナパイオス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Napaios）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-gemon-16",
+      "en": "Gemon",
+      "name": "ゲモン（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Gemon）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-lamis-17",
+      "en": "Lamis",
+      "name": "ラミス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Lamis）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-lenobius-18",
+      "en": "Lenobios",
+      "name": "レノビオス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Lenobios）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-skirtus-19",
+      "en": "Scirtos",
+      "name": "スキルトス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Scirtos）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-oistus-20",
+      "en": "Oistos",
+      "name": "オイストス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Oistos）",
+      "role": "サテュロスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-pherespondus-21",
+      "en": "Pherespondos",
+      "name": "ペレスポンドス（ヘルメスの子の従者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "ヘルメスとイプティメの子として列挙される従者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Pherespondos）",
+      "role": "ヘルメスの子の従者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-pronomus-22",
+      "en": "Pronomos",
+      "name": "プロノモス（ヘルメスの子の従者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "ヘルメスとイプティメの子として列挙される従者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.105以降（英訳区分開始行・Pronomos）",
+      "role": "ヘルメスの子の従者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-spargeus-23",
+      "en": "Spargeus",
+      "name": "スパルゲウス（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Spargeus）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-gleneus-24",
+      "en": "Gleneus",
+      "name": "グレネウス（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Gleneus）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-rhiphonus-25",
+      "en": "Rhiphonos",
+      "name": "リポノス（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Rhiphonos）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-orthaon-26",
+      "en": "Orthaon",
+      "name": "オルタオン（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Orthaon）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-phaunus-27",
+      "en": "Phaunos",
+      "name": "パウノス（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Phaunos）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": [
+        "Faunus"
+      ]
+    },
+    {
+      "id": "gr-v47-nomeion-28",
+      "en": "Nomeion",
+      "name": "ノメイオン（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Nomeion）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-phanes-29",
+      "en": "Phanes",
+      "name": "パネス（ラミアのペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "幼いディオニュソスを守ったラモスのニンフの子らの集団の指揮者。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.186以降（英訳区分開始行・Phanes）",
+      "role": "ラミアのペレスの指揮者",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-kallikhore-30",
+      "en": "Callichore",
+      "name": "カリコレ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Callichore）",
+      "role": "養育者・バッサリス",
+      "aliases": [
+        "Kallichore"
+      ]
+    },
+    {
+      "id": "gr-v47-eupetale-31",
+      "en": "Eupetale",
+      "name": "エウペタレ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Eupetale）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-ione-32",
+      "en": "Ione",
+      "name": "イオネ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Ione）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-bryusa-33",
+      "en": "Bryusa",
+      "name": "ブリュサ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Bryusa）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-seilene-34",
+      "en": "Seilene",
+      "name": "セイレネ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Seilene）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-okynoe-35",
+      "en": "Ocynoë",
+      "name": "オキュノエ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Ocynoë）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-ereutho-36",
+      "en": "Ereutho",
+      "name": "エレウト（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Ereutho）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-akrete-37",
+      "en": "Acrete",
+      "name": "アクレテ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Acrete）",
+      "role": "養育者・バッサリス",
+      "aliases": [
+        "Akrete"
+      ]
+    },
+    {
+      "id": "gr-v47-methe-38",
+      "en": "Methe",
+      "name": "メテ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Methe）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-oinanthe-39",
+      "en": "Oinanthe",
+      "name": "オイナンテ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Oinanthe）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-lykaste-40",
+      "en": "Lycaste",
+      "name": "リュカステ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Lycaste）",
+      "role": "養育者・バッサリス",
+      "aliases": [
+        "Lykaste"
+      ]
+    },
+    {
+      "id": "gr-v47-stesikhore-41",
+      "en": "Stesichore",
+      "name": "ステシコレ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Stesichore）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-prothoe-42",
+      "en": "Prothoë",
+      "name": "プロトエ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Prothoë）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-trygie-43",
+      "en": "Trygië",
+      "name": "トリュギエ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者であるバッサリスの一団として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.219以降（英訳区分開始行・Trygië）",
+      "role": "養育者・バッサリス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-trakhius-44",
+      "en": "Trachios",
+      "name": "トラキオス（キュクロプス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "遠征に集まったキュクロプスの一員として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.52以降（英訳区分開始行・Trachios）",
+      "role": "キュクロプス",
+      "aliases": [
+        "Trakhios"
+      ]
+    },
+    {
+      "id": "gr-v47-halimedes-45",
+      "en": "Halimedes",
+      "name": "ハリメデス（キュクロプス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "遠征に集まったキュクロプスの一員として列挙される。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.52以降（英訳区分開始行・Halimedes）",
+      "role": "キュクロプス",
+      "aliases": []
+    },
+    {
+      "id": "gr-v47-skelmis-46",
+      "en": "Scelmis",
+      "name": "スケルミス（テルキネス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ロドスを離れた海のテルキネスの一員として遠征名簿に登場。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.36以降（英訳区分開始行・Scelmis）",
+      "role": "テルキネス",
+      "aliases": [
+        "Skelmis"
+      ]
+    },
+    {
+      "id": "gr-v47-damnameneus-47",
+      "en": "Damnameneus",
+      "name": "ダムナメネウス（テルキネス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ロドスを離れた海のテルキネスの一員として遠征名簿に登場。 日本語表記は暫定。個別行・原語校合待ち。",
+      "source": "src-gr-v47-nonnus-14",
+      "loc": "14.36以降（英訳区分開始行・Damnameneus）",
+      "role": "テルキネス",
+      "aliases": []
+    }
+  ],
+  "review": [
+    {
+      "en": "Celaineus",
+      "ja": "ケライネウス",
+      "role": "パーンの一族",
+      "loc": "14.67以降（英訳区分開始行・Celaineus）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v38-celaeneus-2-4-5"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Phobos",
+      "ja": "ポボス",
+      "role": "パーンの一族",
+      "loc": "14.67以降（英訳区分開始行・Phobos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-phobos"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Glaucos",
+      "ja": "グラウコス",
+      "role": "パーンの一族",
+      "loc": "14.67以降（英訳区分開始行・Glaucos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-glaucus-lycia",
+        "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Xanthos",
+      "ja": "クサントス",
+      "role": "パーンの一族",
+      "loc": "14.67以降（英訳区分開始行・Xanthos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v40-xanthus-8"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Argos",
+      "ja": "アルゴス",
+      "role": "パーンの一族",
+      "loc": "14.67以降（英訳区分開始行・Argos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-argus-shipwright",
+        "gr-argos-contingent",
+        "gr-argos-city"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Astraios",
+      "ja": "アストライオス",
+      "role": "シレノスの子",
+      "loc": "14.96以降（英訳区分開始行・Astraios）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-astraeus"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Maron",
+      "ja": "マロン",
+      "role": "シレノスの子",
+      "loc": "14.96以降（英訳区分開始行・Maron）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-maron"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Orestes",
+      "ja": "オレステス",
+      "role": "サテュロスの指揮者",
+      "loc": "14.105以降（英訳区分開始行・Orestes）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-orestes"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Lycon",
+      "ja": "リュコン",
+      "role": "サテュロスの指揮者",
+      "loc": "14.105以降（英訳区分開始行・Lycon）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v46-likon-119"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Phereus",
+      "ja": "ペレウス",
+      "role": "サテュロスの指揮者",
+      "loc": "14.105以降（英訳区分開始行・Phereus）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-peleus",
+        "gr-v37-al-phereus"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Petraios",
+      "ja": "ペトライオス",
+      "role": "サテュロスの指揮者",
+      "loc": "14.105以降（英訳区分開始行・Petraios）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Lycos",
+      "ja": "リュコス",
+      "role": "ヘルメスの子の従者",
+      "loc": "14.105以降（英訳区分開始行・Lycos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Eurybios",
+      "ja": "エウリュビオス",
+      "role": "ラミアのペレスの指揮者",
+      "loc": "14.186以降（英訳区分開始行・Eurybios）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v37-genealogy-neleus-eurybius"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Ceteus",
+      "ja": "ケテウス",
+      "role": "ラミアのペレスの指揮者",
+      "loc": "14.186以降（英訳区分開始行・Ceteus）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-ceteus-callisto"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Petraios",
+      "ja": "ペトライオス",
+      "role": "ラミアのペレスの指揮者",
+      "loc": "14.186以降（英訳区分開始行・Petraios）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Aisacos",
+      "ja": "アイサコス",
+      "role": "ラミアのペレスの指揮者",
+      "loc": "14.186以降（英訳区分開始行・Aisacos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-aesacus"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Amphithemis",
+      "ja": "アンピテミス",
+      "role": "ラミアのペレスの指揮者",
+      "loc": "14.186以降（英訳区分開始行・Amphithemis）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v46-amfithemis-56"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Aigle",
+      "ja": "アイグレ",
+      "role": "養育者・バッサリス",
+      "loc": "14.219以降（英訳区分開始行・Aigle）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-aegle-hesperid"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Calyce",
+      "ja": "カリュケ",
+      "role": "養育者・バッサリス",
+      "loc": "14.219以降（英訳区分開始行・Calyce）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-calyce-aeolus"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Rhode",
+      "ja": "ロデ",
+      "role": "養育者・バッサリス",
+      "loc": "14.219以降（英訳区分開始行・Rhode）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v37-daughter-rhode-16"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Harpe",
+      "ja": "ハルペ",
+      "role": "養育者・バッサリス",
+      "loc": "14.219以降（英訳区分開始行・Harpe）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v36-harpe"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Euryalos",
+      "ja": "エウリュアロス",
+      "role": "キュクロプス",
+      "loc": "14.52以降（英訳区分開始行・Euryalos）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-euryalus-mecisteus",
+        "gr-v39-euryalus-src-gr-v39-parthenius--3--56"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    },
+    {
+      "en": "Elatreus",
+      "ja": "エラトレウス",
+      "role": "キュクロプス",
+      "loc": "14.52以降（英訳区分開始行・Elatreus）",
+      "source": "src-gr-v47-nonnus-14",
+      "candidates": [
+        "gr-v45-elatreus-123"
+      ],
+      "note": "同名・表記揺れまたは同巻内の別集団候補。自動統合・登録を保留。"
+    }
+  ],
+  "families": [
+    [
+      "gr-pan",
+      "gr-v47-argennus-1",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Argennos）"
+    ],
+    [
+      "gr-pan",
+      "gr-v47-aegikorus-2",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Aigicoros）"
+    ],
+    [
+      "gr-pan",
+      "gr-v47-eugeneius-3",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Eugeneios）"
+    ],
+    [
+      "gr-pan",
+      "gr-v47-daphnoineus-4",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Daphnoineus）"
+    ],
+    [
+      "gr-pan",
+      "gr-v47-omester-5",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Omester）"
+    ],
+    [
+      "gr-pan",
+      "gr-v47-philamnus-6",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Philamnos）"
+    ],
+    [
+      "gr-hermes",
+      "gr-v47-agreus-7",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Agreus）"
+    ],
+    [
+      "gr-hermes",
+      "gr-v47-nomius-8",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Nomios）"
+    ],
+    [
+      "gr-hermes",
+      "gr-v47-pherespondus-21",
+      "src-gr-v47-nonnus-14",
+      "14.105以降（英訳区分開始行・Pherespondos）"
+    ],
+    [
+      "gr-hermes",
+      "gr-v47-pronomus-22",
+      "src-gr-v47-nonnus-14",
+      "14.105以降（英訳区分開始行・Pronomos）"
+    ],
+    [
+      "gr-v47-sose-9",
+      "gr-v47-agreus-7",
+      "src-gr-v47-nonnus-14",
+      "14.67以降（英訳区分開始行・Agreus）"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "gr-v47-argennus-1",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-argennus-1",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-aegikorus-2",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-aegikorus-2",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-eugeneius-3",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-eugeneius-3",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-daphnoineus-4",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-daphnoineus-4",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-omester-5",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-omester-5",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-philamnus-6",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-philamnus-6",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-agreus-7",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-agreus-7",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-nomius-8",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-nomius-8",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-sose-9",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-sose-9",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-leneus-10",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-leneus-10",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-poemenius-11",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-poemenius-11",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-thiasus-12",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-thiasus-12",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-hypsikerus-13",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-hypsikerus-13",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-phlegraeus-14",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-phlegraeus-14",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-napaeus-15",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-napaeus-15",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-gemon-16",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-gemon-16",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-lamis-17",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-lamis-17",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-lenobius-18",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-lenobius-18",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-skirtus-19",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-skirtus-19",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-oistus-20",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-oistus-20",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-pherespondus-21",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-pherespondus-21",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-pronomus-22",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-pronomus-22",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-spargeus-23",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-spargeus-23",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-gleneus-24",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-gleneus-24",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-rhiphonus-25",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-rhiphonus-25",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-orthaon-26",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-orthaon-26",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-phaunus-27",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-phaunus-27",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-nomeion-28",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-nomeion-28",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-phanes-29",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-phanes-29",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-kallikhore-30",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-kallikhore-30",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-eupetale-31",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-eupetale-31",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-ione-32",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-ione-32",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-bryusa-33",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-bryusa-33",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-seilene-34",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-seilene-34",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-okynoe-35",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-okynoe-35",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-ereutho-36",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-ereutho-36",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-akrete-37",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-akrete-37",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-methe-38",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-methe-38",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-oinanthe-39",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-oinanthe-39",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-lykaste-40",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-lykaste-40",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-stesikhore-41",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-stesikhore-41",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-prothoe-42",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-prothoe-42",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-trygie-43",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-trygie-43",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-trakhius-44",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-trakhius-44",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-halimedes-45",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-halimedes-45",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-skelmis-46",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-skelmis-46",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v47-damnameneus-47",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v47-damnameneus-47",
+      "to": "gr-dionysus"
+    }
+  ],
+  "previous": {
+    "total": 4289,
+    "index": 674,
+    "nonIndex": 3615
+  },
+  "notes": [
+    "検索取得の英訳抜粋を使用。原語校合・全文精読は未実施。",
+    "既存の同名候補を自動統合しない。",
+    "讃歌未照合16篇および他作品・地方伝承の精査は継続課題。"
+  ],
+  "verification": {
+    "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 715,
+    "passed": 715,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4336,
+    "index": 674,
+    "nonIndex": 3662,
+    "sourceCount": 221,
+    "parentCount": 1685
+  }
+}
