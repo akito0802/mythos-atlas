@@ -425,3 +425,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - ノンノス『ディオニュソス譚』14.0–104、14.105–227、26.101–182、26.183–295の掲載原文・Rouse英訳の選定箇所を参照。参照先: https://www.greekmythology.com/sources/nonnus/dionysiaca/book-14-1 / https://www.greekmythology.com/sources/nonnus/dionysiaca/book-14-2 / https://www.greekmythology.com/sources/nonnus/dionysiaca/book-26-2 / https://www.greekmythology.com/sources/nonnus/dionysiaca/book-26-3。ギリシャ語本文 Perseus Digital Library CC BY-SA 4.0。全巻校合・版間比較なし。
 - 前版23候補のうち20件を資料別記述として登録、3件保留。新規保留1候補。前版47件の名簿所在・英訳綴り候補を別掲。旧本文・ID・資料・系譜保持。
 - V8/DOM・Node APIスタブ回帰検査725件合格。実Node.js・実ブラウザ・Pages公開検証未実施。全300項目、他作品、全48巻精査は未完。
+
+
+## v0.1.49 — ギリシャ神話総合拡張 第17弾
+- 320項目の部分実装。新規56件、総4439件、原典索引674件（増加なし）、索引以外3765件。4,600件まで161件。
+- ディオドロス『歴史叢書』第1–5巻原語TEI取得、第4・5巻の選定39節で人名・称号を照合。Perseus Digital Library, Tufts University, CC BY-SA 4.0: https://www.perseus.tufts.edu/ ; https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml 。古代著者の伝承を史実と区別。全巻校合なし。
+- 同名・未一致候補20件を保留。前版4候補は継続保留。旧本文・ID・資料・系譜保持。
+- V8/DOM・Node APIスタブ回帰検査734件合格。実Node.js・実ブラウザ・Pages公開検証未実施。全320項目、他作品、全原典の精査は未完。
