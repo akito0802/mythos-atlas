@@ -432,3 +432,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - ディオドロス『歴史叢書』第1–5巻原語TEI取得、第4・5巻の選定39節で人名・称号を照合。Perseus Digital Library, Tufts University, CC BY-SA 4.0: https://www.perseus.tufts.edu/ ; https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml 。古代著者の伝承を史実と区別。全巻校合なし。
 - 同名・未一致候補20件を保留。前版4候補は継続保留。旧本文・ID・資料・系譜保持。
 - V8/DOM・Node APIスタブ回帰検査734件合格。実Node.js・実ブラウザ・Pages公開検証未実施。全320項目、他作品、全原典の精査は未完。
+
+
+## v0.1.50 — ギリシャ神話総合拡張 第18弾
+- 340項目の部分実装。新規112件、総4551件、原典索引674件、索引以外3877件。4,800件まで249件。
+- ディオドロス『歴史叢書』第3・4・5巻の選定91節で語形照合。Perseus Digital Library, Tufts University CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml 。Oldfather英訳参照先を追加、全巻精読・版間校合なし。
+- 前版20候補のうち15件を資料別登録、5件保留。新規保留3件、前々版4候補継続保留。既存データ維持。既存人物の異説系譜4件は通常系譜から分離。
+- V8/DOM・Node APIスタブ回帰検査746件合格。実Node.js・実ブラウザ・Pages公開検証未実施。全340項目、他作品、全原典調査は未完。

@@ -1,0 +1,2898 @@
+{
+  "version": "0.1.50",
+  "adopted": 340,
+  "target": 4800,
+  "scope": "340項目採用の部分実装。歴史叢書第3・4・5巻の選定節、地方伝承・祭祀・神器・異説および前版保留候補を調査。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v50-diodorus-3d-eng",
+      "title": "ディオドロス『歴史叢書』第3巻49–61章 Oldfather英訳",
+      "publisher": "C. H. Oldfather / LacusCurtius, University of Chicago",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/3D%2A.html",
+      "locator": "第3巻49–61章",
+      "note": "英訳参照先の検索確認。個別データはギリシャ語TEI選定節から編集。全訳との逐行照合未実施。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v50-libyanamazons-1",
+      "en": "Libyan Amazons",
+      "name": "リビュアのアマゾン（古いアマゾン族・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "テルモドン河畔の集団より古いリビュアの集団がいたという伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.52.1",
+      "role": "古いアマゾン族",
+      "originalForm": "Λιβύην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-libyangorgons-2",
+      "en": "Libyan Gorgons",
+      "name": "リビュアのゴルゴン（女性集団としての伝承・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "ゴルゴンをリビュアの武勇ある女性集団とする記述。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.52.4",
+      "role": "女性集団としての伝承",
+      "originalForm": "Γοργόνων",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-hespera-3",
+      "en": "Hespera",
+      "name": "ヘスペラ（アマゾンの島・歴史叢書）",
+      "type": "神話地理",
+      "summary": "トリトニス湖内にあるとされた西方の島。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.53.4",
+      "role": "アマゾンの島",
+      "originalForm": "Ἑσπέραν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-tritonislake-4",
+      "en": "Tritonis Lake",
+      "name": "トリトニス湖（リビュア伝承の湖・歴史叢書）",
+      "type": "神話地理",
+      "summary": "アマゾンの島があるとされた湖。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.53.4",
+      "role": "リビュア伝承の湖",
+      "originalForm": "Τριτωνίδι λίμνῃ",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-mene-5",
+      "en": "Mene",
+      "name": "メネ（ヘスペラ島の聖なる町・歴史叢書）",
+      "type": "神話地理",
+      "summary": "アマゾンの支配の例外とされた聖なる町。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.53.6",
+      "role": "ヘスペラ島の聖なる町",
+      "originalForm": "Μήνης",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-atlantians-6",
+      "en": "Atlantians",
+      "name": "アトランティオイ（西方の伝承上の民・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "アマゾンとの戦いや神々の起源伝承で語られる民。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.54.1",
+      "role": "西方の伝承上の民",
+      "originalForm": "Ἀτλαντίους",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-myrina-7",
+      "en": "Myrina",
+      "name": "ミュリナ（リビュアのアマゾン女王・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "西方のアマゾンの女王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.54.2",
+      "role": "リビュアのアマゾン女王",
+      "originalForm": "Μύριναν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kerne-8",
+      "en": "Cerne",
+      "name": "ケルネ（アトランティオイの都市・歴史叢書）",
+      "type": "神話地理",
+      "summary": "ミュリナの軍勢と戦ったとされる都市。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.54.4",
+      "role": "アトランティオイの都市",
+      "originalForm": "Κέρνην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-amazontombs-9",
+      "en": "Amazon tombs",
+      "name": "アマゾンの墓塚（リビュアの墓塚伝承・歴史叢書）",
+      "type": "聖域・祭祀施設",
+      "summary": "ミュリナが戦死者を葬った三つの墓塚の伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.2",
+      "role": "リビュアの墓塚伝承",
+      "originalForm": "Ἀμαζόνων σωροὺς",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kyme-10",
+      "en": "Cyme",
+      "name": "キュメ（ミュリナ配下の指揮者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "女王が都市の名に用いた配下の指揮者の一人。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.6",
+      "role": "ミュリナ配下の指揮者",
+      "originalForm": "Κύμην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-pitane-11",
+      "en": "Pitane",
+      "name": "ピタネ（ミュリナ配下の指揮者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "女王が都市の名に用いた配下の指揮者の一人。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.6",
+      "role": "ミュリナ配下の指揮者",
+      "originalForm": "Πιτάναν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-priene-12",
+      "en": "Priene",
+      "name": "プリエネ（ミュリナ配下の指揮者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "女王が都市の名に用いた配下の指揮者の一人。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.6",
+      "role": "ミュリナ配下の指揮者",
+      "originalForm": "Πριήνην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-mytilene-13",
+      "en": "Mytilene",
+      "name": "ミュティレネ（ミュリナの姉妹・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "遠征に同行した女王の姉妹で都市の名祖とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.7",
+      "role": "ミュリナの姉妹",
+      "originalForm": "Μυτιλήνην",
+      "aliases": [],
+      "homonyms": [
+        "gr-v49-mytilene-45"
+      ]
+    },
+    {
+      "id": "gr-v50-myrinasamothrakededikation-14",
+      "en": "Myrina Samothrace dedication",
+      "name": "ミュリナのサモトラケ奉献（母神奉献の由来伝承・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "嵐を逃れた女王が島を母神に奉献したとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.8",
+      "role": "母神奉献の由来伝承",
+      "originalForm": "καθιερῶσαι",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-samothrakesanktuaryasylum-15",
+      "en": "Samothrace sanctuary asylum",
+      "name": "サモトラケ聖域の不可侵（母神の祭祀伝承・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "母神が聖域を不可侵と定めたとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.9",
+      "role": "母神の祭祀伝承",
+      "originalForm": "ἄσυλον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-mopsus-16",
+      "en": "Mopsus",
+      "name": "モプソス（トラキアの亡命者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "追放されアマゾンとの戦いに参加する。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.55.10",
+      "role": "トラキアの亡命者",
+      "originalForm": "Μόψον",
+      "aliases": [],
+      "homonyms": [
+        "gr-v35-mopsus"
+      ]
+    },
+    {
+      "id": "gr-v50-basileia-17",
+      "en": "Basileia",
+      "name": "バシレイア（ウラノスの娘・歴史叢書）",
+      "type": "神格",
+      "summary": "兄弟を育て大いなる母と呼ばれヒュペリオンと結ばれる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.57.3",
+      "role": "ウラノスの娘",
+      "originalForm": "Βασίλειαν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-basileiarites-18",
+      "en": "Basileia rites",
+      "name": "バシレイアの祭祀由来（母神の祭祀伝承・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "母神の悲しみに太鼓とシンバルの祭祀の由来を結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.57.8",
+      "role": "母神の祭祀伝承",
+      "originalForm": "κυμβάλων",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-maeon-19",
+      "en": "Maeon",
+      "name": "マイオン（キュベレの父・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "フリュギアとリュディアの王とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.58.1",
+      "role": "キュベレの父",
+      "originalForm": "Μῄονα",
+      "aliases": [],
+      "homonyms": [
+        "gr-v44-maeon-12",
+        "gr-v46-maion-93"
+      ]
+    },
+    {
+      "id": "gr-v50-dindyme-20",
+      "en": "Dindyme",
+      "name": "ディンデュメ（キュベレの母・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "マイオンの妻でキュベレの母とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.58.1",
+      "role": "キュベレの母",
+      "originalForm": "Δινδύμην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-attispapas-21",
+      "en": "Attis Papas",
+      "name": "アッティス・パパス（フリュギアの別称・歴史叢書）",
+      "type": "神々の地方称号",
+      "summary": "アッティスが後にパパスと呼ばれたという伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.58.4",
+      "role": "フリュギアの別称",
+      "originalForm": "Πάπαν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-nysaeanjudges-22",
+      "en": "Nysaean judges",
+      "name": "ニュサの審判者たち（音楽競技の審判・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "アポロンとマルシュアスの競技を裁いた住民。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.59.2",
+      "role": "音楽競技の審判",
+      "originalForm": "Νυσαίων",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-attiseffigy-23",
+      "en": "Attis effigy",
+      "name": "アッティスの像（フリュギアの祭祀像・歴史叢書）",
+      "type": "神器・物品",
+      "summary": "神託の後に遺体が見つからなかったため像を作ったとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.59.7",
+      "role": "フリュギアの祭祀像",
+      "originalForm": "εἴδωλον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-pessinuskybeletemple-24",
+      "en": "Pessinus Cybele temple",
+      "name": "ペッシヌスのキュベレ神殿（母神の聖域・歴史叢書）",
+      "type": "聖域・祭祀施設",
+      "summary": "ミダス王が関わったとされる神殿建設。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.59.8",
+      "role": "母神の聖域",
+      "originalForm": "Πισινοῦντι",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-hesperus-25",
+      "en": "Hesperus",
+      "name": "ヘスペロス（アトラスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "アトラスの子で星の観察に関わる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.60.2",
+      "role": "アトラスの子",
+      "originalForm": "Ἕσπερον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-hesperusstartradition-26",
+      "en": "Hesperus star tradition",
+      "name": "ヘスペロスの星名由来（星名の伝承・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "アトラスの子の失踪後に星に名が与えられたとする伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.60.3",
+      "role": "星名の伝承",
+      "originalForm": "ἀστέρων",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-atlaskelestialsphereinterpretation-27",
+      "en": "Atlas celestial sphere interpretation",
+      "name": "アトラスの天球解釈（合理化解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "天球の知識が天空を担う神話につながったとする解釈。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.60.2",
+      "role": "合理化解釈",
+      "originalForm": "σφαιρικὸν λόγον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-elderzeus-28",
+      "en": "Elder Zeus",
+      "name": "先代のゼウス（ウラノスの兄弟・歴史叢書）",
+      "type": "神格",
+      "summary": "オリュンポスのゼウスと別にクレタを治めたとする存在。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.61.1",
+      "role": "ウラノスの兄弟",
+      "originalForm": "ἕτερον Δία",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-idaea-29",
+      "en": "Idaea",
+      "name": "イダイア（先代ゼウスの妻・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "クレタ島の旧名の由来とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.61.2",
+      "role": "先代ゼウスの妻",
+      "originalForm": "Ἰδαίαν",
+      "aliases": [],
+      "homonyms": [
+        "gr-idaea"
+      ]
+    },
+    {
+      "id": "gr-v50-kronianheights-30",
+      "en": "Cronian heights",
+      "name": "クロニアの高地（西方の地名伝承・歴史叢書）",
+      "type": "神話地理",
+      "summary": "西方の高地の名称をクロノスの支配に結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.61.3",
+      "role": "西方の地名伝承",
+      "originalForm": "Κρόνια",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-dionysuswineinterpretation-31",
+      "en": "Dionysus wine interpretation",
+      "name": "ディオニュソスと葡萄酒の同一視（自然哲学的解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "人の姿を持つ神ではなく葡萄酒の恵みと捉える説。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.62.2",
+      "role": "自然哲学的解釈",
+      "originalForm": "τοῦ οἴνου δόσιν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-dionysusdoublebirthvine-32",
+      "en": "Dionysus double birth vine",
+      "name": "ディオニュソス二重誕生の葡萄解釈（自然哲学的解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "発芽と実りを二重誕生の由来とする。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.62.5",
+      "role": "自然哲学的解釈",
+      "originalForm": "διμήτορα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-dionysusdemeterharvestinterpretation-33",
+      "en": "Dionysus Demeter harvest interpretation",
+      "name": "デメテルによる再生の農耕解釈（自然哲学的解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "分断と再生を葡萄の収穫と再生に結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.62.7",
+      "role": "自然哲学的解釈",
+      "originalForm": "συγκομιδὴν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-dionysusfloodinterpretation-34",
+      "en": "Dionysus flood interpretation",
+      "name": "ディオニュソス再誕と洪水（自然哲学的解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "洪水後の作物再生を神の再誕と解する。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.62.10",
+      "role": "自然哲学的解釈",
+      "originalForm": "κατακλυσμῷ",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-indiandionysus-35",
+      "en": "Indian Dionysus",
+      "name": "インドのディオニュソス（三神説の最古の神・歴史叢書）",
+      "type": "神格",
+      "summary": "三人の神を区別する説で最初の神とされ果実の利用を伝えたという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.63.3",
+      "role": "三神説の最古の神",
+      "originalForm": "Ἰνδὸν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-agrikulturaldionysus-36",
+      "en": "Agricultural Dionysus",
+      "name": "農耕のディオニュソス（三神説の第二の神・歴史叢書）",
+      "type": "神格",
+      "summary": "ゼウスとペルセポネまたはデメテルの子とする説。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.64.1",
+      "role": "三神説の第二の神",
+      "originalForm": "ἄροτρον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-myrrhanus-37",
+      "en": "Myrrhanus",
+      "name": "ミュラノス（インドの伝承王・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "ディオニュソスに罰された王として挙がる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.4",
+      "role": "インドの伝承王",
+      "originalForm": "Μύρρανον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kharops-38",
+      "en": "Charops",
+      "name": "カロプス（トラキアの王・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "神に協力し王権と秘儀を受けたという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.6",
+      "role": "トラキアの王",
+      "originalForm": "Χάροπι",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-orphikritetransmission-39",
+      "en": "Orphic rite transmission",
+      "name": "カロプスからオルペウスへの秘儀伝承（秘儀の伝授・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "神からカロプス、オイアグロス、オルペウスへ儀礼が伝わったとする。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.6",
+      "role": "秘儀の伝授",
+      "originalForm": "Ὀρφικὰς",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-lykurgusarabianvariant-40",
+      "en": "Lycurgus Arabian variant",
+      "name": "リュクルゴスのアラビア王説（アンティマコスの異説・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "王の支配地をトラキアでなくアラビアとする。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.7",
+      "role": "アンティマコスの異説",
+      "originalForm": "Ἀντίμαχος",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-dionysiaktrieterides-41",
+      "en": "Dionysiac trieterides",
+      "name": "ディオニュソスの三年祭由来（祭祀の由来・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "遠征期間に三年祭の由来を求める伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.8",
+      "role": "祭祀の由来",
+      "originalForm": "τριετηρίδας",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-teoswinespring-42",
+      "en": "Teos wine spring",
+      "name": "テオスの葡萄酒の泉（ディオニュソス出生伝承・歴史叢書）",
+      "type": "神話地理",
+      "summary": "一定の時期に葡萄酒が湧くというテオスの伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.66.2",
+      "role": "ディオニュソス出生伝承",
+      "originalForm": "πηγὴν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-pronapides-43",
+      "en": "Pronapides",
+      "name": "プロナピデス（ホメロスの師の伝承・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ホメロスの師で歌の作者とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.67.5",
+      "role": "ホメロスの師の伝承",
+      "originalForm": "Προναπίδην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-phrygianpoem-44",
+      "en": "Phrygian poem",
+      "name": "フリュギア詩（テュモイテスの作品伝承・歴史叢書）",
+      "type": "散逸作品・断片",
+      "summary": "ディオニュソス伝承をまとめたとされる詩の間接証言。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.67.5",
+      "role": "テュモイテスの作品伝承",
+      "originalForm": "Φρυγίαν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-ammonlibyanking-45",
+      "en": "Ammon Libyan king",
+      "name": "アンモン（リビュア王としての異説・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "レアを妻としアマルテイアと出会う王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.68.1",
+      "role": "リビュア王としての異説",
+      "originalForm": "Ἄμμωνα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-amaltheahornland-46",
+      "en": "Amalthea horn land",
+      "name": "アマルテイアの角の地（リビュアの地名解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "豊かな土地をアマルテイアの角の由来とする。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.68.3",
+      "role": "リビュアの地名解釈",
+      "originalForm": "Ἀμαλθείας κέρας",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-nysiangates-47",
+      "en": "Nysian gates",
+      "name": "ニュサの門（リビュアのニュサの入口・歴史叢書）",
+      "type": "神話地理",
+      "summary": "トリトン河に囲まれたとされるニュサへの入口。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.68.5",
+      "role": "リビュアのニュサの入口",
+      "originalForm": "πύλας Νυσίας",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-nysa-48",
+      "en": "Nysa",
+      "name": "ニュサ（アリスタイオスの娘・歴史叢書）",
+      "type": "精霊",
+      "summary": "アンモンから神の養育を託される。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.70.1",
+      "role": "アリスタイオスの娘",
+      "originalForm": "Νύσῃ",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-athenatritonis-49",
+      "en": "Athena Tritonis",
+      "name": "アテナ・トリトニス（リビュア出生の称号・歴史叢書）",
+      "type": "神々の地方称号",
+      "summary": "トリトン河畔に地から現れたとする称号。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.70.2",
+      "role": "リビュア出生の称号",
+      "originalForm": "Τριτωνίδα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-aegisbeast-50",
+      "en": "Aegis beast",
+      "name": "アイギスの怪物（リビュア伝承の怪物・歴史叢書）",
+      "type": "神話生物",
+      "summary": "アテナが倒したという怪物。神具と区別。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.70.3",
+      "role": "リビュア伝承の怪物",
+      "originalForm": "Αἰγίδα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-aegishidetradition-51",
+      "en": "Aegis hide tradition",
+      "name": "アイギスの皮の由来（怪物由来の神具伝承・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "倒した怪物の皮を身に着けたとする由来。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.70.5",
+      "role": "怪物由来の神具伝承",
+      "originalForm": "δορὰν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-krete-52",
+      "en": "Crete",
+      "name": "クレテ（クレタの名祖・アンモンの妻・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "アンモンとの婚姻後に島名の由来となったとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.71.2",
+      "role": "クレタの名祖・アンモンの妻",
+      "originalForm": "Κρήτην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-thespiandemoukhoi-53",
+      "en": "Thespian demouchoi",
+      "name": "テスピアイのデムーコイ（ヘラクレスの子孫集団・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "テスピアイに残った七人の子と子孫に関する伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.29.4",
+      "role": "ヘラクレスの子孫集団",
+      "originalForm": "δημούχους",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-iolaeionplaen-54",
+      "en": "Iolaeion plain",
+      "name": "イオラエイオン（サルディニアの平野・歴史叢書）",
+      "type": "神話地理",
+      "summary": "イオラオス移住伝承に結び付く平野。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.29.5",
+      "role": "サルディニアの平野",
+      "originalForm": "Ἰολαεῖον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-daedaleia-55",
+      "en": "Daedaleia",
+      "name": "ダイダレイア（ダイダロスの建造物・歴史叢書）",
+      "type": "神器・物品",
+      "summary": "サルディニアで造ったとされる建築群。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.30.1",
+      "role": "ダイダロスの建造物",
+      "originalForm": "Δαιδάλεια",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-iolaeans-56",
+      "en": "Iolaeans",
+      "name": "イオラエイオイ（イオラオスに由来する民・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "テスピアイの子らの名に関する伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.30.2",
+      "role": "イオラオスに由来する民",
+      "originalForm": "Ἰολαείους",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-iolausfatherkult-57",
+      "en": "Iolaus father cult",
+      "name": "父イオラオス崇敬（サルディニアの英雄崇敬・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "犠牲を捧げる者が父イオラオスと呼んだという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.30.2",
+      "role": "サルディニアの英雄崇敬",
+      "originalForm": "Ἰόλαον πατέρα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-sardinianfreedomorakle-58",
+      "en": "Sardinian freedom oracle",
+      "name": "サルディニア移住者の自由の神託（イオラオス移住伝承・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "移住者と子孫が自由を保つという神託。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.30.4",
+      "role": "イオラオス移住伝承",
+      "originalForm": "ἐλεύθεροι",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-deiphobus-59",
+      "en": "Deiphobus",
+      "name": "デイポボス（ヒッポリュトスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ヘラクレスが浄めを受けた人物。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.31.5",
+      "role": "ヒッポリュトスの子",
+      "originalForm": "Δηίφοβον",
+      "aliases": [],
+      "homonyms": [
+        "gr-deiphobus"
+      ]
+    },
+    {
+      "id": "gr-v50-itonians-60",
+      "en": "Itonians",
+      "name": "イトン人たち（オンパレ伝承の集団・歴史叢書）",
+      "type": "神話上の存在・集団",
+      "summary": "オンパレの領地を襲ったとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.31.7",
+      "role": "オンパレ伝承の集団",
+      "originalForm": "Ἰτώνων",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-lamus-61",
+      "en": "Lamus",
+      "name": "ラモス（ヘラクレスとオンパレの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "オンパレがヘラクレスとの間にもうけた子。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.31.8",
+      "role": "ヘラクレスとオンパレの子",
+      "originalForm": "Λάμον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kleodaeus-62",
+      "en": "Cleodaeus",
+      "name": "クレオダイオス（ヘラクレスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ヘラクレスがオンパレに仕えた時期に別の女性との間にもうけた子。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.31.8",
+      "role": "ヘラクレスの子",
+      "originalForm": "Κλεόδαιος",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-akhelouskanalinterpretation-63",
+      "en": "Achelous canal interpretation",
+      "name": "アケロオスの角の水路解釈（合理化解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "アケロオスの角と豊穣を水路と灌漑地に結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.35.4",
+      "role": "合理化解釈",
+      "originalForm": "διώρυχος",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-phyleus-64",
+      "en": "Phyleus",
+      "name": "ピュレウス（テスプロトイの王・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "娘がトレポレモスの母とされる王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.36.1",
+      "role": "テスプロトイの王",
+      "originalForm": "Φυλέα",
+      "aliases": [],
+      "homonyms": [
+        "gr-phyleus"
+      ]
+    },
+    {
+      "id": "gr-v50-eurynomus-65",
+      "en": "Eurynomus",
+      "name": "エウリュノモス（アルキテレスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "オイネウスの宴でヘラクレスに誤って命を奪われた少年。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.36.2",
+      "role": "アルキテレスの子",
+      "originalForm": "Εὐρυνόμου",
+      "aliases": [],
+      "homonyms": [
+        "gr-v45-eurinomus-97"
+      ]
+    },
+    {
+      "id": "gr-v50-arkhiteles-66",
+      "en": "Architeles",
+      "name": "アルキテレス（エウリュノモスの父・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "宴の逸話に出る少年の父。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.36.2",
+      "role": "エウリュノモスの父",
+      "originalForm": "Ἀρχιτέλους",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-gleneus-67",
+      "en": "Gleneus",
+      "name": "グレネウス（ヘラクレスとデイアネイラの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ヒュロスより年下の息子。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.37.2",
+      "role": "ヘラクレスとデイアネイラの子",
+      "originalForm": "Γληνέα",
+      "aliases": [],
+      "homonyms": [
+        "gr-v47-gleneus-24"
+      ]
+    },
+    {
+      "id": "gr-v50-hodites-68",
+      "en": "Hodites",
+      "name": "ホディテス（ヘラクレスとデイアネイラの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "グレネウスとともにヒュロスの弟とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.37.2",
+      "role": "ヘラクレスとデイアネイラの子",
+      "originalForm": "Ὁδίτην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-ormenius-69",
+      "en": "Ormenius",
+      "name": "オルメニオス（アステュダメイアの父・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "ヘラクレスから娘の婚姻を求められた王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.37.4",
+      "role": "アステュダメイアの父",
+      "originalForm": "Ὀρμενίῳ",
+      "aliases": [],
+      "homonyms": [
+        "gr-ormenius-contingent"
+      ]
+    },
+    {
+      "id": "gr-v50-toxeus-70",
+      "en": "Toxeus",
+      "name": "トクセウス（エウリュトスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ヘラクレスのオイカリア遠征に関わる王の子。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.37.5",
+      "role": "エウリュトスの子",
+      "originalForm": "Τοξέα",
+      "aliases": [],
+      "homonyms": [
+        "gr-v33-a-053"
+      ]
+    },
+    {
+      "id": "gr-v50-molion-71",
+      "en": "Molion",
+      "name": "モリオン（エウリュトスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "トクセウス、クリュティオスとともに王の子とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "4.37.5",
+      "role": "エウリュトスの子",
+      "originalForm": "Μολίονα",
+      "aliases": [],
+      "homonyms": [
+        "gr-v44-molion-67"
+      ]
+    },
+    {
+      "id": "gr-v50-hieraofhephaestus-72",
+      "en": "Hiera of Hephaestus",
+      "name": "ヘパイストスの聖島（アイオロス諸島の島名・歴史叢書）",
+      "type": "神話地理",
+      "summary": "諸島の一つとして挙げられる古代の島名。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.7.1",
+      "role": "アイオロス諸島の島名",
+      "originalForm": "Ἱερὰ Ἡφαίστου",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-liparus-73",
+      "en": "Liparus",
+      "name": "リパロス（アウソンの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "イタリアから渡りリパラ島の名祖になったという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.7.5",
+      "role": "アウソンの子",
+      "originalForm": "Λίπαρον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-auson-74",
+      "en": "Auson",
+      "name": "アウソン（リパロスの父・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "リパロスの父として言及される王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.7.5",
+      "role": "リパロスの父",
+      "originalForm": "Αὔσονος",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kyane-75",
+      "en": "Cyane",
+      "name": "キュアネ（リパロスの娘・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "アイオロスと結ばれたとされる女性。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.7.6",
+      "role": "リパロスの娘",
+      "originalForm": "Κυάνην",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-aeoluswindinterpretation-76",
+      "en": "Aeolus wind interpretation",
+      "name": "アイオロスの風予知解釈（合理化解釈・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "火山の火の徴から風を予知したとする解釈。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.7.7",
+      "role": "合理化解釈",
+      "originalForm": "ταμίαν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-astyokhus-77",
+      "en": "Astyochus",
+      "name": "アステュオコス（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "六人の息子の一人でリパラを統治したという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Ἀστύοχον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-xuthus-78",
+      "en": "Xuthus",
+      "name": "クストス（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "六人の息子の一人でレオンティノイの地方を治めたとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Ξοῦθον",
+      "aliases": [],
+      "homonyms": [
+        "gr-xuthus"
+      ]
+    },
+    {
+      "id": "gr-v50-androkles-79",
+      "en": "Androcles",
+      "name": "アンドロクレス（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "ペライモンとともにシチリアの地域を統治したという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Ἀνδροκλέα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-pheraemon-80",
+      "en": "Pheraemon",
+      "name": "ペライモン（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "アンドロクレスとともにシチリアの地域を統治したという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Φεραίμονα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-iokastus-81",
+      "en": "Iocastus",
+      "name": "イオカストス（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "レギオン近辺までの沿岸を治めたとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Ἰόκαστον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-agathyrnus-82",
+      "en": "Agathyrnus",
+      "name": "アガテュルノス（アイオロスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "同名の都市の名祖とされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.8.1",
+      "role": "アイオロスの子",
+      "originalForm": "Ἀγάθυρνον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-saonnesus-83",
+      "en": "Saonnesos",
+      "name": "サオンネソス（サモトラケの旧名・歴史叢書）",
+      "type": "神話地理",
+      "summary": "サモトラケの旧称に関する異説。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.47.2",
+      "role": "サモトラケの旧名",
+      "originalForm": "Σαόννησον",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-samothrakeflood-84",
+      "en": "Samothrace flood",
+      "name": "サモトラケの大洪水（地方洪水伝承・歴史叢書）",
+      "type": "伝承の解釈・異説",
+      "summary": "他地域の洪水に先立つとされる洪水伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.47.3",
+      "role": "地方洪水伝承",
+      "originalForm": "κατακλυσμῶν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-samothrakereskuealtars-85",
+      "en": "Samothrace rescue altars",
+      "name": "サモトラケの救済の祭壇（洪水後の祭祀伝承・歴史叢書）",
+      "type": "聖域・祭祀施設",
+      "summary": "洪水から逃れた住民が祭壇を立てたとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.47.5",
+      "role": "洪水後の祭祀伝承",
+      "originalForm": "βωμοὺς",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-saon-86",
+      "en": "Saon",
+      "name": "サオン（サモトラケの立法者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "住民をまとめ法を定めた人物。出生は二説。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.48.1",
+      "role": "サモトラケの立法者",
+      "originalForm": "Σάωνα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-korybas-87",
+      "en": "Corybas",
+      "name": "コリュバス（イアシオンとキュベレの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "母神の祭儀を伝えたという人物。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.2",
+      "role": "イアシオンとキュベレの子",
+      "originalForm": "Κορύβαντα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-olympus-88",
+      "en": "Olympus",
+      "name": "オリュンポス（キュベレの相手・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "キュベレとの間にアルケをもうけるという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.3",
+      "role": "キュベレの相手",
+      "originalForm": "Ὀλύμπῳ",
+      "aliases": [],
+      "homonyms": [
+        "gr-olympus-realm",
+        "gr-v39-olympus-src-gr-v33-library-tei-2-7-8-37"
+      ]
+    },
+    {
+      "id": "gr-v50-alke-89",
+      "en": "Alce",
+      "name": "アルケ（キュベレとオリュンポスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "母神にまつわる系譜に登場する。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.3",
+      "role": "キュベレとオリュンポスの子",
+      "originalForm": "Ἀλκήν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-thebe-90",
+      "en": "Thebe",
+      "name": "テベ（キリクスの娘・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "コリュバスと結ばれたとされる女性。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.4",
+      "role": "キリクスの娘",
+      "originalForm": "Θήβην",
+      "aliases": [],
+      "homonyms": [
+        "gr-thebe-zethus",
+        "gr-v43-thebe-56"
+      ]
+    },
+    {
+      "id": "gr-v50-hermeslyreatlyrnessus-91",
+      "en": "Hermes lyre at Lyrnessus",
+      "name": "リュルネッソスのヘルメスの竪琴（神器の伝承・歴史叢書）",
+      "type": "神器・物品",
+      "summary": "運ばれた竪琴を後にアキレウスが入手したとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.4",
+      "role": "神器の伝承",
+      "originalForm": "λύραν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-samothrakeheroikinitiation-92",
+      "en": "Samothrace heroic initiation",
+      "name": "英雄たちのサモトラケ入信（秘儀の伝承・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "イアソン、ディオスクロイ、ヘラクレス、オルペウスの入信伝承。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.49.6",
+      "role": "秘儀の伝承",
+      "originalForm": "μυηθέντας",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-leukophrys-93",
+      "en": "Leucophrys",
+      "name": "レウコプリュス（テネドスの旧名・歴史叢書）",
+      "type": "神話地理",
+      "summary": "テネスの移住前の島名。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.83.2",
+      "role": "テネドスの旧名",
+      "originalForm": "Λεύκοφρυν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-tennesprekinkt-94",
+      "en": "Tennes precinct",
+      "name": "テネスの聖域（テネドスの英雄崇敬・歴史叢書）",
+      "type": "聖域・祭祀施設",
+      "summary": "島の名祖に死後の崇敬を捧げた聖域。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.83.3",
+      "role": "テネドスの英雄崇敬",
+      "originalForm": "τέμενος",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-tennesfluteban-95",
+      "en": "Tennes flute ban",
+      "name": "テネス聖域の笛奏者禁制（テネドスの祭祀規則・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "偽証者の伝承により笛奏者の入域を禁じたという。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.83.4",
+      "role": "テネドスの祭祀規則",
+      "originalForm": "αὐλητὴν",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-tennesakhillesnameban-96",
+      "en": "Tennes Achilles name ban",
+      "name": "テネス聖域のアキレウス名禁制（テネドスの祭祀規則・歴史叢書）",
+      "type": "祭礼・祭祀",
+      "summary": "名祖の死と聖域の規則を結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.83.5",
+      "role": "テネドスの祭祀規則",
+      "originalForm": "ὀνομάσαι Ἀχιλλέα",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-kretanharbors-97",
+      "en": "Cretan harbors",
+      "name": "クレタ人の港（ミノスの海上支配伝承・歴史叢書）",
+      "type": "神話地理",
+      "summary": "港の名称をミノスの移住伝承に結び付ける。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.84.2",
+      "role": "ミノスの海上支配伝承",
+      "originalForm": "Κρητῶν λιμένες",
+      "aliases": [],
+      "homonyms": []
+    },
+    {
+      "id": "gr-v50-butes-98",
+      "en": "Butes",
+      "name": "ブテス（ボレアスの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ボレアスの子でリュクルゴスの異母弟。ナクソスへの移住に至る。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.50.2",
+      "role": "ボレアスの子",
+      "originalForm": "Βούτης",
+      "aliases": [],
+      "homonyms": [
+        "gr-butes-athens"
+      ]
+    },
+    {
+      "id": "gr-v50-koronis-99",
+      "en": "Coronis",
+      "name": "コロニス（ディオニュソスの養育者・歴史叢書）",
+      "type": "精霊",
+      "summary": "ディオニュソスの養育者でブテスに連れ去られたとされる。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.50.5",
+      "role": "ディオニュソスの養育者",
+      "originalForm": "κορωνίδα",
+      "aliases": [],
+      "homonyms": [
+        "gr-coronis-phlegyas"
+      ]
+    },
+    {
+      "id": "gr-v50-leukippus-100",
+      "en": "Leucippus",
+      "name": "レウキッポス（ナクソスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "ナクソスの子でスメルディオスの父。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.51.3",
+      "role": "ナクソスの子",
+      "originalForm": "Λεύκιππον",
+      "aliases": [],
+      "homonyms": [
+        "gr-leucippus",
+        "gr-v34b-leucippus-phaestus",
+        "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+        "gr-v40-leucippus-10"
+      ]
+    },
+    {
+      "id": "gr-v50-khthonius-101",
+      "en": "Chthonius",
+      "name": "クトニオス（ポセイドンとシュメの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ポセイドンとシュメの子で移住者の指導者。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.53.1",
+      "role": "ポセイドンとシュメの子",
+      "originalForm": "Χθόνιος",
+      "aliases": [],
+      "homonyms": [
+        "gr-chthonius-spartoi",
+        "gr-v37-son-chthonius-50"
+      ]
+    },
+    {
+      "id": "gr-v50-syme-102",
+      "en": "Syme",
+      "name": "シュメ（島の名祖・歴史叢書）",
+      "type": "精霊",
+      "summary": "クトニオスの母でシュメ島の名祖。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.53.1",
+      "role": "島の名祖",
+      "originalForm": "Σύμης",
+      "aliases": [],
+      "homonyms": [
+        "gr-syme-contingent"
+      ]
+    },
+    {
+      "id": "gr-v50-xuthus-103",
+      "en": "Xuthus",
+      "name": "クストス（シュメ島の移住指導者・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "シュメ島に後から移住した集団の指導者。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.53.4",
+      "role": "シュメ島の移住指導者",
+      "originalForm": "Ξοῦθος",
+      "aliases": [],
+      "homonyms": [
+        "gr-xuthus"
+      ]
+    },
+    {
+      "id": "gr-v50-kronius-104",
+      "en": "Cronius",
+      "name": "クロニオス（ヒマリアの子・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ゼウスとヒマリアの子。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.55.5",
+      "role": "ヒマリアの子",
+      "originalForm": "Κρόνιον",
+      "aliases": [],
+      "homonyms": [
+        "gr-v38-clonius-3-12-5"
+      ]
+    },
+    {
+      "id": "gr-v50-butes-105",
+      "en": "Butes",
+      "name": "ブテス（ロドスの統治者・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "トレポレモスからロドス島の指揮を託された。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.59.6",
+      "role": "ロドスの統治者",
+      "originalForm": "Βούτᾳ",
+      "aliases": [],
+      "homonyms": [
+        "gr-butes-athens"
+      ]
+    },
+    {
+      "id": "gr-v50-melisseus-106",
+      "en": "Melisseus",
+      "name": "メリッセウス（ケロネソスの王・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "ケロネソスの王でトリオパスを浄めた。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.61.1",
+      "role": "ケロネソスの王",
+      "originalForm": "Μελισσέως",
+      "aliases": [],
+      "homonyms": [
+        "gr-v46-melisseus-132"
+      ]
+    },
+    {
+      "id": "gr-v50-enyeus-107",
+      "en": "Enyeus",
+      "name": "エニュエウス（ラダマンテュスの配下・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ラダマンテュスからキュルノスを与えられた。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.79.2",
+      "role": "ラダマンテュスの配下",
+      "originalForm": "Ἐνυεῖ",
+      "aliases": [],
+      "homonyms": [
+        "gr-v46-enieus-79"
+      ]
+    },
+    {
+      "id": "gr-v50-alkaeus-108",
+      "en": "Alcaeus",
+      "name": "アルカイオス（ラダマンテュスの配下・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ラダマンテュスからパロスを与えられた。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.79.2",
+      "role": "ラダマンテュスの配下",
+      "originalForm": "Ἀλκαίῳ",
+      "aliases": [],
+      "homonyms": [
+        "gr-alcaeus-perseus"
+      ]
+    },
+    {
+      "id": "gr-v50-evander-109",
+      "en": "Evander",
+      "name": "エウアンドロス（サルペドンの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "サルペドンの子でリュキア王権を継いだ。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.79.3",
+      "role": "サルペドンの子",
+      "originalForm": "Εὔανδρον",
+      "aliases": [],
+      "homonyms": [
+        "gr-v38-evander-3-12-5"
+      ]
+    },
+    {
+      "id": "gr-v50-deidameia-110",
+      "en": "Deidameia",
+      "name": "デイダメイア（ベレロポンの娘・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "ベレロポンの娘でサルペドンの母とする説。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.79.3",
+      "role": "ベレロポンの娘",
+      "originalForm": "Δηιδάμειαν",
+      "aliases": [],
+      "homonyms": [
+        "gr-deidamia"
+      ]
+    },
+    {
+      "id": "gr-v50-xanthus-111",
+      "en": "Xanthus",
+      "name": "クサントス（トリオパスの子・歴史叢書）",
+      "type": "伝説上の王族",
+      "summary": "トリオパスの子としてレスボスへ移住する王。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.81.2",
+      "role": "トリオパスの子",
+      "originalForm": "Ξάνθος",
+      "aliases": [],
+      "homonyms": [
+        "gr-v40-xanthus-8",
+        "gr-v48-xanthus-4"
+      ]
+    },
+    {
+      "id": "gr-v50-leukippus-112",
+      "en": "Leucippus",
+      "name": "レウキッポス（マカレウスの配下・歴史叢書）",
+      "type": "神話上の人物",
+      "summary": "マカレウスによりロドスへ派遣された。 ディオドロスが伝える資料別記述。日本語表記暫定。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.81.8",
+      "role": "マカレウスの配下",
+      "originalForm": "Λεύκιππον",
+      "aliases": [],
+      "homonyms": [
+        "gr-leucippus",
+        "gr-v34b-leucippus-phaestus",
+        "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+        "gr-v40-leucippus-10"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "loc": "3.53.6",
+      "en": "Cherronesus of Tritonis",
+      "ja": "ケロネソス",
+      "role": "トリトニス湖の都市",
+      "form": "Χερρόνησον",
+      "candidates": [
+        "gr-v49-kherronesus-35"
+      ],
+      "status": "同名・既存項目候補保留"
+    },
+    {
+      "loc": "3.55.10",
+      "en": "Sipylus",
+      "ja": "シピュロス",
+      "role": "スキュティアの亡命者",
+      "form": "Σίπυλον",
+      "candidates": [
+        "gr-v33-a-081"
+      ],
+      "status": "同名・既存項目候補保留"
+    },
+    {
+      "loc": "3.67.5",
+      "en": "Thymoetes",
+      "ja": "テュモイテス",
+      "role": "テュモイテスの子",
+      "form": "Θυμοίτην",
+      "candidates": [
+        "gr-v41-thymoites-32"
+      ],
+      "status": "同名・既存項目候補保留"
+    }
+  ],
+  "audit": [
+    {
+      "loc": "5.50.2",
+      "en": "Butes",
+      "ja": "ブテス",
+      "role": "ボレアスの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-butes-athens"
+      ],
+      "target": "gr-v50-butes-98",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.50.2",
+      "en": "Lycurgus",
+      "ja": "リュクルゴス",
+      "role": "ボレアスの子",
+      "status": "継続保留",
+      "candidates": [
+        "gr-lycurgus-nemea",
+        "gr-lycurgus-pronax",
+        "gr-lycurgus-edonians",
+        "gr-lycurgus-nonnus",
+        "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.50.5",
+      "en": "Coronis",
+      "ja": "コロニス",
+      "role": "ディオニュソスの養育者",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-coronis-phlegyas"
+      ],
+      "target": "gr-v50-koronis-99",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.50.6",
+      "en": "Agassamenus",
+      "ja": "アガッサメノス",
+      "role": "ストロンギュレの王",
+      "status": "継続保留",
+      "candidates": [
+        "gr-v39-agassamenus-src-gr-v39-parthenius--19--75"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.51.3",
+      "en": "Leucippus",
+      "ja": "レウキッポス",
+      "role": "ナクソスの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-leucippus",
+        "gr-v34b-leucippus-phaestus",
+        "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+        "gr-v40-leucippus-10"
+      ],
+      "target": "gr-v50-leukippus-100",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.53.1",
+      "en": "Chthonius",
+      "ja": "クトニオス",
+      "role": "ポセイドンとシュメの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-chthonius-spartoi",
+        "gr-v37-son-chthonius-50"
+      ],
+      "target": "gr-v50-khthonius-101",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.53.1",
+      "en": "Syme",
+      "ja": "シュメ",
+      "role": "島の名祖",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-syme-contingent"
+      ],
+      "target": "gr-v50-syme-102",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.53.4",
+      "en": "Xuthus",
+      "ja": "クストス",
+      "role": "シュメ島の移住指導者",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-xuthus"
+      ],
+      "target": "gr-v50-xuthus-103",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.55.5",
+      "en": "Cronius",
+      "ja": "クロニオス",
+      "role": "ヒマリアの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-v38-clonius-3-12-5"
+      ],
+      "target": "gr-v50-kronius-104",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.56.1",
+      "en": "Lycus",
+      "ja": "リュコス",
+      "role": "テルキネス",
+      "status": "継続保留",
+      "candidates": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5",
+        "gr-v48-lykus-10",
+        "gr-v48-lykus-23",
+        "gr-v48-lykus-41"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.59.6",
+      "en": "Butes",
+      "ja": "ブテス",
+      "role": "ロドスの統治者",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-butes-athens"
+      ],
+      "target": "gr-v50-butes-105",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.61.1",
+      "en": "Melisseus",
+      "ja": "メリッセウス",
+      "role": "ケロネソスの王",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-v46-melisseus-132"
+      ],
+      "target": "gr-v50-melisseus-106",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Enyeus",
+      "ja": "エニュエウス",
+      "role": "ラダマンテュスの配下",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-v46-enieus-79"
+      ],
+      "target": "gr-v50-enyeus-107",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Euanthes",
+      "ja": "エウアンテス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留",
+      "candidates": [
+        "gr-euanthes"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Alcaeus",
+      "ja": "アルカイオス",
+      "role": "ラダマンテュスの配下",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-alcaeus-perseus"
+      ],
+      "target": "gr-v50-alkaeus-108",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Anius",
+      "ja": "アニオス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留",
+      "candidates": [
+        "gr-v34b-anius"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.79.3",
+      "en": "Evander",
+      "ja": "エウアンドロス",
+      "role": "サルペドンの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-v38-evander-3-12-5"
+      ],
+      "target": "gr-v50-evander-109",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.79.3",
+      "en": "Deidameia",
+      "ja": "デイダメイア",
+      "role": "ベレロポンの娘",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-deidamia"
+      ],
+      "target": "gr-v50-deidameia-110",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.81.2",
+      "en": "Xanthus",
+      "ja": "クサントス",
+      "role": "トリオパスの子",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-v40-xanthus-8",
+        "gr-v48-xanthus-4"
+      ],
+      "target": "gr-v50-xanthus-111",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    },
+    {
+      "loc": "5.81.8",
+      "en": "Leucippus",
+      "ja": "レウキッポス",
+      "role": "マカレウスの配下",
+      "status": "資料別登録",
+      "candidates": [
+        "gr-leucippus",
+        "gr-v34b-leucippus-phaestus",
+        "gr-v39-leucippus-src-gr-v33-library-tei-2-7-8-47",
+        "gr-v40-leucippus-10"
+      ],
+      "target": "gr-v50-leukippus-112",
+      "reason": "原語節の役割・系譜または文脈を確認。同一性は確定しない。"
+    }
+  ],
+  "verified": [
+    {
+      "id": "gr-v50-libyanamazons-1",
+      "loc": "3.52.1",
+      "form": "Λιβύην"
+    },
+    {
+      "id": "gr-v50-libyangorgons-2",
+      "loc": "3.52.4",
+      "form": "Γοργόνων"
+    },
+    {
+      "id": "gr-v50-hespera-3",
+      "loc": "3.53.4",
+      "form": "Ἑσπέραν"
+    },
+    {
+      "id": "gr-v50-tritonislake-4",
+      "loc": "3.53.4",
+      "form": "Τριτωνίδι λίμνῃ"
+    },
+    {
+      "id": "gr-v50-mene-5",
+      "loc": "3.53.6",
+      "form": "Μήνης"
+    },
+    {
+      "id": "gr-v50-atlantians-6",
+      "loc": "3.54.1",
+      "form": "Ἀτλαντίους"
+    },
+    {
+      "id": "gr-v50-myrina-7",
+      "loc": "3.54.2",
+      "form": "Μύριναν"
+    },
+    {
+      "id": "gr-v50-kerne-8",
+      "loc": "3.54.4",
+      "form": "Κέρνην"
+    },
+    {
+      "id": "gr-v50-amazontombs-9",
+      "loc": "3.55.2",
+      "form": "Ἀμαζόνων σωροὺς"
+    },
+    {
+      "id": "gr-v50-kyme-10",
+      "loc": "3.55.6",
+      "form": "Κύμην"
+    },
+    {
+      "id": "gr-v50-pitane-11",
+      "loc": "3.55.6",
+      "form": "Πιτάναν"
+    },
+    {
+      "id": "gr-v50-priene-12",
+      "loc": "3.55.6",
+      "form": "Πριήνην"
+    },
+    {
+      "id": "gr-v50-mytilene-13",
+      "loc": "3.55.7",
+      "form": "Μυτιλήνην"
+    },
+    {
+      "id": "gr-v50-myrinasamothrakededikation-14",
+      "loc": "3.55.8",
+      "form": "καθιερῶσαι"
+    },
+    {
+      "id": "gr-v50-samothrakesanktuaryasylum-15",
+      "loc": "3.55.9",
+      "form": "ἄσυλον"
+    },
+    {
+      "id": "gr-v50-mopsus-16",
+      "loc": "3.55.10",
+      "form": "Μόψον"
+    },
+    {
+      "id": "gr-v50-basileia-17",
+      "loc": "3.57.3",
+      "form": "Βασίλειαν"
+    },
+    {
+      "id": "gr-v50-basileiarites-18",
+      "loc": "3.57.8",
+      "form": "κυμβάλων"
+    },
+    {
+      "id": "gr-v50-maeon-19",
+      "loc": "3.58.1",
+      "form": "Μῄονα"
+    },
+    {
+      "id": "gr-v50-dindyme-20",
+      "loc": "3.58.1",
+      "form": "Δινδύμην"
+    },
+    {
+      "id": "gr-v50-attispapas-21",
+      "loc": "3.58.4",
+      "form": "Πάπαν"
+    },
+    {
+      "id": "gr-v50-nysaeanjudges-22",
+      "loc": "3.59.2",
+      "form": "Νυσαίων"
+    },
+    {
+      "id": "gr-v50-attiseffigy-23",
+      "loc": "3.59.7",
+      "form": "εἴδωλον"
+    },
+    {
+      "id": "gr-v50-pessinuskybeletemple-24",
+      "loc": "3.59.8",
+      "form": "Πισινοῦντι"
+    },
+    {
+      "id": "gr-v50-hesperus-25",
+      "loc": "3.60.2",
+      "form": "Ἕσπερον"
+    },
+    {
+      "id": "gr-v50-hesperusstartradition-26",
+      "loc": "3.60.3",
+      "form": "ἀστέρων"
+    },
+    {
+      "id": "gr-v50-atlaskelestialsphereinterpretation-27",
+      "loc": "3.60.2",
+      "form": "σφαιρικὸν λόγον"
+    },
+    {
+      "id": "gr-v50-elderzeus-28",
+      "loc": "3.61.1",
+      "form": "ἕτερον Δία"
+    },
+    {
+      "id": "gr-v50-idaea-29",
+      "loc": "3.61.2",
+      "form": "Ἰδαίαν"
+    },
+    {
+      "id": "gr-v50-kronianheights-30",
+      "loc": "3.61.3",
+      "form": "Κρόνια"
+    },
+    {
+      "id": "gr-v50-dionysuswineinterpretation-31",
+      "loc": "3.62.2",
+      "form": "τοῦ οἴνου δόσιν"
+    },
+    {
+      "id": "gr-v50-dionysusdoublebirthvine-32",
+      "loc": "3.62.5",
+      "form": "διμήτορα"
+    },
+    {
+      "id": "gr-v50-dionysusdemeterharvestinterpretation-33",
+      "loc": "3.62.7",
+      "form": "συγκομιδὴν"
+    },
+    {
+      "id": "gr-v50-dionysusfloodinterpretation-34",
+      "loc": "3.62.10",
+      "form": "κατακλυσμῷ"
+    },
+    {
+      "id": "gr-v50-indiandionysus-35",
+      "loc": "3.63.3",
+      "form": "Ἰνδὸν"
+    },
+    {
+      "id": "gr-v50-agrikulturaldionysus-36",
+      "loc": "3.64.1",
+      "form": "ἄροτρον"
+    },
+    {
+      "id": "gr-v50-myrrhanus-37",
+      "loc": "3.65.4",
+      "form": "Μύρρανον"
+    },
+    {
+      "id": "gr-v50-kharops-38",
+      "loc": "3.65.6",
+      "form": "Χάροπι"
+    },
+    {
+      "id": "gr-v50-orphikritetransmission-39",
+      "loc": "3.65.6",
+      "form": "Ὀρφικὰς"
+    },
+    {
+      "id": "gr-v50-lykurgusarabianvariant-40",
+      "loc": "3.65.7",
+      "form": "Ἀντίμαχος"
+    },
+    {
+      "id": "gr-v50-dionysiaktrieterides-41",
+      "loc": "3.65.8",
+      "form": "τριετηρίδας"
+    },
+    {
+      "id": "gr-v50-teoswinespring-42",
+      "loc": "3.66.2",
+      "form": "πηγὴν"
+    },
+    {
+      "id": "gr-v50-pronapides-43",
+      "loc": "3.67.5",
+      "form": "Προναπίδην"
+    },
+    {
+      "id": "gr-v50-phrygianpoem-44",
+      "loc": "3.67.5",
+      "form": "Φρυγίαν"
+    },
+    {
+      "id": "gr-v50-ammonlibyanking-45",
+      "loc": "3.68.1",
+      "form": "Ἄμμωνα"
+    },
+    {
+      "id": "gr-v50-amaltheahornland-46",
+      "loc": "3.68.3",
+      "form": "Ἀμαλθείας κέρας"
+    },
+    {
+      "id": "gr-v50-nysiangates-47",
+      "loc": "3.68.5",
+      "form": "πύλας Νυσίας"
+    },
+    {
+      "id": "gr-v50-nysa-48",
+      "loc": "3.70.1",
+      "form": "Νύσῃ"
+    },
+    {
+      "id": "gr-v50-athenatritonis-49",
+      "loc": "3.70.2",
+      "form": "Τριτωνίδα"
+    },
+    {
+      "id": "gr-v50-aegisbeast-50",
+      "loc": "3.70.3",
+      "form": "Αἰγίδα"
+    },
+    {
+      "id": "gr-v50-aegishidetradition-51",
+      "loc": "3.70.5",
+      "form": "δορὰν"
+    },
+    {
+      "id": "gr-v50-krete-52",
+      "loc": "3.71.2",
+      "form": "Κρήτην"
+    },
+    {
+      "id": "gr-v50-thespiandemoukhoi-53",
+      "loc": "4.29.4",
+      "form": "δημούχους"
+    },
+    {
+      "id": "gr-v50-iolaeionplaen-54",
+      "loc": "4.29.5",
+      "form": "Ἰολαεῖον"
+    },
+    {
+      "id": "gr-v50-daedaleia-55",
+      "loc": "4.30.1",
+      "form": "Δαιδάλεια"
+    },
+    {
+      "id": "gr-v50-iolaeans-56",
+      "loc": "4.30.2",
+      "form": "Ἰολαείους"
+    },
+    {
+      "id": "gr-v50-iolausfatherkult-57",
+      "loc": "4.30.2",
+      "form": "Ἰόλαον πατέρα"
+    },
+    {
+      "id": "gr-v50-sardinianfreedomorakle-58",
+      "loc": "4.30.4",
+      "form": "ἐλεύθεροι"
+    },
+    {
+      "id": "gr-v50-deiphobus-59",
+      "loc": "4.31.5",
+      "form": "Δηίφοβον"
+    },
+    {
+      "id": "gr-v50-itonians-60",
+      "loc": "4.31.7",
+      "form": "Ἰτώνων"
+    },
+    {
+      "id": "gr-v50-lamus-61",
+      "loc": "4.31.8",
+      "form": "Λάμον"
+    },
+    {
+      "id": "gr-v50-kleodaeus-62",
+      "loc": "4.31.8",
+      "form": "Κλεόδαιος"
+    },
+    {
+      "id": "gr-v50-akhelouskanalinterpretation-63",
+      "loc": "4.35.4",
+      "form": "διώρυχος"
+    },
+    {
+      "id": "gr-v50-phyleus-64",
+      "loc": "4.36.1",
+      "form": "Φυλέα"
+    },
+    {
+      "id": "gr-v50-eurynomus-65",
+      "loc": "4.36.2",
+      "form": "Εὐρυνόμου"
+    },
+    {
+      "id": "gr-v50-arkhiteles-66",
+      "loc": "4.36.2",
+      "form": "Ἀρχιτέλους"
+    },
+    {
+      "id": "gr-v50-gleneus-67",
+      "loc": "4.37.2",
+      "form": "Γληνέα"
+    },
+    {
+      "id": "gr-v50-hodites-68",
+      "loc": "4.37.2",
+      "form": "Ὁδίτην"
+    },
+    {
+      "id": "gr-v50-ormenius-69",
+      "loc": "4.37.4",
+      "form": "Ὀρμενίῳ"
+    },
+    {
+      "id": "gr-v50-toxeus-70",
+      "loc": "4.37.5",
+      "form": "Τοξέα"
+    },
+    {
+      "id": "gr-v50-molion-71",
+      "loc": "4.37.5",
+      "form": "Μολίονα"
+    },
+    {
+      "id": "gr-v50-hieraofhephaestus-72",
+      "loc": "5.7.1",
+      "form": "Ἱερὰ Ἡφαίστου"
+    },
+    {
+      "id": "gr-v50-liparus-73",
+      "loc": "5.7.5",
+      "form": "Λίπαρον"
+    },
+    {
+      "id": "gr-v50-auson-74",
+      "loc": "5.7.5",
+      "form": "Αὔσονος"
+    },
+    {
+      "id": "gr-v50-kyane-75",
+      "loc": "5.7.6",
+      "form": "Κυάνην"
+    },
+    {
+      "id": "gr-v50-aeoluswindinterpretation-76",
+      "loc": "5.7.7",
+      "form": "ταμίαν"
+    },
+    {
+      "id": "gr-v50-astyokhus-77",
+      "loc": "5.8.1",
+      "form": "Ἀστύοχον"
+    },
+    {
+      "id": "gr-v50-xuthus-78",
+      "loc": "5.8.1",
+      "form": "Ξοῦθον"
+    },
+    {
+      "id": "gr-v50-androkles-79",
+      "loc": "5.8.1",
+      "form": "Ἀνδροκλέα"
+    },
+    {
+      "id": "gr-v50-pheraemon-80",
+      "loc": "5.8.1",
+      "form": "Φεραίμονα"
+    },
+    {
+      "id": "gr-v50-iokastus-81",
+      "loc": "5.8.1",
+      "form": "Ἰόκαστον"
+    },
+    {
+      "id": "gr-v50-agathyrnus-82",
+      "loc": "5.8.1",
+      "form": "Ἀγάθυρνον"
+    },
+    {
+      "id": "gr-v50-saonnesus-83",
+      "loc": "5.47.2",
+      "form": "Σαόννησον"
+    },
+    {
+      "id": "gr-v50-samothrakeflood-84",
+      "loc": "5.47.3",
+      "form": "κατακλυσμῶν"
+    },
+    {
+      "id": "gr-v50-samothrakereskuealtars-85",
+      "loc": "5.47.5",
+      "form": "βωμοὺς"
+    },
+    {
+      "id": "gr-v50-saon-86",
+      "loc": "5.48.1",
+      "form": "Σάωνα"
+    },
+    {
+      "id": "gr-v50-korybas-87",
+      "loc": "5.49.2",
+      "form": "Κορύβαντα"
+    },
+    {
+      "id": "gr-v50-olympus-88",
+      "loc": "5.49.3",
+      "form": "Ὀλύμπῳ"
+    },
+    {
+      "id": "gr-v50-alke-89",
+      "loc": "5.49.3",
+      "form": "Ἀλκήν"
+    },
+    {
+      "id": "gr-v50-thebe-90",
+      "loc": "5.49.4",
+      "form": "Θήβην"
+    },
+    {
+      "id": "gr-v50-hermeslyreatlyrnessus-91",
+      "loc": "5.49.4",
+      "form": "λύραν"
+    },
+    {
+      "id": "gr-v50-samothrakeheroikinitiation-92",
+      "loc": "5.49.6",
+      "form": "μυηθέντας"
+    },
+    {
+      "id": "gr-v50-leukophrys-93",
+      "loc": "5.83.2",
+      "form": "Λεύκοφρυν"
+    },
+    {
+      "id": "gr-v50-tennesprekinkt-94",
+      "loc": "5.83.3",
+      "form": "τέμενος"
+    },
+    {
+      "id": "gr-v50-tennesfluteban-95",
+      "loc": "5.83.4",
+      "form": "αὐλητὴν"
+    },
+    {
+      "id": "gr-v50-tennesakhillesnameban-96",
+      "loc": "5.83.5",
+      "form": "ὀνομάσαι Ἀχιλλέα"
+    },
+    {
+      "id": "gr-v50-kretanharbors-97",
+      "loc": "5.84.2",
+      "form": "Κρητῶν λιμένες"
+    },
+    {
+      "id": "gr-v50-butes-98",
+      "loc": "5.50.2",
+      "form": "Βούτης"
+    },
+    {
+      "id": "gr-v50-koronis-99",
+      "loc": "5.50.5",
+      "form": "κορωνίδα"
+    },
+    {
+      "id": "gr-v50-leukippus-100",
+      "loc": "5.51.3",
+      "form": "Λεύκιππον"
+    },
+    {
+      "id": "gr-v50-khthonius-101",
+      "loc": "5.53.1",
+      "form": "Χθόνιος"
+    },
+    {
+      "id": "gr-v50-syme-102",
+      "loc": "5.53.1",
+      "form": "Σύμης"
+    },
+    {
+      "id": "gr-v50-xuthus-103",
+      "loc": "5.53.4",
+      "form": "Ξοῦθος"
+    },
+    {
+      "id": "gr-v50-kronius-104",
+      "loc": "5.55.5",
+      "form": "Κρόνιον"
+    },
+    {
+      "id": "gr-v50-butes-105",
+      "loc": "5.59.6",
+      "form": "Βούτᾳ"
+    },
+    {
+      "id": "gr-v50-melisseus-106",
+      "loc": "5.61.1",
+      "form": "Μελισσέως"
+    },
+    {
+      "id": "gr-v50-enyeus-107",
+      "loc": "5.79.2",
+      "form": "Ἐνυεῖ"
+    },
+    {
+      "id": "gr-v50-alkaeus-108",
+      "loc": "5.79.2",
+      "form": "Ἀλκαίῳ"
+    },
+    {
+      "id": "gr-v50-evander-109",
+      "loc": "5.79.3",
+      "form": "Εὔανδρον"
+    },
+    {
+      "id": "gr-v50-deidameia-110",
+      "loc": "5.79.3",
+      "form": "Δηιδάμειαν"
+    },
+    {
+      "id": "gr-v50-xanthus-111",
+      "loc": "5.81.2",
+      "form": "Ξάνθος"
+    },
+    {
+      "id": "gr-v50-leukippus-112",
+      "loc": "5.81.8",
+      "form": "Λεύκιππον"
+    }
+  ],
+  "families": [
+    [
+      "gr-zeus",
+      "gr-v50-kronius-104",
+      "src-gr-v49-diodorus-grc5",
+      "5.55.5"
+    ],
+    [
+      "gr-v49-himalia-18",
+      "gr-v50-kronius-104",
+      "src-gr-v49-diodorus-grc5",
+      "5.55.5"
+    ],
+    [
+      "gr-v49-naxus-10",
+      "gr-v50-leukippus-100",
+      "src-gr-v49-diodorus-grc5",
+      "5.51.3"
+    ],
+    [
+      "gr-poseidon",
+      "gr-v50-khthonius-101",
+      "src-gr-v49-diodorus-grc5",
+      "5.53.1"
+    ],
+    [
+      "gr-v50-syme-102",
+      "gr-v50-khthonius-101",
+      "src-gr-v49-diodorus-grc5",
+      "5.53.1"
+    ],
+    [
+      "gr-v49-triopas-27",
+      "gr-v50-xanthus-111",
+      "src-gr-v49-diodorus-grc5",
+      "5.81.2"
+    ],
+    [
+      "gr-atlas",
+      "gr-v50-hesperus-25",
+      "src-gr-v49-diodorus-grc5",
+      "3.60.2"
+    ],
+    [
+      "gr-aristaeus",
+      "gr-v50-nysa-48",
+      "src-gr-v49-diodorus-grc5",
+      "3.70.1"
+    ],
+    [
+      "gr-heracles",
+      "gr-v50-lamus-61",
+      "src-gr-v49-diodorus-grc5",
+      "4.31.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v50-kleodaeus-62",
+      "src-gr-v49-diodorus-grc5",
+      "4.31.8"
+    ],
+    [
+      "gr-heracles",
+      "gr-v50-gleneus-67",
+      "src-gr-v49-diodorus-grc5",
+      "4.37.2"
+    ],
+    [
+      "gr-heracles",
+      "gr-v50-hodites-68",
+      "src-gr-v49-diodorus-grc5",
+      "4.37.2"
+    ],
+    [
+      "gr-v50-arkhiteles-66",
+      "gr-v50-eurynomus-65",
+      "src-gr-v49-diodorus-grc5",
+      "4.36.2"
+    ],
+    [
+      "gr-v50-auson-74",
+      "gr-v50-liparus-73",
+      "src-gr-v49-diodorus-grc5",
+      "5.7.5"
+    ],
+    [
+      "gr-v50-liparus-73",
+      "gr-v50-kyane-75",
+      "src-gr-v49-diodorus-grc5",
+      "5.7.6"
+    ],
+    [
+      "gr-iasion",
+      "gr-v50-korybas-87",
+      "src-gr-v49-diodorus-grc5",
+      "5.49.2"
+    ],
+    [
+      "gr-v50-olympus-88",
+      "gr-v50-alke-89",
+      "src-gr-v49-diodorus-grc5",
+      "5.49.3"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "gr-v50-libyanamazons-1",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-libyangorgons-2",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-hespera-3",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-tritonislake-4",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-mene-5",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-atlantians-6",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-kerne-8",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-amazontombs-9",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-kyme-10",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-pitane-11",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-priene-12",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-mytilene-13",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-myrinasamothrakededikation-14",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-samothrakesanktuaryasylum-15",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-mopsus-16",
+      "to": "gr-v50-myrina-7"
+    },
+    {
+      "from": "gr-v50-dionysuswineinterpretation-31",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-dionysusdoublebirthvine-32",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-dionysusdemeterharvestinterpretation-33",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-dionysusfloodinterpretation-34",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-indiandionysus-35",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-agrikulturaldionysus-36",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-myrrhanus-37",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-kharops-38",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-orphikritetransmission-39",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-lykurgusarabianvariant-40",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-dionysiaktrieterides-41",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-teoswinespring-42",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-pronapides-43",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-phrygianpoem-44",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-ammonlibyanking-45",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-amaltheahornland-46",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-nysiangates-47",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-nysa-48",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-athenatritonis-49",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-aegisbeast-50",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-aegishidetradition-51",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-krete-52",
+      "to": "gr-dionysus"
+    },
+    {
+      "from": "gr-v50-thespiandemoukhoi-53",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-iolaeionplaen-54",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-daedaleia-55",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-iolaeans-56",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-iolausfatherkult-57",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-sardinianfreedomorakle-58",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-deiphobus-59",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-itonians-60",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-lamus-61",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-kleodaeus-62",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-akhelouskanalinterpretation-63",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-phyleus-64",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-eurynomus-65",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-arkhiteles-66",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-gleneus-67",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-hodites-68",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-ormenius-69",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-toxeus-70",
+      "to": "gr-heracles"
+    },
+    {
+      "from": "gr-v50-molion-71",
+      "to": "gr-heracles"
+    }
+  ],
+  "variantNotes": [
+    {
+      "from": "gr-v50-leukippus-100",
+      "to": "gr-v49-smerdius-12",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "5.51.3",
+      "note": "既存の親子関係を変更せず資料別異説として保留。"
+    },
+    {
+      "from": "gr-v50-basileia-17",
+      "to": "gr-helios",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.57.4",
+      "note": "既存の親子関係を変更せず資料別異説として保留。"
+    },
+    {
+      "from": "gr-v50-basileia-17",
+      "to": "gr-selene",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.57.4",
+      "note": "既存の親子関係を変更せず資料別異説として保留。"
+    },
+    {
+      "from": "gr-v50-kharops-38",
+      "to": "gr-oeagrus",
+      "source": "src-gr-v49-diodorus-grc5",
+      "loc": "3.65.6",
+      "note": "既存の親子関係を変更せず資料別異説として保留。"
+    }
+  ],
+  "carry": [
+    {
+      "en": "Maron",
+      "role": "シレノスの子",
+      "status": "継続保留・今回対象外"
+    },
+    {
+      "en": "Petraios",
+      "role": "サテュロスの指揮者",
+      "status": "継続保留・今回対象外"
+    },
+    {
+      "en": "Petraios",
+      "role": "ラミアのペレスの指揮者",
+      "status": "継続保留・今回対象外"
+    },
+    {
+      "en": "Pyrrhichos",
+      "role": "コリュバンテスの指揮者",
+      "status": "継続保留・今回対象外"
+    }
+  ],
+  "coverage": {
+    "books": [
+      3,
+      4,
+      5
+    ],
+    "selectedSections": [
+      "3.52.1",
+      "3.52.4",
+      "3.53.4",
+      "3.53.6",
+      "3.54.1",
+      "3.54.2",
+      "3.54.4",
+      "3.55.2",
+      "3.55.6",
+      "3.55.7",
+      "3.55.8",
+      "3.55.9",
+      "3.55.10",
+      "3.57.3",
+      "3.57.8",
+      "3.58.1",
+      "3.58.4",
+      "3.59.2",
+      "3.59.7",
+      "3.59.8",
+      "3.60.2",
+      "3.60.3",
+      "3.61.1",
+      "3.61.2",
+      "3.61.3",
+      "3.62.2",
+      "3.62.5",
+      "3.62.7",
+      "3.62.10",
+      "3.63.3",
+      "3.64.1",
+      "3.65.4",
+      "3.65.6",
+      "3.65.7",
+      "3.65.8",
+      "3.66.2",
+      "3.67.5",
+      "3.68.1",
+      "3.68.3",
+      "3.68.5",
+      "3.70.1",
+      "3.70.2",
+      "3.70.3",
+      "3.70.5",
+      "3.71.2",
+      "4.29.4",
+      "4.29.5",
+      "4.30.1",
+      "4.30.2",
+      "4.30.4",
+      "4.31.5",
+      "4.31.7",
+      "4.31.8",
+      "4.35.4",
+      "4.36.1",
+      "4.36.2",
+      "4.37.2",
+      "4.37.4",
+      "4.37.5",
+      "5.7.1",
+      "5.7.5",
+      "5.7.6",
+      "5.7.7",
+      "5.8.1",
+      "5.47.2",
+      "5.47.3",
+      "5.47.5",
+      "5.48.1",
+      "5.49.2",
+      "5.49.3",
+      "5.49.4",
+      "5.49.6",
+      "5.83.2",
+      "5.83.3",
+      "5.83.4",
+      "5.83.5",
+      "5.84.2",
+      "5.50.2",
+      "5.50.5",
+      "5.50.6",
+      "5.51.3",
+      "5.53.1",
+      "5.53.4",
+      "5.55.5",
+      "5.56.1",
+      "5.59.6",
+      "5.61.1",
+      "5.79.2",
+      "5.79.3",
+      "5.81.2",
+      "5.81.8"
+    ],
+    "method": "ギリシャ語TEIの指定節内で語形を照合し、資料別に日本語編集要約。"
+  },
+  "notes": [
+    "原文の語形所在と節文脈を全文・版間校合と区別。",
+    "異説・地名・祭祀を資料別に分類、原典索引は増やさない。",
+    "既存人物に関する新しい親子関係は異説ノートに分離し、既存家系を保持。",
+    "全340項目、4,800件目標、他作品の全文調査は未完。"
+  ],
+  "verification": {
+    "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 746,
+    "passed": 746,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4551,
+    "index": 674,
+    "nonIndex": 3877,
+    "sourceCount": 227,
+    "parentCount": 1732,
+    "edgeCount": 8016
+  }
+}
