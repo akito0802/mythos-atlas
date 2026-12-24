@@ -1,0 +1,1681 @@
+{
+  "version": "0.1.48",
+  "adopted": 300,
+  "target": 4500,
+  "scope": "300項目採用の部分実装。第14・26巻の選定範囲を直接参照し、資料別存在・系譜を追加。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v48-nonnus-14-1",
+      "title": "ノンノス『ディオニュソス譚』14巻 0–104行 Rouse英訳・原文",
+      "publisher": "W. H. D. Rouse, Loeb 1940–42 / GreekMythology.com / Perseus Digital Library",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-14-1",
+      "locator": "14.0–104",
+      "note": "選定区分のギリシャ語掲載本文と英訳を参照。英訳OCRの誤りに注意。原文全巻校合・版間比較は未実施。"
+    },
+    {
+      "id": "src-gr-v48-nonnus-14-2",
+      "title": "ノンノス『ディオニュソス譚』14巻 105–227行 Rouse英訳・原文",
+      "publisher": "W. H. D. Rouse, Loeb 1940–42 / GreekMythology.com / Perseus Digital Library",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-14-2",
+      "locator": "14.105–227",
+      "note": "選定区分のギリシャ語掲載本文と英訳を参照。英訳OCRの誤りに注意。原文全巻校合・版間比較は未実施。"
+    },
+    {
+      "id": "src-gr-v48-nonnus-26-2",
+      "title": "ノンノス『ディオニュソス譚』26巻 101–182行 Rouse英訳・原文",
+      "publisher": "W. H. D. Rouse, Loeb 1940–42 / GreekMythology.com / Perseus Digital Library",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-26-2",
+      "locator": "26.101–182",
+      "note": "選定区分のギリシャ語掲載本文と英訳を参照。英訳OCRの誤りに注意。原文全巻校合・版間比較は未実施。"
+    },
+    {
+      "id": "src-gr-v48-nonnus-26-3",
+      "title": "ノンノス『ディオニュソス譚』26巻 183–295行 Rouse英訳・原文",
+      "publisher": "W. H. D. Rouse, Loeb 1940–42 / GreekMythology.com / Perseus Digital Library",
+      "url": "https://www.greekmythology.com/sources/nonnus/dionysiaca/book-26-3",
+      "locator": "26.183–295",
+      "note": "選定区分のギリシャ語掲載本文と英訳を参照。英訳OCRの誤りに注意。原文全巻校合・版間比較は未実施。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v48-kelaeneus-1",
+      "en": "Celaineus",
+      "name": "ケライネウス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族の一員として遠征名簿に列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "パーンの一族",
+      "aliases": [],
+      "previous": [
+        "gr-v38-celaeneus-2-4-5"
+      ]
+    },
+    {
+      "id": "gr-v48-phobus-2",
+      "en": "Phobos",
+      "name": "ポボス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族の一員として遠征名簿に列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "パーンの一族",
+      "aliases": [],
+      "previous": [
+        "gr-phobos"
+      ]
+    },
+    {
+      "id": "gr-v48-glaukus-3",
+      "en": "Glaucos",
+      "name": "グラウコス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族の一員として遠征名簿に列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "パーンの一族",
+      "aliases": [],
+      "previous": [
+        "gr-glaucus-lycia",
+        "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13"
+      ]
+    },
+    {
+      "id": "gr-v48-xanthus-4",
+      "en": "Xanthos",
+      "name": "クサントス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族の一員として遠征名簿に列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "パーンの一族",
+      "aliases": [],
+      "previous": [
+        "gr-v40-xanthus-8"
+      ]
+    },
+    {
+      "id": "gr-v48-argus-5",
+      "en": "Argos",
+      "name": "アルゴス（パーンの一族・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "パーンの一族の一員として遠征名簿に列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "パーンの一族",
+      "aliases": [],
+      "previous": [
+        "gr-argus-shipwright",
+        "gr-argos-contingent",
+        "gr-argos-city"
+      ]
+    },
+    {
+      "id": "gr-v48-astraeus-6",
+      "en": "Astraios",
+      "name": "アストライオス（シレノスの子・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "老シレノスの子として遠征に加わる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.97–104",
+      "role": "シレノスの子",
+      "aliases": [],
+      "previous": [
+        "gr-astraeus"
+      ]
+    },
+    {
+      "id": "gr-v48-orestes-7",
+      "en": "Orestes",
+      "name": "オレステス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者の一員。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "role": "サテュロスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-orestes"
+      ]
+    },
+    {
+      "id": "gr-v48-lykon-8",
+      "en": "Lycon",
+      "name": "リュコン（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者の一員。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "role": "サテュロスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-v46-likon-119"
+      ]
+    },
+    {
+      "id": "gr-v48-phereus-9",
+      "en": "Phereus",
+      "name": "ペレウス（サテュロスの指揮者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "角をもつサテュロスの指揮者の一員。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "role": "サテュロスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-peleus",
+        "gr-v37-al-phereus"
+      ]
+    },
+    {
+      "id": "gr-v48-lykus-10",
+      "en": "Lycos",
+      "name": "リュコス（ヘルメスの子の従者・ディオニュソス譚）",
+      "type": "森林・山岳の精霊",
+      "summary": "ヘルメスとイプティメの子で、ディオニュソスから伝令の役を任される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.111–119",
+      "role": "ヘルメスの子の従者",
+      "aliases": [],
+      "previous": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5"
+      ]
+    },
+    {
+      "id": "gr-v48-eurybius-11",
+      "en": "Eurybios",
+      "name": "エウリュビオス（ラモス系のペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ラモス河のニンフの子らである有角のペレスの指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "role": "ラモス系のペレスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-v37-genealogy-neleus-eurybius"
+      ]
+    },
+    {
+      "id": "gr-v48-keteus-12",
+      "en": "Ceteus",
+      "name": "ケテウス（ラモス系のペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ラモス河のニンフの子らである有角のペレスの指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "role": "ラモス系のペレスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-ceteus-callisto"
+      ]
+    },
+    {
+      "id": "gr-v48-aesakus-13",
+      "en": "Aisacos",
+      "name": "アイサコス（ラモス系のペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ラモス河のニンフの子らである有角のペレスの指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "role": "ラモス系のペレスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-aesacus"
+      ]
+    },
+    {
+      "id": "gr-v48-amphithemis-14",
+      "en": "Amphithemis",
+      "name": "アンピテミス（ラモス系のペレスの指揮者・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ラモス河のニンフの子らである有角のペレスの指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "role": "ラモス系のペレスの指揮者",
+      "aliases": [],
+      "previous": [
+        "gr-v46-amfithemis-56"
+      ]
+    },
+    {
+      "id": "gr-v48-aegle-15",
+      "en": "Aigle",
+      "name": "アイグレ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者バッサリスの名簿に挙げられる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "role": "養育者・バッサリス",
+      "aliases": [],
+      "previous": [
+        "gr-aegle-hesperid"
+      ]
+    },
+    {
+      "id": "gr-v48-kalyke-16",
+      "en": "Calyce",
+      "name": "カリュケ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者バッサリスの名簿に挙げられる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "role": "養育者・バッサリス",
+      "aliases": [],
+      "previous": [
+        "gr-calyce-aeolus"
+      ]
+    },
+    {
+      "id": "gr-v48-rhode-17",
+      "en": "Rhode",
+      "name": "ロデ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者バッサリスの名簿に挙げられる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "role": "養育者・バッサリス",
+      "aliases": [],
+      "previous": [
+        "gr-v37-daughter-rhode-16"
+      ]
+    },
+    {
+      "id": "gr-v48-harpe-18",
+      "en": "Harpe",
+      "name": "ハルペ（養育者・バッサリス・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ディオニュソスの養育者バッサリスの名簿に挙げられる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "role": "養育者・バッサリス",
+      "aliases": [],
+      "previous": [
+        "gr-v36-harpe"
+      ]
+    },
+    {
+      "id": "gr-v48-euryalus-19",
+      "en": "Euryalos",
+      "name": "エウリュアロス（キュクロプス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "遠征に参加するキュクロプスとして列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.56–66",
+      "role": "キュクロプス",
+      "aliases": [],
+      "previous": [
+        "gr-euryalus-mecisteus",
+        "gr-v39-euryalus-src-gr-v39-parthenius--3--56"
+      ]
+    },
+    {
+      "id": "gr-v48-elatreus-20",
+      "en": "Elatreus",
+      "name": "エラトレウス（キュクロプス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "遠征に参加するキュクロプスとして列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.56–66",
+      "role": "キュクロプス",
+      "aliases": [],
+      "previous": [
+        "gr-v45-elatreus-123"
+      ]
+    },
+    {
+      "id": "gr-v48-penelope-21",
+      "en": "Penelope",
+      "name": "ペネロペ（野のニンフ・ディオニュソス譚）",
+      "type": "精霊",
+      "summary": "ヘルメスとの間にノミオスをもうけたとされるニンフ。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "野のニンフ",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-phorbas-22",
+      "en": "Phorbas",
+      "name": "ポルバス（遠征の従者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "パーンたちと共に遠征に出る存在。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "role": "遠征の従者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-lykus-23",
+      "en": "Lycos",
+      "name": "リュコス（テルキネス・ディオニュソス譚）",
+      "type": "神話生物",
+      "summary": "ロドスを離れたテルキネスの一員として列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.36–48",
+      "role": "テルキネス",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-iphthime-24",
+      "en": "Iphthime",
+      "name": "イプティメ（ドロスの娘・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ドロスの娘。ヘルメスとの間に三人の伝令をもうける。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.111–119",
+      "role": "ドロスの娘",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-idaeus-25",
+      "en": "Idaios",
+      "name": "イダイオス（コリュバンテスの指揮者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "クレタのコリュバンテスの指揮者として登場。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.22–34",
+      "role": "コリュバンテスの指揮者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-eerie-26",
+      "en": "Eerie",
+      "name": "エエリエ（テクタポスの娘・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "投獄された父を救い、デリアデスが父を解放する契機となる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.138–142",
+      "role": "テクタポスの娘",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-ginglon-27",
+      "en": "Ginglon",
+      "name": "ギングロン（遠征の指揮者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "アラコタイとデルサイオイの部隊の召集に関わる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.146–151",
+      "role": "遠征の指揮者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-thyraeeus-28",
+      "en": "Thyraieus",
+      "name": "テュライエウス（遠征の指揮者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ギングロンらと共に部隊を召集する。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.146–151",
+      "role": "遠征の指揮者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-hippalmus-29",
+      "en": "Hippalmos",
+      "name": "ヒッパルモス（遠征の指揮者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ギングロンらと共に部隊を召集する。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.146–151",
+      "role": "遠征の指揮者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-habrathous-30",
+      "en": "Habrathoos",
+      "name": "ハブラトオス（デリアデス配下・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "王から侮辱された指揮者。夜にはディオニュソスへ情報を伝える。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.152–172",
+      "role": "デリアデス配下",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-thyamis-31",
+      "en": "Thyamis",
+      "name": "テュアミス（タルベロスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "父タルベロスのもう一人の子と共にキュライオイを率いる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.173–182",
+      "role": "タルベロスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-holkasus-32",
+      "en": "Holkasos",
+      "name": "ホルカソス（タルベロスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "テュアミスと共にキュライオイを率いる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.173–182",
+      "role": "タルベロスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-tarbelus-33",
+      "en": "Tarbelos",
+      "name": "タルベロス（二指揮者の父・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "テュアミスとホルカソスの父として記される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-2",
+      "loc": "26.173–182",
+      "role": "二指揮者の父",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-pyloites-34",
+      "en": "Pyloites",
+      "name": "ピュロイテス（ヒッパルモスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "アレイザンテイアの軍勢を兄弟ビライオスと共に率いる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.183–217",
+      "role": "ヒッパルモスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-billaeus-35",
+      "en": "Billaios",
+      "name": "ビライオス（ヒッパルモスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "ピュロイテスの兄弟で同じ軍勢の指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.183–217",
+      "role": "ヒッパルモスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-kyllarus-36",
+      "en": "Cyllaros",
+      "name": "キュラロス（ブロンゴスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "アストラエイスと共にシバイなどの軍勢を率いる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.218–221",
+      "role": "ブロンゴスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-astraeis-37",
+      "en": "Astraeis",
+      "name": "アストラエイス（ブロンゴスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "キュラロスと共に軍勢を率い、デリアデスから重んじられる。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.218–221",
+      "role": "ブロンゴスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-rhigbasus-38",
+      "en": "Rhigbasos",
+      "name": "リグバソス（インドス河口の指揮者・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "インドス河口と周囲の島々から来た軍勢の指揮者。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.245–249",
+      "role": "インドス河口の指揮者",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-aretus-39",
+      "en": "Aretos",
+      "name": "アレトス（ラオビエの夫・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "五人の息子と共にデリアデスの軍に参加する老人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "ラオビエの夫",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-laobie-40",
+      "en": "Laobie",
+      "name": "ラオビエ（アレトスの妻・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "アレトスとの間に生まれた五人の子は声を持たず、後にディオニュソスが声を授ける。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの妻",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-lykus-41",
+      "en": "Lycos",
+      "name": "リュコス（アレトスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-myrsus-42",
+      "en": "Myrsos",
+      "name": "ミュルソス（アレトスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-glaukus-43",
+      "en": "Glaucos",
+      "name": "グラウコス（アレトスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-periphas-44",
+      "en": "Periphas",
+      "name": "ペリパス（アレトスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-melaneus-45",
+      "en": "Melaneus",
+      "name": "メラネウス（アレトスの子・ディオニュソス譚）",
+      "type": "神話上の人物",
+      "summary": "五兄弟のうち末子として記される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.250–290",
+      "role": "アレトスの子",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-horion-46",
+      "en": "Horion",
+      "name": "ホリオン（アレイザンテイアの鳥・ディオニュソス譚）",
+      "type": "神聖な動物・神話動物",
+      "summary": "蜜を滴らせる樹木の枝で美しい声で鳴く鳥として描写される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.183–217",
+      "role": "アレイザンテイアの鳥",
+      "aliases": [],
+      "previous": []
+    },
+    {
+      "id": "gr-v48-katreus-47",
+      "en": "Catreus",
+      "name": "カトレウス（アレイザンテイアの鳥・ディオニュソス譚）",
+      "type": "神聖な動物・神話動物",
+      "summary": "雨を予告する鳴き声と明るい眼を持つ鳥として描写される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。",
+      "source": "src-gr-v48-nonnus-26-3",
+      "loc": "26.183–217",
+      "role": "アレイザンテイアの鳥",
+      "aliases": [],
+      "previous": []
+    }
+  ],
+  "review": [
+    {
+      "en": "Pyrrhichos",
+      "ja": "ピュリコス",
+      "role": "コリュバンテスの指揮者",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.22–34",
+      "candidates": [
+        "gr-v46-pirrhikus-126"
+      ],
+      "note": "同名・異綴りを保留"
+    }
+  ],
+  "audit": [
+    {
+      "en": "Celaineus",
+      "role": "パーンの一族",
+      "oldCandidates": [
+        "gr-v38-celaeneus-2-4-5"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-kelaeneus-1",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Phobos",
+      "role": "パーンの一族",
+      "oldCandidates": [
+        "gr-phobos"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-phobus-2",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Glaucos",
+      "role": "パーンの一族",
+      "oldCandidates": [
+        "gr-glaucus-lycia",
+        "gr-v39-glaucus-src-gr-v33-library-tei-3-12-5-13"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-glaukus-3",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Xanthos",
+      "role": "パーンの一族",
+      "oldCandidates": [
+        "gr-v40-xanthus-8"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-xanthus-4",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Argos",
+      "role": "パーンの一族",
+      "oldCandidates": [
+        "gr-argus-shipwright",
+        "gr-argos-contingent",
+        "gr-argos-city"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-argus-5",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Astraios",
+      "role": "シレノスの子",
+      "oldCandidates": [
+        "gr-astraeus"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-astraeus-6",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Maron",
+      "role": "シレノスの子",
+      "oldCandidates": [
+        "gr-maron"
+      ],
+      "status": "継続保留",
+      "note": "同名の酒に関する伝承との同一性は未確定。"
+    },
+    {
+      "en": "Orestes",
+      "role": "サテュロスの指揮者",
+      "oldCandidates": [
+        "gr-orestes"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-orestes-7",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Lycon",
+      "role": "サテュロスの指揮者",
+      "oldCandidates": [
+        "gr-v46-likon-119"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-lykon-8",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Phereus",
+      "role": "サテュロスの指揮者",
+      "oldCandidates": [
+        "gr-peleus",
+        "gr-v37-al-phereus"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-phereus-9",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Petraios",
+      "role": "サテュロスの指揮者",
+      "oldCandidates": [],
+      "status": "継続保留",
+      "note": "同巻の二集団に出現し同一性未確定。"
+    },
+    {
+      "en": "Lycos",
+      "role": "ヘルメスの子の従者",
+      "oldCandidates": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-lykus-10",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Eurybios",
+      "role": "ラミアのペレスの指揮者",
+      "oldCandidates": [
+        "gr-v37-genealogy-neleus-eurybius"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-eurybius-11",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Ceteus",
+      "role": "ラミアのペレスの指揮者",
+      "oldCandidates": [
+        "gr-ceteus-callisto"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-keteus-12",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Petraios",
+      "role": "ラミアのペレスの指揮者",
+      "oldCandidates": [],
+      "status": "継続保留",
+      "note": "同巻の二集団に出現し同一性未確定。"
+    },
+    {
+      "en": "Aisacos",
+      "role": "ラミアのペレスの指揮者",
+      "oldCandidates": [
+        "gr-aesacus"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-aesakus-13",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Amphithemis",
+      "role": "ラミアのペレスの指揮者",
+      "oldCandidates": [
+        "gr-v46-amfithemis-56"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-amphithemis-14",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Aigle",
+      "role": "養育者・バッサリス",
+      "oldCandidates": [
+        "gr-aegle-hesperid"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-aegle-15",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Calyce",
+      "role": "養育者・バッサリス",
+      "oldCandidates": [
+        "gr-calyce-aeolus"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-kalyke-16",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Rhode",
+      "role": "養育者・バッサリス",
+      "oldCandidates": [
+        "gr-v37-daughter-rhode-16"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-rhode-17",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Harpe",
+      "role": "養育者・バッサリス",
+      "oldCandidates": [
+        "gr-v36-harpe"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-harpe-18",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Euryalos",
+      "role": "キュクロプス",
+      "oldCandidates": [
+        "gr-euryalus-mecisteus",
+        "gr-v39-euryalus-src-gr-v39-parthenius--3--56"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-euryalus-19",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    },
+    {
+      "en": "Elatreus",
+      "role": "キュクロプス",
+      "oldCandidates": [
+        "gr-v45-elatreus-123"
+      ],
+      "status": "資料別項目として登録",
+      "target": "gr-v48-elatreus-20",
+      "note": "掲載本文の名簿と役割を確認。同名既存項目と統合しない。"
+    }
+  ],
+  "recheck": [
+    {
+      "id": "gr-v47-argennus-1",
+      "en": "Argennos",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-aegikorus-2",
+      "en": "Aigicoros",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-eugeneius-3",
+      "en": "Eugeneios",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-daphnoineus-4",
+      "en": "Daphnoineus",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Daphoineus（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Daphoineus"
+    },
+    {
+      "id": "gr-v47-omester-5",
+      "en": "Omester",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-philamnus-6",
+      "en": "Philamnos",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.67–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Philaranos（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Philaranos"
+    },
+    {
+      "id": "gr-v47-agreus-7",
+      "en": "Agreus",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.88–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-nomius-8",
+      "en": "Nomios",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.88–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-sose-9",
+      "en": "Sose",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.88–96",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-leneus-10",
+      "en": "Leneus",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.97–104",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-poemenius-11",
+      "en": "Poemenios",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Poimenios（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Poimenios"
+    },
+    {
+      "id": "gr-v47-thiasus-12",
+      "en": "Thiasos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-hypsikerus-13",
+      "en": "Hypsiceros",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-phlegraeus-14",
+      "en": "Phlegraios",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-napaeus-15",
+      "en": "Napaios",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-gemon-16",
+      "en": "Gemon",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-lamis-17",
+      "en": "Lamis",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-lenobius-18",
+      "en": "Lenobios",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-skirtus-19",
+      "en": "Scirtos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-oistus-20",
+      "en": "Oistos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.105–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Oistros（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Oistros"
+    },
+    {
+      "id": "gr-v47-pherespondus-21",
+      "en": "Pherespondos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.111–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-pronomus-22",
+      "en": "Pronomos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.111–119",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-spargeus-23",
+      "en": "Spargeus",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-gleneus-24",
+      "en": "Gleneus",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-rhiphonus-25",
+      "en": "Rhiphonos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-orthaon-26",
+      "en": "Orthaon",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-phaunus-27",
+      "en": "Phaunos",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-nomeion-28",
+      "en": "Nomeion",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Nomelon（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Nomelon"
+    },
+    {
+      "id": "gr-v47-phanes-29",
+      "en": "Phanes",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.187–192",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-kallikhore-30",
+      "en": "Callichore",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-eupetale-31",
+      "en": "Eupetale",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-ione-32",
+      "en": "Ione",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-bryusa-33",
+      "en": "Bryusa",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-seilene-34",
+      "en": "Seilene",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Scilene（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Scilene"
+    },
+    {
+      "id": "gr-v47-okynoe-35",
+      "en": "Ocynoë",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-ereutho-36",
+      "en": "Ereutho",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-akrete-37",
+      "en": "Acrete",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-methe-38",
+      "en": "Methe",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-oinanthe-39",
+      "en": "Oinanthe",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-lykaste-40",
+      "en": "Lycaste",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-stesikhore-41",
+      "en": "Stesichore",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-prothoe-42",
+      "en": "Prothoë",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-trygie-43",
+      "en": "Trygië",
+      "source": "src-gr-v48-nonnus-14-2",
+      "loc": "14.219–227",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "英訳表記 Trygi（OCR差を含む）。旧表記・IDを維持。",
+      "alt": "Trygi"
+    },
+    {
+      "id": "gr-v47-trakhius-44",
+      "en": "Trachios",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.56–66",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-halimedes-45",
+      "en": "Halimedes",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.56–66",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-skelmis-46",
+      "en": "Scelmis",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.36–48",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    },
+    {
+      "id": "gr-v47-damnameneus-47",
+      "en": "Damnameneus",
+      "source": "src-gr-v48-nonnus-14-1",
+      "loc": "14.36–48",
+      "status": "選定区分・名簿所在を再確認",
+      "note": "本文区分の名簿と照合。全文・全主張の校合ではない。",
+      "alt": null
+    }
+  ],
+  "families": [
+    [
+      "gr-pan",
+      "gr-v48-kelaeneus-1",
+      "src-gr-v48-nonnus-14-1",
+      "14.67–96"
+    ],
+    [
+      "gr-pan",
+      "gr-v48-phobus-2",
+      "src-gr-v48-nonnus-14-1",
+      "14.67–96"
+    ],
+    [
+      "gr-pan",
+      "gr-v48-glaukus-3",
+      "src-gr-v48-nonnus-14-1",
+      "14.67–96"
+    ],
+    [
+      "gr-pan",
+      "gr-v48-xanthus-4",
+      "src-gr-v48-nonnus-14-1",
+      "14.67–96"
+    ],
+    [
+      "gr-pan",
+      "gr-v48-argus-5",
+      "src-gr-v48-nonnus-14-1",
+      "14.67–96"
+    ],
+    [
+      "gr-hermes",
+      "gr-v48-lykus-10",
+      "src-gr-v48-nonnus-14-2",
+      "14.111–119"
+    ],
+    [
+      "gr-v48-penelope-21",
+      "gr-v47-nomius-8",
+      "src-gr-v48-nonnus-14-1",
+      "14.88–94"
+    ],
+    [
+      "gr-v48-iphthime-24",
+      "gr-v47-pherespondus-21",
+      "src-gr-v48-nonnus-14-2",
+      "14.111–119"
+    ],
+    [
+      "gr-v48-iphthime-24",
+      "gr-v47-pronomus-22",
+      "src-gr-v48-nonnus-14-2",
+      "14.111–119"
+    ],
+    [
+      "gr-v48-iphthime-24",
+      "gr-v48-lykus-10",
+      "src-gr-v48-nonnus-14-2",
+      "14.111–119"
+    ],
+    [
+      "gr-v48-tarbelus-33",
+      "gr-v48-thyamis-31",
+      "src-gr-v48-nonnus-26-2",
+      "26.180–182"
+    ],
+    [
+      "gr-v48-tarbelus-33",
+      "gr-v48-holkasus-32",
+      "src-gr-v48-nonnus-26-2",
+      "26.180–182"
+    ],
+    [
+      "gr-v48-hippalmus-29",
+      "gr-v48-pyloites-34",
+      "src-gr-v48-nonnus-26-3",
+      "26.215–217"
+    ],
+    [
+      "gr-v48-hippalmus-29",
+      "gr-v48-billaeus-35",
+      "src-gr-v48-nonnus-26-3",
+      "26.215–217"
+    ],
+    [
+      "gr-v48-aretus-39",
+      "gr-v48-lykus-41",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-laobie-40",
+      "gr-v48-lykus-41",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-aretus-39",
+      "gr-v48-myrsus-42",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-laobie-40",
+      "gr-v48-myrsus-42",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-aretus-39",
+      "gr-v48-glaukus-43",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-laobie-40",
+      "gr-v48-glaukus-43",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-aretus-39",
+      "gr-v48-periphas-44",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-laobie-40",
+      "gr-v48-periphas-44",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-aretus-39",
+      "gr-v48-melaneus-45",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ],
+    [
+      "gr-v48-laobie-40",
+      "gr-v48-melaneus-45",
+      "src-gr-v48-nonnus-26-3",
+      "26.250–290"
+    ]
+  ],
+  "edges": [
+    {
+      "from": "gr-v48-kelaeneus-1",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-phobus-2",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-glaukus-3",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-xanthus-4",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-argus-5",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-astraeus-6",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-orestes-7",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-lykon-8",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-phereus-9",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-lykus-10",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-eurybius-11",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-keteus-12",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-aesakus-13",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-amphithemis-14",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-aegle-15",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-kalyke-16",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-rhode-17",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-harpe-18",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-euryalus-19",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-elatreus-20",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-penelope-21",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-phorbas-22",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-lykus-23",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-iphthime-24",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-idaeus-25",
+      "to": "gr-v28-nonnus-14"
+    },
+    {
+      "from": "gr-v48-eerie-26",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-ginglon-27",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-thyraeeus-28",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-hippalmus-29",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-habrathous-30",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-thyamis-31",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-holkasus-32",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-tarbelus-33",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-pyloites-34",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-billaeus-35",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-kyllarus-36",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-astraeis-37",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-rhigbasus-38",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-aretus-39",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-laobie-40",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-lykus-41",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-myrsus-42",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-glaukus-43",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-periphas-44",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-melaneus-45",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-horion-46",
+      "to": "gr-v28-nonnus-26"
+    },
+    {
+      "from": "gr-v48-katreus-47",
+      "to": "gr-v28-nonnus-26"
+    }
+  ],
+  "notes": [
+    "前版の全23保留候補を区分別に再判定。",
+    "同名でも資料内の役割が異なる場合は資料別記述として登録し、同一性は断定しない。",
+    "旧レコードの本文・ID・参照は保持し、再確認範囲は精査管理室に別掲。",
+    "全48巻・他作品・全300項目・原語校合は未完。"
+  ],
+  "verification": {
+    "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 725,
+    "passed": 725,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4383,
+    "index": 674,
+    "nonIndex": 3709,
+    "sourceCount": 225,
+    "parentCount": 1709,
+    "edgeCount": 7993
+  }
+}
