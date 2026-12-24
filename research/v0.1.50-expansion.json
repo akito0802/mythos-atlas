@@ -2883,6 +2883,738 @@
   ],
   "verification": {
     "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 750,
+    "passed": 750,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4589,
+    "index": 674,
+    "nonIndex": 3915,
+    "sourceCount": 227,
+    "parentCount": 1732,
+    "edgeCount": 8016
+  },
+  "supplemental": {
+    "version": "0.1.50",
+    "kind": "追加調査",
+    "source": "src-gr-v27-pausanias-tei",
+    "rows": [
+      {
+        "id": "gr-v50b-sanctuaryofartemishymniaatorchomenus-1",
+        "en": "Sanctuary of Artemis Hymnia at Orchomenus",
+        "name": "アルテミス・ヒュムニアの聖域（オルコメノス）",
+        "type": "聖域・神殿",
+        "summary": "オルコメノス領内の山腹にあり、マンティネイア人も共有したとされる聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.1",
+        "token": "sanctuary of Artemis Hymnia"
+      },
+      {
+        "id": "gr-v50b-priesthoodofartemishymnia-2",
+        "en": "Priesthood of Artemis Hymnia",
+        "name": "アルテミス・ヒュムニアの祭司職",
+        "type": "祭司・祭祀奉仕者",
+        "summary": "男女の祭司が生涯にわたり独自の清浄規則を守ったという記述。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.1",
+        "token": "a priestess also and a priest"
+      },
+      {
+        "id": "gr-v50b-festivalofartemishymnia-3",
+        "en": "Festival of Artemis Hymnia",
+        "name": "アルテミス・ヒュムニアの年祭",
+        "type": "祭礼・祭祀",
+        "summary": "オルコメノスの聖域に関して記録された毎年の祭礼。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.1",
+        "token": "annual festival in honor of Artemis Hymnia"
+      },
+      {
+        "id": "gr-v50b-poseidonsanctuaryatorchomenus-4",
+        "en": "Poseidon sanctuary at Orchomenus",
+        "name": "オルコメノスのポセイドン聖域",
+        "type": "聖域・神殿",
+        "summary": "都市内にあった聖域。神像は石造と記述される。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.2",
+        "token": "sanctuaries of Poseidon and of Aphrodite"
+      },
+      {
+        "id": "gr-v50b-aphroditesanctuaryatorchomenus-5",
+        "en": "Aphrodite sanctuary at Orchomenus",
+        "name": "オルコメノスのアフロディテ聖域",
+        "type": "聖域・神殿",
+        "summary": "ポセイドンの聖域とともに紹介される。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.2",
+        "token": "sanctuaries of Poseidon and of Aphrodite"
+      },
+      {
+        "id": "gr-v50b-artemisladyofthecedar-6",
+        "en": "Artemis Lady of the Cedar",
+        "name": "アルテミス・杉の女主人",
+        "type": "神々の地方称号",
+        "summary": "大きな杉の木に据えられた木像に由来する称号。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.13.2",
+        "token": "Lady of the Cedar"
+      },
+      {
+        "id": "gr-v50b-athenatritoniatempleatpheneus-7",
+        "en": "Athena Tritonia temple at Pheneus",
+        "name": "ペネオスのアテナ・トリトニア神殿",
+        "type": "聖域・神殿",
+        "summary": "アクロポリスにあり、著者は廃墟を確認したと述べる。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.4",
+        "token": "temple of Athena surnamed Tritonia"
+      },
+      {
+        "id": "gr-v50b-horseposeidonbronzeatpheneus-8",
+        "en": "Horse Poseidon bronze at Pheneus",
+        "name": "ペネオスの騎馬ポセイドン青銅像",
+        "type": "神像・奉納品",
+        "summary": "オデュッセウス奉納とする地方伝承があるが、8.14.7で著者自身が年代上の疑義を示す。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.5",
+        "token": "bronze Poseidon, surnamed Horse"
+      },
+      {
+        "id": "gr-v50b-artemishorsefindersanctuary-9",
+        "en": "Artemis Horse-finder sanctuary",
+        "name": "馬を見つけるアルテミスの聖域（ペネオス）",
+        "type": "聖域・神殿",
+        "summary": "オデュッセウスが失った牝馬を見つけた場所に設けたという伝承。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.5",
+        "token": "calling the goddess Horse-finder"
+      },
+      {
+        "id": "gr-v50b-herosacrificetoiphiclesatpheneus-10",
+        "en": "Hero sacrifice to Iphicles at Pheneus",
+        "name": "ペネオスのイピクレス英雄祭祀",
+        "type": "祭礼・祭祀",
+        "summary": "イピクレスに英雄として犠牲を捧げたという地方祭祀記録。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.10",
+        "token": "sacrifice to Iphicles as to a hero"
+      },
+      {
+        "id": "gr-v50b-hermaeaatpheneus-11",
+        "en": "Hermaea at Pheneus",
+        "name": "ペネオスのヘルマイア競技祭",
+        "type": "祭典・宗教儀礼",
+        "summary": "ヘルメスを讃える競技祭。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.10",
+        "token": "games called Hermaea"
+      },
+      {
+        "id": "gr-v50b-hermestempleatpheneus-12",
+        "en": "Hermes temple at Pheneus",
+        "name": "ペネオスのヘルメス神殿",
+        "type": "聖域・神殿",
+        "summary": "エウケイル作とされる石像を備えた神殿。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.10",
+        "token": "temple of Hermes"
+      },
+      {
+        "id": "gr-v50b-myrtilusgraveatpheneus-13",
+        "en": "Myrtilus grave at Pheneus",
+        "name": "ペネオスのミュルティロスの墓",
+        "type": "聖地・祭祀施設",
+        "summary": "ヘルメス神殿の背後にあったと記される墓。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.14.10",
+        "token": "grave of Myrtilus"
+      },
+      {
+        "id": "gr-v50b-demetereleusiniansanctuaryatpheneus-14",
+        "en": "Demeter Eleusinian sanctuary at Pheneus",
+        "name": "ペネオスのデメテル・エレウシニア聖域",
+        "type": "聖域・神殿",
+        "summary": "地元ではエレウシスと同じ儀礼を行うとされた。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.1",
+        "token": "sanctuary of Demeter, surnamed Eleusinian"
+      },
+      {
+        "id": "gr-v50b-nausgrandsonofeumolpus-15",
+        "en": "Naus grandson of Eumolpus",
+        "name": "ナウス（エウモルポスの孫）",
+        "type": "地方伝承上の人物",
+        "summary": "デルポイの神託に従いペネオスに来たとされる。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.1",
+        "token": "Naus, they assert"
+      },
+      {
+        "id": "gr-v50b-maskofdemetercidaria-16",
+        "en": "Mask of Demeter Cidaria",
+        "name": "デメテル・キダリアの仮面（ペネオス）",
+        "type": "祭祀・奉納品",
+        "summary": "大祭で祭司が着用したと記述される仮面。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.3",
+        "token": "mask inside of Demeter Cidaria"
+      },
+      {
+        "id": "gr-v50b-trisaules-17",
+        "en": "Trisaules",
+        "name": "トリサウレス（ペネオス）",
+        "type": "地方伝承上の人物",
+        "summary": "ダミタレスとともにデメテルを歓待し神殿と儀礼を設けたという。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.4",
+        "token": "Trisaules and Damithales"
+      },
+      {
+        "id": "gr-v50b-damithales-18",
+        "en": "Damithales",
+        "name": "ダミタレス（ペネオス）",
+        "type": "地方伝承上の人物",
+        "summary": "トリサウレスとともにデメテルを迎えたとされる。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.4",
+        "token": "Trisaules and Damithales"
+      },
+      {
+        "id": "gr-v50b-demeterthesmiatempleatcyllene-19",
+        "en": "Demeter Thesmia temple at Cyllene",
+        "name": "キュレネ山麓のデメテル・テスミア神殿",
+        "type": "聖域・神殿",
+        "summary": "デメテルを迎えた二人の建立と伝えられる神殿。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.4",
+        "token": "temple of Demeter Thesmia"
+      },
+      {
+        "id": "gr-v50b-pythianapollotemplenearpheneus-20",
+        "en": "Pythian Apollo temple near Pheneus",
+        "name": "ペネオス近郊のピュティオス・アポロン神殿",
+        "type": "聖域・神殿",
+        "summary": "著者の時代には白大理石の大祭壇などの廃墟が残り、祭祀も続いていたという。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.5",
+        "token": "temple of Pythian Apollo"
+      },
+      {
+        "id": "gr-v50b-artemispyroniasanctuaryatcrathis-21",
+        "en": "Artemis Pyronia sanctuary at Crathis",
+        "name": "クラティス山のアルテミス・ピュロニア聖域",
+        "type": "聖域・神殿",
+        "summary": "アルゴス人がレルナの儀礼のため火を持ち帰ったと伝わる聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.15.9",
+        "token": "sanctuary of Artemis Pyronia"
+      },
+      {
+        "id": "gr-v50b-cyllenianhermestemple-22",
+        "en": "Cyllenian Hermes temple",
+        "name": "キュレネ山頂のヘルメス神殿",
+        "type": "聖域・神殿",
+        "summary": "アルカディアの高山山頂にあった荒廃した神殿。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.17.1",
+        "token": "temple of Cyllenian Hermes"
+      },
+      {
+        "id": "gr-v50b-juniperimageofcyllenianhermes-23",
+        "en": "Juniper image of Cyllenian Hermes",
+        "name": "キュレネのヘルメス木像",
+        "type": "神像・奉納品",
+        "summary": "ビャクシン材の木像であり著者は高さを約8フィートと推定。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.17.2",
+        "token": "juniper wood"
+      },
+      {
+        "id": "gr-v50b-artemishemerasiasanctuaryatlusi-24",
+        "en": "Artemis Hemerasia sanctuary at Lusi",
+        "name": "ルシのアルテミス・ヘメラシア聖域",
+        "type": "聖域・神殿",
+        "summary": "プロイトスの娘たちの狂気が癒やされたという地方伝承と結び付く。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.18.8",
+        "token": "sanctuary of Artemis"
+      },
+      {
+        "id": "gr-v50b-dionysussanctuaryatcynaetha-25",
+        "en": "Dionysus sanctuary at Cynaetha",
+        "name": "キュナイタのディオニュソス聖域",
+        "type": "聖域・神殿",
+        "summary": "冬祭で牛を運び入れる祭祀が記録される聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.19.2",
+        "token": "sanctuary of Dionysus"
+      },
+      {
+        "id": "gr-v50b-winterfeastofdionysusatcynaetha-26",
+        "en": "Winter feast of Dionysus at Cynaetha",
+        "name": "キュナイタのディオニュソス冬祭",
+        "type": "祭礼・祭祀",
+        "summary": "神の示す牛を聖域に運ぶ犠牲祭の記述。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.19.2",
+        "token": "feast in the winter"
+      },
+      {
+        "id": "gr-v50b-greatgodsdioscurisanctuaryatcleitor-27",
+        "en": "Great Gods Dioscuri sanctuary at Cleitor",
+        "name": "クレイトルの大いなる神々の聖域",
+        "type": "聖域・神殿",
+        "summary": "ディオスクロイを大いなる神々と呼んで祀り、青銅像を備えた聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.21.4",
+        "token": "sanctuary of the Dioscuri"
+      },
+      {
+        "id": "gr-v50b-athenacoriatempleatcleitor-28",
+        "en": "Athena Coria temple at Cleitor",
+        "name": "クレイトル山頂のアテナ・コリア神殿",
+        "type": "聖域・神殿",
+        "summary": "都市から約30スタディオン離れた山頂にあった神殿。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.21.4",
+        "token": "temple of Athena Coria"
+      },
+      {
+        "id": "gr-v50b-stymphalianartemissanctuary-29",
+        "en": "Stymphalian Artemis sanctuary",
+        "name": "ステュムパロスのアルテミス聖域",
+        "type": "聖域・神殿",
+        "summary": "多くが金箔で覆われた木像を備えた古い聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.22.7",
+        "token": "sanctuary of Stymphalian Artemis"
+      },
+      {
+        "id": "gr-v50b-birdleggedmaidensatstymphalus-30",
+        "en": "Bird-legged maidens at Stymphalus",
+        "name": "ステュムパロスの鳥脚の乙女像",
+        "type": "神像・奉納品",
+        "summary": "神殿裏に立つ鳥の脚を持つ白大理石の乙女像。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.22.7",
+        "token": "maidens of white marble"
+      },
+      {
+        "id": "gr-v50b-festivalofstymphalianartemis-31",
+        "en": "Festival of Stymphalian Artemis",
+        "name": "ステュムパロスのアルテミス祭",
+        "type": "祭礼・祭祀",
+        "summary": "儀礼の不履行と平野の洪水を結び付ける地方伝承が記録される。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.22.8",
+        "token": "festival of Stymphalian Artemis"
+      },
+      {
+        "id": "gr-v50b-sciereiaatalea-32",
+        "en": "Sciereia at Alea",
+        "name": "アレアのスキエレイア祭",
+        "type": "祭礼・祭祀",
+        "summary": "ディオニュソスのため隔年で行ったという祭礼。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.23.1",
+        "token": "festival called Sciereia"
+      },
+      {
+        "id": "gr-v50b-ephesianartemissanctuaryatalea-33",
+        "en": "Ephesian Artemis sanctuary at Alea",
+        "name": "アレアのエフェソス・アルテミス聖域",
+        "type": "聖域・神殿",
+        "summary": "アテナ・アレアの聖域と並び記録される。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.23.1",
+        "token": "Ephesian Artemis and Athena Alea"
+      },
+      {
+        "id": "gr-v50b-artemiscnacalesiasanctuary-34",
+        "en": "Artemis Cnacalesia sanctuary",
+        "name": "カピュアイのアルテミス・クナカレシア聖域",
+        "type": "聖域・神殿",
+        "summary": "カピュアイの女神の聖域。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.23.3",
+        "token": "surnamed Cnacalesia"
+      },
+      {
+        "id": "gr-v50b-artemiscondyleatistemple-35",
+        "en": "Artemis Condyleatis temple",
+        "name": "コンデュレアのアルテミス神殿",
+        "type": "聖域・神殿",
+        "summary": "聖林を伴い、地方伝承では神名の変更と関連する。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.23.6",
+        "token": "temple of Artemis called of old Condyleatis"
+      },
+      {
+        "id": "gr-v50b-heroritesforthechildrenofcondyleae-36",
+        "en": "Hero rites for the children of Condyleae",
+        "name": "コンデュレアの子供たちの英雄祭祀",
+        "type": "祭礼・祭祀",
+        "summary": "不当に命を奪われた子供たちに毎年英雄として祭祀を行うよう神託が命じたという伝承。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.23.7",
+        "token": "sacrifice to them every year"
+      },
+      {
+        "id": "gr-v50b-aphroditeerycinesanctuaryatpsophis-37",
+        "en": "Aphrodite Erycine sanctuary at Psophis",
+        "name": "プソピスのアフロディテ・エリュキネ聖域",
+        "type": "聖域・神殿",
+        "summary": "著者の時代には廃墟で、プソピスの息子たちが設けたと伝わる。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.24.6",
+        "token": "sanctuary of Aphrodite surnamed Erycine"
+      },
+      {
+        "id": "gr-v50b-erymanthusrivergodtempleandimage-38",
+        "en": "Erymanthus river god temple and image",
+        "name": "エリュマントス河神の神殿と神像",
+        "type": "聖域・神殿",
+        "summary": "プソピスの河畔に記録された河神の神殿と像。 パウサニアスの記述による。日本語表記は暫定。",
+        "source": "src-gr-v27-pausanias-tei",
+        "loc": "8.24.12",
+        "token": "temple and image of Erymanthus"
+      }
+    ],
+    "review": [],
+    "edges": [
+      {
+        "from": "gr-v50b-sanctuaryofartemishymniaatorchomenus-1",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-sanctuaryofartemishymniaatorchomenus-1",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-priesthoodofartemishymnia-2",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-priesthoodofartemishymnia-2",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-festivalofartemishymnia-3",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-festivalofartemishymnia-3",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-poseidonsanctuaryatorchomenus-4",
+        "to": "gr-poseidon"
+      },
+      {
+        "from": "gr-v50b-poseidonsanctuaryatorchomenus-4",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-aphroditesanctuaryatorchomenus-5",
+        "to": "gr-aphrodite"
+      },
+      {
+        "from": "gr-v50b-aphroditesanctuaryatorchomenus-5",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-artemisladyofthecedar-6",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemisladyofthecedar-6",
+        "to": "gr-v29-paus-8-13"
+      },
+      {
+        "from": "gr-v50b-athenatritoniatempleatpheneus-7",
+        "to": "gr-athena"
+      },
+      {
+        "from": "gr-v50b-athenatritoniatempleatpheneus-7",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-horseposeidonbronzeatpheneus-8",
+        "to": "gr-poseidon"
+      },
+      {
+        "from": "gr-v50b-horseposeidonbronzeatpheneus-8",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-artemishorsefindersanctuary-9",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemishorsefindersanctuary-9",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-herosacrificetoiphiclesatpheneus-10",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-hermaeaatpheneus-11",
+        "to": "gr-hermes"
+      },
+      {
+        "from": "gr-v50b-hermaeaatpheneus-11",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-hermestempleatpheneus-12",
+        "to": "gr-hermes"
+      },
+      {
+        "from": "gr-v50b-hermestempleatpheneus-12",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-myrtilusgraveatpheneus-13",
+        "to": "gr-v29-paus-8-14"
+      },
+      {
+        "from": "gr-v50b-demetereleusiniansanctuaryatpheneus-14",
+        "to": "gr-demeter"
+      },
+      {
+        "from": "gr-v50b-demetereleusiniansanctuaryatpheneus-14",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-nausgrandsonofeumolpus-15",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-maskofdemetercidaria-16",
+        "to": "gr-demeter"
+      },
+      {
+        "from": "gr-v50b-maskofdemetercidaria-16",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-trisaules-17",
+        "to": "gr-demeter"
+      },
+      {
+        "from": "gr-v50b-trisaules-17",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-damithales-18",
+        "to": "gr-demeter"
+      },
+      {
+        "from": "gr-v50b-damithales-18",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-demeterthesmiatempleatcyllene-19",
+        "to": "gr-demeter"
+      },
+      {
+        "from": "gr-v50b-demeterthesmiatempleatcyllene-19",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-pythianapollotemplenearpheneus-20",
+        "to": "gr-apollo"
+      },
+      {
+        "from": "gr-v50b-pythianapollotemplenearpheneus-20",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-artemispyroniasanctuaryatcrathis-21",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemispyroniasanctuaryatcrathis-21",
+        "to": "gr-v29-paus-8-15"
+      },
+      {
+        "from": "gr-v50b-cyllenianhermestemple-22",
+        "to": "gr-hermes"
+      },
+      {
+        "from": "gr-v50b-cyllenianhermestemple-22",
+        "to": "gr-v29-paus-8-17"
+      },
+      {
+        "from": "gr-v50b-juniperimageofcyllenianhermes-23",
+        "to": "gr-hermes"
+      },
+      {
+        "from": "gr-v50b-juniperimageofcyllenianhermes-23",
+        "to": "gr-v29-paus-8-17"
+      },
+      {
+        "from": "gr-v50b-artemishemerasiasanctuaryatlusi-24",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemishemerasiasanctuaryatlusi-24",
+        "to": "gr-v29-paus-8-18"
+      },
+      {
+        "from": "gr-v50b-dionysussanctuaryatcynaetha-25",
+        "to": "gr-dionysus"
+      },
+      {
+        "from": "gr-v50b-dionysussanctuaryatcynaetha-25",
+        "to": "gr-v29-paus-8-19"
+      },
+      {
+        "from": "gr-v50b-winterfeastofdionysusatcynaetha-26",
+        "to": "gr-dionysus"
+      },
+      {
+        "from": "gr-v50b-winterfeastofdionysusatcynaetha-26",
+        "to": "gr-v29-paus-8-19"
+      },
+      {
+        "from": "gr-v50b-greatgodsdioscurisanctuaryatcleitor-27",
+        "to": "gr-v29-paus-8-21"
+      },
+      {
+        "from": "gr-v50b-athenacoriatempleatcleitor-28",
+        "to": "gr-athena"
+      },
+      {
+        "from": "gr-v50b-athenacoriatempleatcleitor-28",
+        "to": "gr-v29-paus-8-21"
+      },
+      {
+        "from": "gr-v50b-stymphalianartemissanctuary-29",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-stymphalianartemissanctuary-29",
+        "to": "gr-v29-paus-8-22"
+      },
+      {
+        "from": "gr-v50b-birdleggedmaidensatstymphalus-30",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-birdleggedmaidensatstymphalus-30",
+        "to": "gr-v29-paus-8-22"
+      },
+      {
+        "from": "gr-v50b-festivalofstymphalianartemis-31",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-festivalofstymphalianartemis-31",
+        "to": "gr-v29-paus-8-22"
+      },
+      {
+        "from": "gr-v50b-sciereiaatalea-32",
+        "to": "gr-dionysus"
+      },
+      {
+        "from": "gr-v50b-sciereiaatalea-32",
+        "to": "gr-v29-paus-8-23"
+      },
+      {
+        "from": "gr-v50b-ephesianartemissanctuaryatalea-33",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-ephesianartemissanctuaryatalea-33",
+        "to": "gr-v29-paus-8-23"
+      },
+      {
+        "from": "gr-v50b-artemiscnacalesiasanctuary-34",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemiscnacalesiasanctuary-34",
+        "to": "gr-v29-paus-8-23"
+      },
+      {
+        "from": "gr-v50b-artemiscondyleatistemple-35",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-artemiscondyleatistemple-35",
+        "to": "gr-v29-paus-8-23"
+      },
+      {
+        "from": "gr-v50b-heroritesforthechildrenofcondyleae-36",
+        "to": "gr-artemis"
+      },
+      {
+        "from": "gr-v50b-heroritesforthechildrenofcondyleae-36",
+        "to": "gr-v29-paus-8-23"
+      },
+      {
+        "from": "gr-v50b-aphroditeerycinesanctuaryatpsophis-37",
+        "to": "gr-aphrodite"
+      },
+      {
+        "from": "gr-v50b-aphroditeerycinesanctuaryatpsophis-37",
+        "to": "gr-v29-paus-8-24"
+      },
+      {
+        "from": "gr-v50b-erymanthusrivergodtempleandimage-38",
+        "to": "gr-v29-paus-8-24"
+      }
+    ],
+    "coverage": {
+      "work": "パウサニアス『ギリシア案内記』第8巻 Jones/Ormerod英訳TEI",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+      "selectedSections": [
+        "8.13.1",
+        "8.13.2",
+        "8.14.4",
+        "8.14.5",
+        "8.14.10",
+        "8.15.1",
+        "8.15.3",
+        "8.15.4",
+        "8.15.5",
+        "8.15.9",
+        "8.17.1",
+        "8.17.2",
+        "8.18.8",
+        "8.19.2",
+        "8.21.4",
+        "8.22.7",
+        "8.22.8",
+        "8.23.1",
+        "8.23.3",
+        "8.23.6",
+        "8.23.7",
+        "8.24.6",
+        "8.24.12"
+      ]
+    },
+    "note": "選定節の英訳文字列照合と文脈要約。原語校合・全章精読未実施。既存の原典索引・既存の112件を維持。8.14.6碑文候補は索引扱いを避けるため追加対象外。",
+    "verification": {
+      "method": "V8 + DOM/Node API互換スタブ",
+      "assertions": 750,
+      "passed": 750,
+      "oldRecordsPreserved": true,
+      "oldSourcesPreserved": true,
+      "oldParentsPreserved": true,
+      "total": 4589,
+      "index": 674,
+      "nonIndex": 3915,
+      "sourceCount": 227,
+      "parentCount": 1732,
+      "edgeCount": 8016
+    }
+  },
+  "initialVerification": {
+    "method": "V8 + DOM/Node API互換スタブ",
     "assertions": 746,
     "passed": 746,
     "oldRecordsPreserved": true,

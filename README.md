@@ -439,3 +439,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - ディオドロス『歴史叢書』第3・4・5巻の選定91節で語形照合。Perseus Digital Library, Tufts University CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0060/tlg001/tlg0060.tlg001.perseus-grc5.xml 。Oldfather英訳参照先を追加、全巻精読・版間校合なし。
 - 前版20候補のうち15件を資料別登録、5件保留。新規保留3件、前々版4候補継続保留。既存データ維持。既存人物の異説系譜4件は通常系譜から分離。
 - V8/DOM・Node APIスタブ回帰検査746件合格。実Node.js・実ブラウザ・Pages公開検証未実施。全340項目、他作品、全原典調査は未完。
+
+
+### v0.1.50 追加調査 — アルカディア祭祀
+- 既反映112件に追加38件、v0.1.49から合計150件増、総4589件。原典索引674件を維持。4,800件まで211件。
+- パウサニアス『ギリシア案内記』第8巻の選定23節をJones/Ormerod英訳TEIで確認。https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml 。既存原典IDを利用。原語校合なし。同名・未一致保留0件。碑文1候補は索引扱いを避けるため対象外。
+- 既存4,551件、資料・系譜保持、V8/DOM・Node APIスタブ回帰検査750件合格。実ブラウザ・実Node・Pages公開確認未実施。
