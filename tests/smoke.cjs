@@ -1022,3 +1022,24 @@ run("v57Click({dataset:{v57Tab:'pending'}})");assert.match(els.get('app').innerH
 run("v57Click({dataset:{v57Tab:'relations'}});v57State.filter='parent';render()");assert.match(els.get('app').innerHTML,/1761件・群/);
 run("v57Click({dataset:{v57Tab:'history'}})");assert.match(els.get('app').innerHTML,/原典再照合は下記のみ/);
 run("go('quality')");assert.match(els.get('app').innerHTML,/v0.1.57 総合精査/);
+
+
+assert.equal(run('v58Stats.invalid'),0);
+assert.equal(run('v58Stats.primary'),43);
+assert.equal(run('v58Stats.context'),194);
+assert.equal(run('v58Stats.legacy'),12);
+assert.equal(run('v58Stats.latin'),1);
+assert.equal(run('v58Stats.entries'),249);
+assert.equal(run('v58Stats.records+v58Stats.pending'),5015);
+assert.equal(run("v58Fold('ΖΕΎΣ')"),'ζευσ');
+assert.equal(run("v58Fold('ガイア')"),'ガイア');
+assert.equal(run("v58Search('gr-zeus','ζευς')"),true);
+assert.equal(run("v58Search('gr-zeus','zeys')"),true);
+assert.equal(run("v58ByRecord.get('gr-poseidon').some(x=>x.form==='Ἐννοσίγαιον'&&!x.lemma)"),true);
+assert.equal(run("v58Rows.filter(x=>x.level==='context').every(x=>!x.lemma)"),true);
+run("go('language58')");assert.match(els.get('app').innerHTML,/原語・原典索引 v0.1.58/);
+run("v58State.query='ζευς';render()");assert.match(els.get('app').innerHTML,/ゼウス/);
+run("v58State.query='';v58State.filter='latin';render()");assert.match(els.get('app').innerHTML,/Metamorphoses/);
+run("v58State.filter='primary';v58State.work='theog133';render()");assert.match(els.get('app').innerHTML,/13件/);
+run("showRecord('gr-zeus')");assert.match(els.get('app').innerHTML,/Ζεύς/);
+run("go('catalog');state.query='ζευς';results()");assert.match(els.get('results').innerHTML,/ゼウス/);
