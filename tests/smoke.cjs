@@ -1043,3 +1043,22 @@ run("v58State.query='';v58State.filter='latin';render()");assert.match(els.get('
 run("v58State.filter='primary';v58State.work='theog133';render()");assert.match(els.get('app').innerHTML,/13件/);
 run("showRecord('gr-zeus')");assert.match(els.get('app').innerHTML,/Ζεύς/);
 run("go('catalog');state.query='ζευς';results()");assert.match(els.get('results').innerHTML,/ゼウス/);
+
+
+assert.equal(run('v59Stats.invalid'),0);
+assert.equal(run('v59Stats.profiles'),51);
+assert.equal(run('v59Stats.notes'),54);
+assert.equal(run('v59Stats.reviewed'),44);
+assert.equal(run('v59Stats.works'),4);
+assert.equal(run('v58Stats.entries'),249);
+assert.equal(run("v59Groups.slice(0,4).flatMap(g=>g.ids).length"),40);
+assert.equal(run("v59Groups.slice(0,4).flatMap(g=>g.ids).every(id=>v59ById.has(id))"),true);
+assert.equal(run("v59ById.get('gr-v27-person-meleager').length"),2);
+assert.equal(run("v59EdgesById.get('gr-zeus').every(e=>e.a==='gr-zeus'||e.b==='gr-zeus')"),true);
+run("go('profile59')");assert.match(els.get('app').innerHTML,/原典別プロフィール研究室 v0.1.59/);
+run("v59State.group='0';render()");assert.match(els.get('app').innerHTML,/10件/);
+run("v59State.group='all';v59State.query='ζευς';render()");assert.match(els.get('app').innerHTML,/ゼウス/);
+run("v59State.query='';v59State.group='0';v59Click({dataset:{v59Focus:'gr-chaos'}})");assert.match(els.get('app').innerHTML,/最初に生じる存在/);
+run("showRecord('gr-v27-person-meleager')");assert.match(els.get('app').innerHTML,/薪が燃え尽きて死ぬ説/);
+run("showRecord('gr-zeus')");assert.match(els.get('app').innerHTML,/ステュクスに敬意/);
+run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.59 原典別プロフィール/);
