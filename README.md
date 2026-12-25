@@ -457,3 +457,10 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 380項目の部分実装。新規82件、総4758件、原典索引674件、索引以外4084件。5,000件まで242件。
 - パウサニアス『ギリシア案内記』第7・8・9巻の選定49節をJones/Ormerod英訳TEIで確認。https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml 。既存原典IDを利用。原語校合なし。保留候補18件、前版継続12件。
 - 既存4,676件、資料・系譜保持、新規系譜29件、V8/DOM・Node APIスタブ回帰検査764件合格。実ブラウザ・実Node・Pages公開確認未実施。全380項目、他作品の追加は未完。
+
+
+## v0.1.53 — ギリシャ神話総合拡張 第21弾
+- 400項目の部分実装。新規50件、総4808件、原典索引674件、索引以外4134件。5,000件まで192件。
+- ヘロドトス『歴史』Godley英訳TEIを取得、第1・2巻の選定31節を参照。Perseus Digital Library, Tufts University, CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml 。原語校合・全巻精読なし。
+- 保留30候補：{"資料別記述を追加":17,"継続保留":8,"既存項目への補助出典":3,"補助出典候補・同定保留":2}。補助出典は精査管理室で管理し、既存データを変更しない。新規保留4件。ノンノスの個別役割は未確認。
+- 既存4,758件、資料・系譜保持、V8/DOM・Node APIスタブ回帰検査771件合格。実ブラウザ・実Node・Pages公開確認未実施。全400項目、他作品の追加は未完。
