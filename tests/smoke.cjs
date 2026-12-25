@@ -999,3 +999,26 @@ assert.equal(run("records.every(r=>r.refs.every(q=>sourceById.has(q.id)))"),true
 assert.equal(run("parents.every(p=>byId.has(p.from)&&byId.has(p.to))"),true);
 assert.equal(run("v37Counts.index"),674);
 run("go('quality');v31Click({dataset:{v31Tab:'overview'}})");assert.match(els.get('app').innerHTML,/v0.1.56 ギリシャ神話/);
+
+
+assert.equal(run('v57Stats.records'),5015);
+assert.equal(run('v57Stats.sources'),232);
+assert.equal(run('v57Stats.parents'),1761);
+assert.equal(run('v57Stats.index'),674);
+assert.equal(run('v57Stats.nonIndex'),4341);
+assert.equal(run('v57Stats.bodyChecked'),1);
+assert.equal(run('v57Stats.snippetChecked'),1);
+assert.equal(run('v57Stats.recordIssues'),0);
+assert.equal(run('v57Stats.sourceIssues'),0);
+assert.equal(run('v57Stats.parentIssues'),0);
+assert.equal(run('v57Stats.edgeIssues'),0);
+assert.equal(run("v57Evidence.every(x=>byId.has(x.id))"),true);
+assert.equal(run("v57Loose('Ｃｈａｏｓ')"),'chaos');
+run("go('quality57')");assert.match(els.get('app').innerHTML,/総合精査管理室 v0.1.57/);
+run("v57Click({dataset:{v57Tab:'records'}});v57State.query='Chaos';render()");assert.match(els.get('app').innerHTML,/カオス/);
+run("v57State.query='';v57State.filter='reviewed';render()");assert.match(els.get('app').innerHTML,/2件・群/);
+run("v57Click({dataset:{v57Tab:'sources'}})");assert.match(els.get('app').innerHTML,/232件・群/);
+run("v57Click({dataset:{v57Tab:'pending'}})");assert.match(els.get('app').innerHTML,/18件・群/);
+run("v57Click({dataset:{v57Tab:'relations'}});v57State.filter='parent';render()");assert.match(els.get('app').innerHTML,/1761件・群/);
+run("v57Click({dataset:{v57Tab:'history'}})");assert.match(els.get('app').innerHTML,/原典再照合は下記のみ/);
+run("go('quality')");assert.match(els.get('app').innerHTML,/v0.1.57 総合精査/);
