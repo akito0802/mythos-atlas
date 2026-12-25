@@ -1,0 +1,1796 @@
+{
+  "version": "0.1.52",
+  "adopted": 380,
+  "target": 5000,
+  "scope": "380項目採用の部分実装。パウサニアス第7・8・9巻の地方王統・創建伝承・人物・精霊の拡張。",
+  "source": "src-gr-v27-pausanias-tei",
+  "rows": [
+    {
+      "id": "gr-v52-metanastes-1",
+      "en": "Metanastes",
+      "name": "メタナステス（アルカンドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "父が移住者であることにちなむ名を与えられたという。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.1.6",
+      "token": "Metanastes",
+      "parent": "Archander"
+    },
+    {
+      "id": "gr-v52-filotas-2",
+      "en": "Philotas",
+      "name": "ピロタス（イオニア移住の指導者・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ペネレオスの子孫とされるテーバイ人の指導者。7.2.10ではプリエネの創建者の一人とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.3",
+      "token": "Philotas",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-filogenes-3",
+      "en": "Philogenes",
+      "name": "ピロゲネス（エウクテモンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "フォキス人に船を提供し植民の指導者となったと伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.4",
+      "token": "Philogenes",
+      "parent": "Euctemon"
+    },
+    {
+      "id": "gr-v52-damon-4",
+      "en": "Damon",
+      "name": "ダモン（エウクテモンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "兄弟ピロゲネスとともにフォキス人の移住を指導したとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.4",
+      "token": "Damon",
+      "parent": "Euctemon"
+    },
+    {
+      "id": "gr-v52-euktemon-5",
+      "en": "Euctemon",
+      "name": "エウクテモン（移住指導者の父・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アテナイ人ピロゲネスとダモンの父として伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.4",
+      "token": "Euctemon",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-anax-6",
+      "en": "Anax",
+      "name": "アナクス（アナクトリア王・案内記）",
+      "type": "伝説上の王族",
+      "summary": "ミレトス以前の地の土着の王とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.5",
+      "token": "Anax",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-koresus-7",
+      "en": "Coresus",
+      "name": "コレソス（エフェソス聖域の創建者・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "パウサニアスがエフェソスとともにアルテミス聖域の創建者として挙げる土着の人物。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.7",
+      "token": "Coresus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-efesus-8",
+      "en": "Ephesus",
+      "name": "エペソス（カイストロス河神の子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "エフェソスの名祖・アルテミス聖域の創建者とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.7",
+      "token": "Ephesus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-androklus-9",
+      "en": "Androclus",
+      "name": "アンドロクロス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "エフェソスに向かうイオニア人の王とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.8",
+      "token": "Androclus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-kyaretus-10",
+      "en": "Cyaretus",
+      "name": "キュアレトス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ミュスの創建者とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.10",
+      "token": "Cyaretus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-aepytus-11",
+      "en": "Aepytus",
+      "name": "アイピュトス（ネイレウスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "プリエネの創建者の一人とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.2.10",
+      "token": "Aepytus",
+      "parent": "Neileus"
+    },
+    {
+      "id": "gr-v52-rhakius-12",
+      "en": "Rhacius",
+      "name": "ラキオス（クレタ人の指導者・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "コロポン地方に渡ったクレタ人の指導者。7.3.2ではマントの夫とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.1",
+      "token": "Rhacius",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-promethus-13",
+      "en": "Promethus",
+      "name": "プロメトス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "兄弟ダマシクトンを殺してナクソスに逃れたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.3",
+      "token": "Promethus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-apoekus-14",
+      "en": "Apoecus",
+      "name": "アポイコス（メラントスの曾孫・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テオスにイオニア人を導いたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.6",
+      "token": "Apoecus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-damasus-15",
+      "en": "Damasus",
+      "name": "ダマソス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テオスに来たアッティカ人集団の指導者の一人。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.6",
+      "token": "Damasus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-naoklus-16",
+      "en": "Naoclus",
+      "name": "ナオクロス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "兄弟ダマソスとともにテオスへの移住を率いた。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.6",
+      "token": "Naoclus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-geres-17",
+      "en": "Geres",
+      "name": "ゲレス（ボイオティア人の指導者・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テオスに向かったボイオティア人の移住を指導したとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.6",
+      "token": "Geres",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-kleopus-18",
+      "en": "Cleopus",
+      "name": "クレオポス（コドロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "イオニア諸都市からエリュトライへの移住者を集めたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.3.7",
+      "token": "Cleopus",
+      "parent": "Codrus"
+    },
+    {
+      "id": "gr-v52-amfiptolemus-19",
+      "en": "Amphiptolemus",
+      "name": "アンピプトレモス（叙事詩人アシオスの父・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "サモスの叙事詩人アシオスの父として言及される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Amphiptolemus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-samia-20",
+      "en": "Samia",
+      "name": "サミア（マイアンドロス河神の娘・案内記）",
+      "type": "精霊",
+      "summary": "アンカイオスの妻とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Samia",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-perilaus-21",
+      "en": "Perilaus",
+      "name": "ペリラオス（アンカイオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アシオスの伝えるアンカイオスとサミアの子。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Perilaus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-enudus-22",
+      "en": "Enudus",
+      "name": "エヌドス（アンカイオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アシオスの伝えるアンカイオスとサミアの子。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Enudus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-samus-23",
+      "en": "Samus",
+      "name": "サモス（アンカイオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アシオスの伝えるアンカイオスとサミアの子。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Samus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-alitherses-24",
+      "en": "Alitherses",
+      "name": "アリテルセス（アンカイオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アシオスの伝えるアンカイオスとサミアの子。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Alitherses",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-parthenope-25",
+      "en": "Parthenope",
+      "name": "パルテノペ（アンカイオスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アシオスの伝承ではアポロンとの間にリュコメデスをもうける。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.1",
+      "token": "Parthenope",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-pityreus-26",
+      "en": "Pityreus",
+      "name": "ピテュレウス（プロクレスの父・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "サモスへの移住を率いたプロクレスの父。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.2",
+      "token": "Pityreus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-prokles-27",
+      "en": "Procles",
+      "name": "プロクレス（ピテュレウスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "エピダウロス出身でサモスに移住したとされる指導者。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.2",
+      "token": "Procles",
+      "parent": "Pityreus"
+    },
+    {
+      "id": "gr-v52-leogorus-28",
+      "en": "Leogorus",
+      "name": "レオゴロス（プロクレスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "サモスの王として父を継いだとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.2",
+      "token": "Leogorus",
+      "parent": "Procles"
+    },
+    {
+      "id": "gr-v52-smilis-29",
+      "en": "Smilis",
+      "name": "スミリス（エウクレイデスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ダイダロスと同時代とされるアイギナの工匠。サモスのヘラ像の作者と伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.4",
+      "token": "Smilis",
+      "parent": "Eucleides"
+    },
+    {
+      "id": "gr-v52-eukleides-30",
+      "en": "Eucleides",
+      "name": "エウクレイデス（Smilisの父・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "伝承上の工匠スミリスの父として言及される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.4.4",
+      "token": "Eucleides",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-daemenes-31",
+      "en": "Daimenes",
+      "name": "ダイメネス（ティサメノスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アカイア人の有力者の一人として列挙される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Daimenes",
+      "parent": "Tisamenus"
+    },
+    {
+      "id": "gr-v52-sparton-32",
+      "en": "Sparton",
+      "name": "スパルトン（ティサメノスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アカイア人の有力者の一人として列挙される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Sparton",
+      "parent": "Tisamenus"
+    },
+    {
+      "id": "gr-v52-tellis-33",
+      "en": "Tellis",
+      "name": "テリス（ティサメノスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アカイア人の有力者の一人として列挙される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Tellis",
+      "parent": "Tisamenus"
+    },
+    {
+      "id": "gr-v52-leontomenes-34",
+      "en": "Leontomenes",
+      "name": "レオントメネス（ティサメノスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アカイア人の有力者の一人として列挙される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Leontomenes",
+      "parent": "Tisamenus"
+    },
+    {
+      "id": "gr-v52-damasias-35",
+      "en": "Damasias",
+      "name": "ダマシアス（ペンティロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ティサメノスの子らとともにアカイア人を治めたという。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Damasias",
+      "parent": "Penthilus"
+    },
+    {
+      "id": "gr-v52-preugenes-36",
+      "en": "Preugenes",
+      "name": "プレウゲネス（パトライ創建伝承・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ラケダイモンから来たアカイア人の有力者。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Preugenes",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-patreus-37",
+      "en": "Patreus",
+      "name": "パトレウス（プレウゲネスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "パトライの名祖とされる人物。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "7.6.2",
+      "token": "Patreus",
+      "parent": "Preugenes"
+    },
+    {
+      "id": "gr-v52-fialus-38",
+      "en": "Phialus",
+      "name": "ピアロス（ブコリオンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ピガリアの名をピアリアに改めたという伝承。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.3.2",
+      "token": "Phialus",
+      "parent": "Bucolion"
+    },
+    {
+      "id": "gr-v52-adristas-39",
+      "en": "Adristas",
+      "name": "アドリスタス（紡績の伝承・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アルカスが紡績を学んだ相手として言及される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.4.1",
+      "token": "Adristas",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-baedalion-40",
+      "en": "Baedalion",
+      "name": "バイダリオン（アウトリュコスの父の異説・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アウトリュコスの実父とするパウサニアスの記述がある。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.4.6",
+      "token": "Baedalion",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-holaeas-41",
+      "en": "Holaeas",
+      "name": "ホライアス（キュプセロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "甥アイピュトスのメッセネ帰還を助けたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.7",
+      "token": "Holaeas",
+      "parent": "Cypselus"
+    },
+    {
+      "id": "gr-v52-simus-42",
+      "en": "Simus",
+      "name": "シモス（ピアロスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "黒いデメテルの木像の焼失が死の前兆とされた王。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.8",
+      "token": "Simus",
+      "parent": "Phialus"
+    },
+    {
+      "id": "gr-v52-pompus-43",
+      "en": "Pompus",
+      "name": "ポンポス（シモスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アイギナとの交易伝承に登場する王。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.8",
+      "token": "Pompus",
+      "parent": "Simus"
+    },
+    {
+      "id": "gr-v52-aeginetes-44",
+      "en": "Aeginetes",
+      "name": "アイギネテス（ポンポスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "父がアイギナ人への友好にちなんで名付けたという王。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.8",
+      "token": "Aeginetes",
+      "parent": "Pompus"
+    },
+    {
+      "id": "gr-v52-briakas-45",
+      "en": "Briacas",
+      "name": "ブリアカス（アイギネテスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ポリュメストルの弟、アイクミスの父。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.10",
+      "token": "Briacas",
+      "parent": "Aeginetes"
+    },
+    {
+      "id": "gr-v52-aekhmis-46",
+      "en": "Aechmis",
+      "name": "アイクミス（ブリアカスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "叔父ポリュメストルの王位を継いだとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.10",
+      "token": "Aechmis",
+      "parent": "Briacas"
+    },
+    {
+      "id": "gr-v52-aristokrates-47",
+      "en": "Aristocrates",
+      "name": "アリストクラテス（アイクミスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アルテミス・ヒュムニアの祭司に関する伝承に登場する王。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.11",
+      "token": "Aristocrates",
+      "parent": "Aechmis"
+    },
+    {
+      "id": "gr-v52-hiketas-48",
+      "en": "Hicetas",
+      "name": "ヒケタス（アルカディア王統・案内記）",
+      "type": "伝説上の王族",
+      "summary": "アリストクラテスの子で同名の孫の父として登場する。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "8.5.13",
+      "token": "Hicetas",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-kithaeron-49",
+      "en": "Cithaeron",
+      "name": "キタイロン（プラタイア王・案内記）",
+      "type": "伝説上の王族",
+      "summary": "山の名祖とされる王。9.3.1ではゼウスに助言する人物。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.1.2",
+      "token": "Cithaeron",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-oeroe-50",
+      "en": "Oeroe",
+      "name": "オイロエ（アソポスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ボイオティアの河川に結び付けられる存在。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.4.4",
+      "token": "Oeroe",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-neis-51",
+      "en": "Neis",
+      "name": "ネイス（ゼトスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テーバイのネイスタ門の名祖とする異説がある。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.8.4",
+      "token": "Neis",
+      "parent": "Zethus"
+    },
+    {
+      "id": "gr-v52-heniokhe-52",
+      "en": "Henioche",
+      "name": "ヘニオケ（クレオンの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テーバイの神殿に妹または姉妹ピュラとともに像があったとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.10.3",
+      "token": "Henioche",
+      "parent": "Creon"
+    },
+    {
+      "id": "gr-v52-historis-53",
+      "en": "Historis",
+      "name": "ヒストリス（テイレシアスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アルクメネの出産を妨げる魔女を欺いたという伝承。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.11.3",
+      "token": "Historis",
+      "parent": "Teiresias"
+    },
+    {
+      "id": "gr-v52-skedasus-54",
+      "en": "Scedasus",
+      "name": "スケダソス（レウクトラの地方伝承・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "娘モルピアとヒッポの不幸に関する伝承に登場する父。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.13.5",
+      "token": "Scedasus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-molpia-55",
+      "en": "Molpia",
+      "name": "モルピア（スケダソスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "レウクトラの地方伝承でヒッポとともに語られる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.13.5",
+      "token": "Molpia",
+      "parent": "Scedasus"
+    },
+    {
+      "id": "gr-v52-antipoenus-56",
+      "en": "Antipoenus",
+      "name": "アンティポイノス（テーバイの人物・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アンドロクレイアとアレイスの父として伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.17.1",
+      "token": "Antipoenus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-androkleia-57",
+      "en": "Androcleia",
+      "name": "アンドロクレイア（アンティポイノスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テーバイ救済の神託に関する伝承の人物。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.17.1",
+      "token": "Androcleia",
+      "parent": "Antipoenus"
+    },
+    {
+      "id": "gr-v52-aleis-58",
+      "en": "Aleis",
+      "name": "アレイス（アンティポイノスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "姉妹アンドロクレイアとともにテーバイで崇敬されたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.17.1",
+      "token": "Aleis",
+      "parent": "Antipoenus"
+    },
+    {
+      "id": "gr-v52-ornytion-59",
+      "en": "Ornytion",
+      "name": "オルニュティオン（シシュポスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アンティオペと結ばれたポコスの父。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.17.6",
+      "token": "Ornytion",
+      "parent": "Sisyphus"
+    },
+    {
+      "id": "gr-v52-pionis-60",
+      "en": "Pionis",
+      "name": "ピオニス（ヘラクレスの子孫・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ミュシアのピオニアイの創建者とされ、英雄祭祀が記録される。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.18.4",
+      "token": "Pionis",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-asfodikus-61",
+      "en": "Asphodicus",
+      "name": "アスポディコス（テーバイの戦士・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テーバイ側の異説でパルテノパイオスを倒したとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.18.6",
+      "token": "Asphodicus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-aulis-62",
+      "en": "Aulis",
+      "name": "アウリス（オギュゴスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アウリスの地名の由来とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.19.6",
+      "token": "Aulis",
+      "parent": "Ogygus"
+    },
+    {
+      "id": "gr-v52-poemander-63",
+      "en": "Poemander",
+      "name": "ポイマンドロス（カイレシラオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "タナグラの創建者とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.20.1",
+      "token": "Poemander",
+      "parent": "Chaeresilaus"
+    },
+    {
+      "id": "gr-v52-khaeresilaus-64",
+      "en": "Chaeresilaus",
+      "name": "カイレシラオス（イアシオスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "タナグラ創建者の父とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.20.1",
+      "token": "Chaeresilaus",
+      "parent": "Iasius"
+    },
+    {
+      "id": "gr-v52-iasius-65",
+      "en": "Iasius",
+      "name": "イアシオス（エレウテルの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "タナグラ創建者の系譜に登場する。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.20.1",
+      "token": "Iasius",
+      "parent": "Eleuther"
+    },
+    {
+      "id": "gr-v52-eleuther-66",
+      "en": "Eleuther",
+      "name": "エレウテル（アポロンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アポロンとアイトゥサの子とする地方系譜。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.20.1",
+      "token": "Eleuther",
+      "parent": "Apollo"
+    },
+    {
+      "id": "gr-v52-tanagra-67",
+      "en": "Tanagra",
+      "name": "タナグラ（都市の名祖・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ポイマンドロスの妻。アイオロスの娘説とコリンナのアソポスの娘説が伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.20.1",
+      "token": "Tanagra",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-anthedon-68",
+      "en": "Anthedon",
+      "name": "アンテドン（都市の名祖ニンフ・案内記）",
+      "type": "精霊",
+      "summary": "ボイオティアのアンテドンの名祖とする説がある。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.22.5",
+      "token": "Anthedon",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-anthas-69",
+      "en": "Anthas",
+      "name": "アンタス（ポセイドンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ポセイドンとアルキュオネの子でアンテドンの支配者とする異説。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.22.5",
+      "token": "Anthas",
+      "parent": "Poseidon"
+    },
+    {
+      "id": "gr-v52-larymna-70",
+      "en": "Larymna",
+      "name": "ラリュムナ（キュノスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ボイオティアの都市の名祖とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.23.7",
+      "token": "Larymna",
+      "parent": "Cynus"
+    },
+    {
+      "id": "gr-v52-hyettus-71",
+      "en": "Hyettus",
+      "name": "ヒュエットス（アルゴスの人物・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ボイオティアの村ヒュエットスに関わる伝承の人物。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.24.3",
+      "token": "Hyettus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-olmus-72",
+      "en": "Olmus",
+      "name": "オルモス（シシュポスの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "オルモネスに関わる伝承に登場する。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.24.3",
+      "token": "Olmus",
+      "parent": "Sisyphus"
+    },
+    {
+      "id": "gr-v52-pelarge-73",
+      "en": "Pelarge",
+      "name": "ペラルゲ（ポトニエウスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "カベイロイの秘儀の再興に関する伝承。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.25.7",
+      "token": "Pelarge",
+      "parent": "Potnieus"
+    },
+    {
+      "id": "gr-v52-potnieus-74",
+      "en": "Potnieus",
+      "name": "ポトニエウス（ペラルゲの父・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "カベイロイの祭祀伝承に登場するペラルゲの父。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.25.7",
+      "token": "Potnieus",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-isthmiades-75",
+      "en": "Isthmiades",
+      "name": "イストミアデス（ペラルゲの夫・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "妻とともに秘儀を再興したと伝わる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.25.7",
+      "token": "Isthmiades",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-tenerus-76",
+      "en": "Tenerus",
+      "name": "テネロス（アポロンの子・案内記）",
+      "type": "予言者",
+      "summary": "メリアとの子とされる予言者。平野の名祖。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.26.1",
+      "token": "Tenerus",
+      "parent": "Apollo"
+    },
+    {
+      "id": "gr-v52-thespia-77",
+      "en": "Thespia",
+      "name": "テスピア（アソポスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "テスピアイの名祖とする伝承。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.26.6",
+      "token": "Thespia",
+      "parent": "Asopus"
+    },
+    {
+      "id": "gr-v52-thespius-78",
+      "en": "Thespius",
+      "name": "テスピオス（エレクテウスの子孫・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "アテナイから来たテスピアイの名祖とする別伝承。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.26.6",
+      "token": "Thespius",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-aganippe-79",
+      "en": "Aganippe",
+      "name": "アガニッペ（テルメッソスの娘・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ヘリコンの泉の名祖。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.29.5",
+      "token": "Aganippe",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-eufeme-80",
+      "en": "Eupheme",
+      "name": "エウペメ（ムーサの養育者・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ヘリコンに浮彫が置かれたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.29.5",
+      "token": "Eupheme",
+      "parent": ""
+    },
+    {
+      "id": "gr-v52-amfimarus-81",
+      "en": "Amphimarus",
+      "name": "アンピマロス（ポセイドンの子・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ウラニアとの間にリノスをもうけたとされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.29.6",
+      "token": "Amphimarus",
+      "parent": "Poseidon"
+    },
+    {
+      "id": "gr-v52-ismenius-82",
+      "en": "Ismenius",
+      "name": "イスメニオス（リノスの父の伝承・案内記）",
+      "type": "地方伝承上の人物",
+      "summary": "ヘラクレスの音楽教師となった別のリノスの父とされる。 パウサニアスの記述による。日本語表記暫定。",
+      "source": "src-gr-v27-pausanias-tei",
+      "loc": "9.29.9",
+      "token": "Ismenius",
+      "parent": ""
+    }
+  ],
+  "review": [
+    {
+      "loc": "7.1.6",
+      "en": "Archander",
+      "ja": "アルカンドロス",
+      "role": "Achaeusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v34b-alcander-munichus",
+        "gr-v44-alcandrus-38"
+      ]
+    },
+    {
+      "loc": "7.1.6",
+      "en": "Architeles",
+      "ja": "アルキテレス",
+      "role": "Achaeusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v50-arkhiteles-66"
+      ]
+    },
+    {
+      "loc": "7.2.5",
+      "en": "Asterius",
+      "ja": "アステリオス",
+      "role": "Anaxの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v37-genealogy-neleus-asterius"
+      ]
+    },
+    {
+      "loc": "7.3.3",
+      "en": "Damasichthon",
+      "ja": "ダマシクトン",
+      "role": "Codrusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v33-a-083"
+      ]
+    },
+    {
+      "loc": "7.3.5",
+      "en": "Andraemon",
+      "ja": "アンドライモン",
+      "role": "Codrusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-andraemon"
+      ]
+    },
+    {
+      "loc": "7.4.1",
+      "en": "Perimede",
+      "ja": "ペリメデ",
+      "role": "Oeneusの娘",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-perimede-aeolus"
+      ]
+    },
+    {
+      "loc": "7.4.1",
+      "en": "Lycomedes",
+      "ja": "リュコメデス",
+      "role": "Apolloの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-lycomedes"
+      ]
+    },
+    {
+      "loc": "7.6.2",
+      "en": "Cometes",
+      "ja": "コメテス",
+      "role": "Tisamenusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v46-kometes-2"
+      ]
+    },
+    {
+      "loc": "8.4.6",
+      "en": "Neaera",
+      "ja": "ネアイラ",
+      "role": "Pereusの娘",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-neaera-sun"
+      ]
+    },
+    {
+      "loc": "8.5.7",
+      "en": "Bucolion",
+      "ja": "ブコリオン",
+      "role": "Holaeasの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-bucolion-lycaon"
+      ]
+    },
+    {
+      "loc": "8.5.10",
+      "en": "Polymestor",
+      "ja": "ポリュメストル",
+      "role": "Aeginetesの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-drama-cast-polymestor"
+      ]
+    },
+    {
+      "loc": "9.5.11",
+      "en": "Hyperphas",
+      "ja": "ヒュペルパス",
+      "role": "エウリュガネイアの父",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-hyperphas"
+      ]
+    },
+    {
+      "loc": "9.8.4",
+      "en": "Proetus",
+      "ja": "プロイトス",
+      "role": "テーバイの門の名祖",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-proetus"
+      ]
+    },
+    {
+      "loc": "9.10.3",
+      "en": "Pyrrha",
+      "ja": "ピュラ",
+      "role": "Creonの娘",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-pyrrha"
+      ]
+    },
+    {
+      "loc": "9.13.5",
+      "en": "Hippo",
+      "ja": "ヒッポ",
+      "role": "Scedasusの娘",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-oceanid-hippo",
+        "gr-v39-hippo-src-gr-v33-library-tei-2-7-8-36"
+      ]
+    },
+    {
+      "loc": "9.19.2",
+      "en": "Promachus",
+      "ja": "プロマコス",
+      "role": "Parthenopaeusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-promachus",
+        "gr-v41-promachos-17"
+      ]
+    },
+    {
+      "loc": "9.23.6",
+      "en": "Ptous",
+      "ja": "プトオス",
+      "role": "Athamasの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v38-ptous-1-9-2"
+      ]
+    },
+    {
+      "loc": "9.26.5",
+      "en": "Onchestus",
+      "ja": "オンケストス",
+      "role": "Poseidonの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-onchestus"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "gr-v52-metanastes-1",
+      "to": "gr-v29-paus-7-1"
+    },
+    {
+      "from": "gr-v52-filotas-2",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-filogenes-3",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-damon-4",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-euktemon-5",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-anax-6",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-koresus-7",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-efesus-8",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-androklus-9",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-kyaretus-10",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-aepytus-11",
+      "to": "gr-v29-paus-7-2"
+    },
+    {
+      "from": "gr-v52-rhakius-12",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-promethus-13",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-apoekus-14",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-damasus-15",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-naoklus-16",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-geres-17",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-kleopus-18",
+      "to": "gr-v29-paus-7-3"
+    },
+    {
+      "from": "gr-v52-amfiptolemus-19",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-samia-20",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-perilaus-21",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-enudus-22",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-samus-23",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-alitherses-24",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-parthenope-25",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-pityreus-26",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-prokles-27",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-leogorus-28",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-smilis-29",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-eukleides-30",
+      "to": "gr-v29-paus-7-4"
+    },
+    {
+      "from": "gr-v52-daemenes-31",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-sparton-32",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-tellis-33",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-leontomenes-34",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-damasias-35",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-preugenes-36",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-patreus-37",
+      "to": "gr-v29-paus-7-6"
+    },
+    {
+      "from": "gr-v52-fialus-38",
+      "to": "gr-v29-paus-8-3"
+    },
+    {
+      "from": "gr-v52-adristas-39",
+      "to": "gr-v29-paus-8-4"
+    },
+    {
+      "from": "gr-v52-baedalion-40",
+      "to": "gr-v29-paus-8-4"
+    },
+    {
+      "from": "gr-v52-holaeas-41",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-simus-42",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-pompus-43",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-aeginetes-44",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-briakas-45",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-aekhmis-46",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-aristokrates-47",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-hiketas-48",
+      "to": "gr-v29-paus-8-5"
+    },
+    {
+      "from": "gr-v52-kithaeron-49",
+      "to": "gr-v29-paus-9-1"
+    },
+    {
+      "from": "gr-v52-oeroe-50",
+      "to": "gr-v29-paus-9-4"
+    },
+    {
+      "from": "gr-v52-neis-51",
+      "to": "gr-v29-paus-9-8"
+    },
+    {
+      "from": "gr-v52-heniokhe-52",
+      "to": "gr-v29-paus-9-10"
+    },
+    {
+      "from": "gr-v52-historis-53",
+      "to": "gr-v29-paus-9-11"
+    },
+    {
+      "from": "gr-v52-skedasus-54",
+      "to": "gr-v29-paus-9-13"
+    },
+    {
+      "from": "gr-v52-molpia-55",
+      "to": "gr-v29-paus-9-13"
+    },
+    {
+      "from": "gr-v52-antipoenus-56",
+      "to": "gr-v29-paus-9-17"
+    },
+    {
+      "from": "gr-v52-androkleia-57",
+      "to": "gr-v29-paus-9-17"
+    },
+    {
+      "from": "gr-v52-aleis-58",
+      "to": "gr-v29-paus-9-17"
+    },
+    {
+      "from": "gr-v52-ornytion-59",
+      "to": "gr-v29-paus-9-17"
+    },
+    {
+      "from": "gr-v52-pionis-60",
+      "to": "gr-v29-paus-9-18"
+    },
+    {
+      "from": "gr-v52-asfodikus-61",
+      "to": "gr-v29-paus-9-18"
+    },
+    {
+      "from": "gr-v52-aulis-62",
+      "to": "gr-v29-paus-9-19"
+    },
+    {
+      "from": "gr-v52-poemander-63",
+      "to": "gr-v29-paus-9-20"
+    },
+    {
+      "from": "gr-v52-khaeresilaus-64",
+      "to": "gr-v29-paus-9-20"
+    },
+    {
+      "from": "gr-v52-iasius-65",
+      "to": "gr-v29-paus-9-20"
+    },
+    {
+      "from": "gr-v52-eleuther-66",
+      "to": "gr-v29-paus-9-20"
+    },
+    {
+      "from": "gr-v52-tanagra-67",
+      "to": "gr-v29-paus-9-20"
+    },
+    {
+      "from": "gr-v52-anthedon-68",
+      "to": "gr-v29-paus-9-22"
+    },
+    {
+      "from": "gr-v52-anthas-69",
+      "to": "gr-v29-paus-9-22"
+    },
+    {
+      "from": "gr-v52-larymna-70",
+      "to": "gr-v29-paus-9-23"
+    },
+    {
+      "from": "gr-v52-hyettus-71",
+      "to": "gr-v29-paus-9-24"
+    },
+    {
+      "from": "gr-v52-olmus-72",
+      "to": "gr-v29-paus-9-24"
+    },
+    {
+      "from": "gr-v52-pelarge-73",
+      "to": "gr-v29-paus-9-25"
+    },
+    {
+      "from": "gr-v52-potnieus-74",
+      "to": "gr-v29-paus-9-25"
+    },
+    {
+      "from": "gr-v52-isthmiades-75",
+      "to": "gr-v29-paus-9-25"
+    },
+    {
+      "from": "gr-v52-tenerus-76",
+      "to": "gr-v29-paus-9-26"
+    },
+    {
+      "from": "gr-v52-thespia-77",
+      "to": "gr-v29-paus-9-26"
+    },
+    {
+      "from": "gr-v52-thespius-78",
+      "to": "gr-v29-paus-9-26"
+    },
+    {
+      "from": "gr-v52-aganippe-79",
+      "to": "gr-v29-paus-9-29"
+    },
+    {
+      "from": "gr-v52-eufeme-80",
+      "to": "gr-v29-paus-9-29"
+    },
+    {
+      "from": "gr-v52-amfimarus-81",
+      "to": "gr-v29-paus-9-29"
+    },
+    {
+      "from": "gr-v52-ismenius-82",
+      "to": "gr-v29-paus-9-29"
+    }
+  ],
+  "families": [
+    [
+      "gr-v52-euktemon-5",
+      "gr-v52-filogenes-3",
+      "src-gr-v27-pausanias-tei",
+      "7.2.4"
+    ],
+    [
+      "gr-v52-euktemon-5",
+      "gr-v52-damon-4",
+      "src-gr-v27-pausanias-tei",
+      "7.2.4"
+    ],
+    [
+      "gr-v52-pityreus-26",
+      "gr-v52-prokles-27",
+      "src-gr-v27-pausanias-tei",
+      "7.4.2"
+    ],
+    [
+      "gr-v52-prokles-27",
+      "gr-v52-leogorus-28",
+      "src-gr-v27-pausanias-tei",
+      "7.4.2"
+    ],
+    [
+      "gr-v52-eukleides-30",
+      "gr-v52-smilis-29",
+      "src-gr-v27-pausanias-tei",
+      "7.4.4"
+    ],
+    [
+      "gr-v52-preugenes-36",
+      "gr-v52-patreus-37",
+      "src-gr-v27-pausanias-tei",
+      "7.6.2"
+    ],
+    [
+      "gr-bucolion-lycaon",
+      "gr-v52-fialus-38",
+      "src-gr-v27-pausanias-tei",
+      "8.3.2"
+    ],
+    [
+      "gr-v52-fialus-38",
+      "gr-v52-simus-42",
+      "src-gr-v27-pausanias-tei",
+      "8.5.8"
+    ],
+    [
+      "gr-v52-simus-42",
+      "gr-v52-pompus-43",
+      "src-gr-v27-pausanias-tei",
+      "8.5.8"
+    ],
+    [
+      "gr-v52-pompus-43",
+      "gr-v52-aeginetes-44",
+      "src-gr-v27-pausanias-tei",
+      "8.5.8"
+    ],
+    [
+      "gr-v52-aeginetes-44",
+      "gr-v52-briakas-45",
+      "src-gr-v27-pausanias-tei",
+      "8.5.10"
+    ],
+    [
+      "gr-v52-briakas-45",
+      "gr-v52-aekhmis-46",
+      "src-gr-v27-pausanias-tei",
+      "8.5.10"
+    ],
+    [
+      "gr-v52-aekhmis-46",
+      "gr-v52-aristokrates-47",
+      "src-gr-v27-pausanias-tei",
+      "8.5.11"
+    ],
+    [
+      "gr-zethus",
+      "gr-v52-neis-51",
+      "src-gr-v27-pausanias-tei",
+      "9.8.4"
+    ],
+    [
+      "gr-creon-thebes",
+      "gr-v52-heniokhe-52",
+      "src-gr-v27-pausanias-tei",
+      "9.10.3"
+    ],
+    [
+      "gr-teiresias",
+      "gr-v52-historis-53",
+      "src-gr-v27-pausanias-tei",
+      "9.11.3"
+    ],
+    [
+      "gr-v52-skedasus-54",
+      "gr-v52-molpia-55",
+      "src-gr-v27-pausanias-tei",
+      "9.13.5"
+    ],
+    [
+      "gr-v52-antipoenus-56",
+      "gr-v52-androkleia-57",
+      "src-gr-v27-pausanias-tei",
+      "9.17.1"
+    ],
+    [
+      "gr-v52-antipoenus-56",
+      "gr-v52-aleis-58",
+      "src-gr-v27-pausanias-tei",
+      "9.17.1"
+    ],
+    [
+      "gr-sisyphus",
+      "gr-v52-ornytion-59",
+      "src-gr-v27-pausanias-tei",
+      "9.17.6"
+    ],
+    [
+      "gr-v52-khaeresilaus-64",
+      "gr-v52-poemander-63",
+      "src-gr-v27-pausanias-tei",
+      "9.20.1"
+    ],
+    [
+      "gr-v52-iasius-65",
+      "gr-v52-khaeresilaus-64",
+      "src-gr-v27-pausanias-tei",
+      "9.20.1"
+    ],
+    [
+      "gr-v52-eleuther-66",
+      "gr-v52-iasius-65",
+      "src-gr-v27-pausanias-tei",
+      "9.20.1"
+    ],
+    [
+      "gr-apollo",
+      "gr-v52-eleuther-66",
+      "src-gr-v27-pausanias-tei",
+      "9.20.1"
+    ],
+    [
+      "gr-poseidon",
+      "gr-v52-anthas-69",
+      "src-gr-v27-pausanias-tei",
+      "9.22.5"
+    ],
+    [
+      "gr-sisyphus",
+      "gr-v52-olmus-72",
+      "src-gr-v27-pausanias-tei",
+      "9.24.3"
+    ],
+    [
+      "gr-v52-potnieus-74",
+      "gr-v52-pelarge-73",
+      "src-gr-v27-pausanias-tei",
+      "9.25.7"
+    ],
+    [
+      "gr-apollo",
+      "gr-v52-tenerus-76",
+      "src-gr-v27-pausanias-tei",
+      "9.26.1"
+    ],
+    [
+      "gr-poseidon",
+      "gr-v52-amfimarus-81",
+      "src-gr-v27-pausanias-tei",
+      "9.29.6"
+    ]
+  ],
+  "carry": [
+    {
+      "loc": "5.50.2",
+      "en": "Lycurgus",
+      "ja": "リュクルゴス",
+      "role": "ボレアスの子",
+      "status": "継続保留・今回の選定原典範囲外",
+      "candidates": [
+        "gr-lycurgus-nemea",
+        "gr-lycurgus-pronax",
+        "gr-lycurgus-edonians",
+        "gr-lycurgus-nonnus",
+        "gr-v39-lycurgus-src-gr-v33-library-tei-2-7-8-45"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.50.6",
+      "en": "Agassamenus",
+      "ja": "アガッサメノス",
+      "role": "ストロンギュレの王",
+      "status": "継続保留・今回の選定原典範囲外",
+      "candidates": [
+        "gr-v39-agassamenus-src-gr-v39-parthenius--19--75"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.56.1",
+      "en": "Lycus",
+      "ja": "リュコス",
+      "role": "テルキネス",
+      "status": "継続保留・今回の選定原典範囲外",
+      "candidates": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5",
+        "gr-v48-lykus-10",
+        "gr-v48-lykus-23",
+        "gr-v48-lykus-41"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Euanthes",
+      "ja": "エウアンテス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留・今回の選定原典範囲外",
+      "candidates": [
+        "gr-euanthes"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Anius",
+      "ja": "アニオス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留・今回の選定原典範囲外",
+      "candidates": [
+        "gr-v34b-anius"
+      ],
+      "reason": "既存伝承との同一性を排除できない。"
+    },
+    {
+      "loc": "3.53.6",
+      "en": "Cherronesus of Tritonis",
+      "ja": "ケロネソス",
+      "role": "トリトニス湖の都市",
+      "form": "Χερρόνησον",
+      "candidates": [
+        "gr-v49-kherronesus-35"
+      ],
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "loc": "3.55.10",
+      "en": "Sipylus",
+      "ja": "シピュロス",
+      "role": "スキュティアの亡命者",
+      "form": "Σίπυλον",
+      "candidates": [
+        "gr-v33-a-081"
+      ],
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "loc": "3.67.5",
+      "en": "Thymoetes",
+      "ja": "テュモイテス",
+      "role": "テュモイテスの子",
+      "form": "Θυμοίτην",
+      "candidates": [
+        "gr-v41-thymoites-32"
+      ],
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "en": "Maron",
+      "role": "シレノスの子",
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "en": "Petraios",
+      "role": "サテュロスの指揮者",
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "en": "Petraios",
+      "role": "ラミアのペレスの指揮者",
+      "status": "継続保留・今回の選定原典範囲外"
+    },
+    {
+      "en": "Pyrrhichos",
+      "role": "コリュバンテスの指揮者",
+      "status": "継続保留・今回の選定原典範囲外"
+    }
+  ],
+  "coverage": {
+    "work": "パウサニアス『ギリシア案内記』Jones/Ormerod英訳TEI",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml",
+    "selectedSections": [
+      "7.1.6",
+      "7.2.3",
+      "7.2.4",
+      "7.2.5",
+      "7.2.7",
+      "7.2.8",
+      "7.2.10",
+      "7.3.1",
+      "7.3.3",
+      "7.3.5",
+      "7.3.6",
+      "7.3.7",
+      "7.4.1",
+      "7.4.2",
+      "7.4.4",
+      "7.6.2",
+      "8.3.2",
+      "8.4.1",
+      "8.4.6",
+      "8.5.7",
+      "8.5.8",
+      "8.5.10",
+      "8.5.11",
+      "8.5.13",
+      "9.1.2",
+      "9.4.4",
+      "9.5.11",
+      "9.8.4",
+      "9.10.3",
+      "9.11.3",
+      "9.13.5",
+      "9.17.1",
+      "9.17.6",
+      "9.18.4",
+      "9.18.6",
+      "9.19.2",
+      "9.19.6",
+      "9.20.1",
+      "9.22.5",
+      "9.23.6",
+      "9.23.7",
+      "9.24.3",
+      "9.25.7",
+      "9.26.1",
+      "9.26.5",
+      "9.26.6",
+      "9.29.5",
+      "9.29.6",
+      "9.29.9"
+    ]
+  },
+  "notes": [
+    "選定節の英訳名の所在照合・文脈要約。原語校合・全巻精読なし。",
+    "同名・異表記候補は自動統合せず保留。系譜は本文に記述があり親候補が一意の場合のみ追加。",
+    "原典索引を増やさない。古代著者の伝承と史実を区別。全380項目・5,000件目標は未完。"
+  ],
+  "verification": {
+    "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 764,
+    "passed": 764,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4758,
+    "index": 674,
+    "nonIndex": 4084,
+    "sourceCount": 227,
+    "parentCount": 1761,
+    "edgeCount": 8045
+  }
+}
