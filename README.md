@@ -445,3 +445,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 既反映112件に追加38件、v0.1.49から合計150件増、総4589件。原典索引674件を維持。4,800件まで211件。
 - パウサニアス『ギリシア案内記』第8巻の選定23節をJones/Ormerod英訳TEIで確認。https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml 。既存原典IDを利用。原語校合なし。同名・未一致保留0件。碑文1候補は索引扱いを避けるため対象外。
 - 既存4,551件、資料・系譜保持、V8/DOM・Node APIスタブ回帰検査750件合格。実ブラウザ・実Node・Pages公開確認未実施。
+
+
+## v0.1.51 — ギリシャ神話総合拡張 第19弾
+- 360項目の部分実装。新規87件、総4676件、原典索引674件、索引以外4002件。5,000件まで324件。
+- パウサニアス『ギリシア案内記』第8巻の選定59節をJones/Ormerod英訳TEIで確認。https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0525/tlg001/tlg0525.tlg001.perseus-eng2.xml 。既存原典IDを利用。原語校合なし。保留候補0件、前版継続12件。
+- 既存4,589件、資料・系譜保持、V8/DOM・Node APIスタブ回帰検査757件合格。実ブラウザ・実Node・Pages公開確認未実施。全360項目、他作品の追加は未完。
