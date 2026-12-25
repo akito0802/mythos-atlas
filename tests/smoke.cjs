@@ -1101,3 +1101,27 @@ run("v61State.roster='pending';render()");assert.match(els.get('app').innerHTML,
 run("v61Click({dataset:{v61Tab:'notes'}})");assert.match(els.get('app').innerHTML,/旱魃時/);
 run("showRecord('gr-nereid-thetis')");assert.match(els.get('app').innerHTML,/Θέτις/);
 run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.61 自然神話研究室/);
+
+
+assert.equal(run('v62Stats.invalid'),0);
+assert.equal(run('v62Stats.stories'),536);
+assert.equal(run('v62Stats.series'),8);
+assert.equal(run('v62Stats.groups'),10);
+assert.equal(run('v62Stats.routes'),7);
+assert.equal(run('v62Stats.notes'),6);
+assert.equal(run("v62Routes.find(r=>r.id==='iliad').ids.length"),24);
+assert.equal(run("v62Routes.find(r=>r.id==='odyssey').ids.length"),24);
+assert.equal(run("v62Routes.find(r=>r.id==='labours').ids.length"),12);
+assert.equal(run("v62Routes.find(r=>r.id==='nonnus').ids.length"),48);
+assert.equal(run("v62Routes.find(r=>r.id==='odyssey-flashback').ids[0]"),'gr-v25-o9');
+assert.equal(run("v62Related.get('gr-achilles').includes('gr-v25-i1')"),true);
+assert.equal(run("v62Match(byId.get('gr-v25-i1'),{query:'アキレウス',source:'all',era:'all',person:'gr-achilles'})"),true);
+assert.equal(run("v62Match(byId.get('gr-v25-i1'),{query:'',source:'all',era:'all',person:'gr-odysseus'})"),false);
+run("go('story62')");assert.match(els.get('app').innerHTML,/神話物語研究室 v0.1.62/);
+run("v62Click({dataset:{v62Tab:'themes'}})");assert.match(els.get('app').innerHTML,/アルゴナウタイ/);
+run("v62Click({dataset:{v62Tab:'routes'}})");assert.match(els.get('app').innerHTML,/イリアス 第24歌/);
+run("v62State.route='odyssey-flashback';render()");assert.match(els.get('app').innerHTML,/並行行動/);
+run("v62Click({dataset:{v62Tab:'notes'}})");assert.match(els.get('app').innerHTML,/ヘクトルの葬儀/);
+run("showRecord('gr-achilles')");assert.match(els.get('app').innerHTML,/神話物語研究室との関連/);
+run("v62Click({dataset:{v62Person:'gr-achilles'}})");assert.match(els.get('app').innerHTML,/アキレウス/);
+run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.62 神話物語研究室/);
