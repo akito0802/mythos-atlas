@@ -470,3 +470,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - 420項目採用の部分実装。新規57件、総4865件、原典索引674件、索引以外4191件。5,000件まで135件。
 - ヘロドトス『歴史』第4巻、プルタルコス『テセウス伝』Perrin英訳TEIの選定節。Perseus Digital Library, Tufts University, CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg001/tlg0007.tlg001.perseus-eng3.xml 。原語校合・全巻精読なし。
 - 前版14候補は同定未完、新規保留5件。既存4,808件、資料・系譜保持。V8/DOM・Node APIスタブ回帰検査777件合格。実ブラウザ・実Node・Pages公開確認未実施。全420項目は未完。
+
+
+## v0.1.55 — ギリシャ神話総合拡張 第23弾
+- 440項目採用の部分実装。新規66件、総4931件、原典索引674件、索引以外4257件。5,000件まで69件。
+- ヘロドトス『歴史』第5・6巻、プルタルコス『テセウス伝』後半および保留候補の選定章節。Perrin校訂ギリシャ語版を追加。Perseus Digital Library, Tufts University, CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg001/tlg0007.tlg001.perseus-grc2.xml 。選定語形13件、全巻校合なし。
+- 保留19候補の判定 {"継続保留":12,"資料別記述を追加":6,"補助出典候補・同定保留":1}、新規保留5件。既存4,865件、資料・系譜保持。V8/DOM・Node APIスタブ回帰検査784件合格。実ブラウザ・実Node・Pages公開確認未実施。全440項目は未完。
