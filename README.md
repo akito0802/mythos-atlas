@@ -464,3 +464,9 @@ Node.js VM + DOMスタブでコード実行、34レコード・4参照ページ�
 - ヘロドトス『歴史』Godley英訳TEIを取得、第1・2巻の選定31節を参照。Perseus Digital Library, Tufts University, CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml 。原語校合・全巻精読なし。
 - 保留30候補：{"資料別記述を追加":17,"継続保留":8,"既存項目への補助出典":3,"補助出典候補・同定保留":2}。補助出典は精査管理室で管理し、既存データを変更しない。新規保留4件。ノンノスの個別役割は未確認。
 - 既存4,758件、資料・系譜保持、V8/DOM・Node APIスタブ回帰検査771件合格。実ブラウザ・実Node・Pages公開確認未実施。全400項目、他作品の追加は未完。
+
+
+## v0.1.54 — ギリシャ神話総合拡張 第22弾
+- 420項目採用の部分実装。新規57件、総4865件、原典索引674件、索引以外4191件。5,000件まで135件。
+- ヘロドトス『歴史』第4巻、プルタルコス『テセウス伝』Perrin英訳TEIの選定節。Perseus Digital Library, Tufts University, CC BY-SA 4.0 https://www.perseus.tufts.edu/ ; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg001/tlg0007.tlg001.perseus-eng3.xml 。原語校合・全巻精読なし。
+- 前版14候補は同定未完、新規保留5件。既存4,808件、資料・系譜保持。V8/DOM・Node APIスタブ回帰検査777件合格。実ブラウザ・実Node・Pages公開確認未実施。全420項目は未完。

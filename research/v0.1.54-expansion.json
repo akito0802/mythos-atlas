@@ -1,0 +1,990 @@
+{
+  "version": "0.1.54",
+  "adopted": 420,
+  "target": 5000,
+  "scope": "420項目採用の部分実装。ヘロドトス第4巻とプルタルコス『テセウス伝』の選定節、保留14候補の管理更新。",
+  "sourceRows": [
+    {
+      "id": "src-gr-v54-plutarch-theseus-eng",
+      "title": "プルタルコス『テセウス伝』Perrin英訳TEI",
+      "publisher": "Bernadotte Perrin / Perseus Digital Library, Tufts University",
+      "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0007/tlg001/tlg0007.tlg001.perseus-eng3.xml",
+      "locator": "全巻・選定章節",
+      "note": "英訳本文取得。CC BY-SA 4.0、https://www.perseus.tufts.edu/ 。原語校合なし。"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gr-v54-targitaus-1",
+      "en": "Targitaus",
+      "name": "タルギタオス（スキュタイの始祖伝承）",
+      "type": "地方伝承上の人物",
+      "summary": "スキュタイの伝承ではゼウスとボリュステネス河の娘の子とされる。著者は信じないと明記する。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.5.1",
+      "token": "Targitaüs"
+    },
+    {
+      "id": "gr-v54-sakredgoldfestivalofskythians-2",
+      "en": "Sacred gold festival of Scythians",
+      "name": "スキュタイの聖なる黄金の年祭",
+      "type": "祭礼・祭祀",
+      "summary": "王たちが聖なる黄金を守り年ごとに祭祀を行うという記述。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.7.1",
+      "token": "sacred gold"
+    },
+    {
+      "id": "gr-v54-serpentmaedenofwoodland-3",
+      "en": "Serpent maiden of Woodland",
+      "name": "森林地方の蛇身の乙女",
+      "type": "神話生物",
+      "summary": "黒海沿岸ギリシャ人のスキュタイ始祖伝承に登場する女性と蛇の複合形の存在。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.9.1",
+      "token": "half maiden and half serpent"
+    },
+    {
+      "id": "gr-v54-heraklesbowandgoldenvesselofskythianlegend-4",
+      "en": "Heracles bow and golden vessel of Scythian legend",
+      "name": "スキュタイ始祖伝承の弓と黄金器",
+      "type": "神像・奉納品",
+      "summary": "ヘラクレスが子らのために残したとされる弓と帯の黄金器。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.10.1",
+      "token": "golden vessel"
+    },
+    {
+      "id": "gr-v54-agathyrsus-5",
+      "en": "Agathyrsus",
+      "name": "アガテュルソス（ヘラクレスの子）",
+      "type": "地方伝承上の人物",
+      "summary": "黒海沿岸ギリシャ人の伝承における蛇身の乙女とヘラクレスの子。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.10.1",
+      "token": "Agathyrsus"
+    },
+    {
+      "id": "gr-v54-gelonus-6",
+      "en": "Gelonus",
+      "name": "ゲロノス（ヘラクレスの子）",
+      "type": "地方伝承上の人物",
+      "summary": "スキュタイ始祖伝承における三兄弟の一人。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.10.1",
+      "token": "Gelonus"
+    },
+    {
+      "id": "gr-v54-skythessonofherakles-7",
+      "en": "Scythes son of Heracles",
+      "name": "スキュテス（ヘラクレスの子）",
+      "type": "地方伝承上の人物",
+      "summary": "黒海沿岸ギリシャ人の伝承ではスキュタイ王統の祖とされる。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.10.3",
+      "token": "Scythes son of Heracles"
+    },
+    {
+      "id": "gr-v54-kaustrobius-8",
+      "en": "Caustrobius",
+      "name": "カウストロビオス",
+      "type": "地方伝承上の人物",
+      "summary": "プロコンネソスの詩人アリステアスの父として言及される。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.13.1",
+      "token": "Caüstrobius"
+    },
+    {
+      "id": "gr-v54-aristeasnorthernjourney-9",
+      "en": "Aristeas northern journey",
+      "name": "アリステアスの北方旅行伝承",
+      "type": "伝承の解釈・異説",
+      "summary": "アリステアスの詩に帰される北方諸民族とグリュプスの伝承。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.13.1",
+      "token": "visited the Issedones"
+    },
+    {
+      "id": "gr-v54-aristeaskrowtradition-10",
+      "en": "Aristeas crow tradition",
+      "name": "アリステアスの烏の姿の伝承",
+      "type": "伝承の解釈・異説",
+      "summary": "メタポンティオンの伝承ではアポロンに烏として従ったと語ったという。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.15.2",
+      "token": "had been a crow"
+    },
+    {
+      "id": "gr-v54-aristeasstatueandapolloaltaratmetapontum-11",
+      "en": "Aristeas statue and Apollo altar at Metapontum",
+      "name": "メタポンティオンのアリステアス像とアポロン祭壇",
+      "type": "聖域・神殿",
+      "summary": "幻視に従ってアポロン祭壇とアリステアス像を置くよう命じられたとする伝承。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.15.2",
+      "token": "altar to Apollo"
+    },
+    {
+      "id": "gr-v54-delianhaerofferingathyperboreanmaedensgrave-12",
+      "en": "Delian hair offering at Hyperborean maidens grave",
+      "name": "デロスのヒュペルボレオイ乙女墓への髪の奉納",
+      "type": "祭礼・祭祀",
+      "summary": "少年らが髪を草の茎に巻いて墓に置く習俗の記録。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.34.2",
+      "token": "lay it on the tomb"
+    },
+    {
+      "id": "gr-v54-ashofferingatopisandargeburial-13",
+      "en": "Ash offering at Opis and Arge burial",
+      "name": "オピスとアルゲの墓への灰の奉納",
+      "type": "祭礼・祭祀",
+      "summary": "デロスの祭壇の灰を二人の埋葬地に投じたとする伝承。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.35.4",
+      "token": "burial-place of Opis and Arge"
+    },
+    {
+      "id": "gr-v54-skythiangreekdeitykorrespondenkes-14",
+      "en": "Scythian Greek deity correspondences",
+      "name": "スキュタイ神格のギリシャ名対応説",
+      "type": "伝承の解釈・異説",
+      "summary": "タビティ等をギリシャの神名で説明するヘロドトスの比較宗教的記述。完全な同一性を意味しない。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.59.2",
+      "token": "Hestia is called Tabiti"
+    },
+    {
+      "id": "gr-v54-skythiansanktuarystruktureforares-15",
+      "en": "Scythian sanctuary structure for Ares",
+      "name": "スキュタイのアレス祭祀施設",
+      "type": "聖域・神殿",
+      "summary": "各地域の積み木の束からなる祭祀施設についての著者の記述。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.62.1",
+      "token": "structure sacred to Ares"
+    },
+    {
+      "id": "gr-v54-skythianironimageofares-16",
+      "en": "Scythian iron image of Ares",
+      "name": "スキュタイのアレス鉄製象徴",
+      "type": "神像・奉納品",
+      "summary": "古い鉄製の剣をアレスの象徴としたという著者の記述。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.62.2",
+      "token": "their image of Ares"
+    },
+    {
+      "id": "gr-v54-anakharsismothergoddessritual-17",
+      "en": "Anacharsis Mother goddess ritual",
+      "name": "アナカルシスの母神祭祀伝承",
+      "type": "祭礼・祭祀",
+      "summary": "帰国したアナカルシスが森林地方で女神の祭祀を行ったという話。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.76.4",
+      "token": "celebrated the goddess' ritual"
+    },
+    {
+      "id": "gr-v54-skylesbakkhikinitiation-18",
+      "en": "Scyles Bacchic initiation",
+      "name": "スキュタイ王スキュレスのバッコス秘儀入信",
+      "type": "祭礼・祭祀",
+      "summary": "スキュタイ王がディオニュソスの秘儀に入ろうとしたという伝承。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.79.1",
+      "token": "initiated into the rites"
+    },
+    {
+      "id": "gr-v54-membliarus-19",
+      "en": "Membliarus",
+      "name": "メンブリアロス（テラ島移住伝承）",
+      "type": "地方伝承上の人物",
+      "summary": "カドモスがカリステ島に残したとされるフェニキア人の親族。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.147.4",
+      "token": "Membliarus"
+    },
+    {
+      "id": "gr-v54-poekiles-20",
+      "en": "Poeciles",
+      "name": "ポイキレス",
+      "type": "地方伝承上の人物",
+      "summary": "メンブリアロスの父として言及される。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.147.4",
+      "token": "son of Poeciles"
+    },
+    {
+      "id": "gr-v54-aegidaetempleofavengingspirits-21",
+      "en": "Aegidae temple of avenging spirits",
+      "name": "アイギダイのライオス・オイディプス報復霊神殿",
+      "type": "聖域・神殿",
+      "summary": "子供が育たないことから神託に従い神殿を設けたという伝承。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.149.2",
+      "token": "temple of the avenging spirits"
+    },
+    {
+      "id": "gr-v54-grinnus-22",
+      "en": "Grinnus",
+      "name": "グリンノス（テラ王）",
+      "type": "伝説上の王族",
+      "summary": "テラスの子孫とされデルポイへ赴いた王。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.150.2",
+      "token": "Grinnus son of Aesanius"
+    },
+    {
+      "id": "gr-v54-aesanius-23",
+      "en": "Aesanius",
+      "name": "アイサニオス",
+      "type": "地方伝承上の人物",
+      "summary": "テラ王グリンノスの父として記される。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.150.2",
+      "token": "son of Aesanius"
+    },
+    {
+      "id": "gr-v54-polymnestus-24",
+      "en": "Polymnestus",
+      "name": "ポリュムネストス（バットスの父）",
+      "type": "地方伝承上の人物",
+      "summary": "テラからリビアへの移住伝承に登場するバットスの父。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.150.2",
+      "token": "Battus son of Polymnestus"
+    },
+    {
+      "id": "gr-v54-delfikorakleforlibyakolony-25",
+      "en": "Delphic oracle for Libya colony",
+      "name": "テラ島のリビア植民神託",
+      "type": "祭礼・祭祀",
+      "summary": "テラ王グリンノスにリビアでの都市創建を命じたとする神託。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.150.3",
+      "token": "found a city in Libya"
+    },
+    {
+      "id": "gr-v54-samiangriffinkauldronoffering-26",
+      "en": "Samian griffin cauldron offering",
+      "name": "サモスのヘラ神殿のグリュプス装飾奉納鉢",
+      "type": "神像・奉納品",
+      "summary": "交易利益から製作しヘラ神殿に置いたとされる青銅器。 ヘロドトスの記述による。日本語表記暫定。",
+      "source": "src-gr-v53-herodotus-eng",
+      "loc": "4.152.4",
+      "token": "griffins' heads"
+    },
+    {
+      "id": "gr-v54-theseusrekognitiontokens-27",
+      "en": "Theseus recognition tokens",
+      "name": "テセウスの身元確認の剣とサンダル",
+      "type": "神像・奉納品",
+      "summary": "アイゲウスが大岩の下に隠したという認知のしるし。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "3.4",
+      "token": "a sword and a pair of sandals"
+    },
+    {
+      "id": "gr-v54-konnidas-28",
+      "en": "Connidas",
+      "name": "コニダス（テセウスの養育者）",
+      "type": "地方伝承上の人物",
+      "summary": "テセウスの監督者・教師として伝えられる。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "4.1",
+      "token": "named Connidas"
+    },
+    {
+      "id": "gr-v54-konnidasramsakrifike-29",
+      "en": "Connidas ram sacrifice",
+      "name": "コニダスへの雄羊祭祀",
+      "type": "祭礼・祭祀",
+      "summary": "テセウス祭の前日にアテナイ人が養育者を祀ったと記す。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "4.1",
+      "token": "sacrifice a ram"
+    },
+    {
+      "id": "gr-v54-theseiaatdelfi-30",
+      "en": "Theseia at Delphi",
+      "name": "デルポイのテセイア",
+      "type": "聖域・神殿",
+      "summary": "テセウスの成人時の髪の奉納にちなむとされる場所。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "5.1",
+      "token": "called the Theseia"
+    },
+    {
+      "id": "gr-v54-theseistonsure-31",
+      "en": "Theseis tonsure",
+      "name": "テセイスの髪型伝承",
+      "type": "祭礼・祭祀",
+      "summary": "前頭部のみの剃髪をテセウスに結び付けた習俗。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "5.1",
+      "token": "called Theseis"
+    },
+    {
+      "id": "gr-v54-troezenposeidonfirstfruitsrite-32",
+      "en": "Troezen Poseidon first-fruits rite",
+      "name": "トロイゼンのポセイドン初穂祭祀",
+      "type": "祭礼・祭祀",
+      "summary": "都市の守護神ポセイドンに初穂を捧げる習俗。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "6.1",
+      "token": "offer first fruits"
+    },
+    {
+      "id": "gr-v54-deioneussonofeurytus-33",
+      "en": "Deioneus son of Eurytus",
+      "name": "デイオネウス（オイカリアのエウリュトスの子）",
+      "type": "地方伝承上の人物",
+      "summary": "ペリギュネと後に暮らしたとされる人物。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "8.3",
+      "token": "Deioneus, son of Eurytus"
+    },
+    {
+      "id": "gr-v54-ioxus-34",
+      "en": "Ioxus",
+      "name": "イオクソス（メラニッポスの子）",
+      "type": "地方伝承上の人物",
+      "summary": "テセウスの孫とされカリアへの植民伝承に登場する。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "8.3",
+      "token": "Ioxus was born"
+    },
+    {
+      "id": "gr-v54-ioxidsakredplantkustom-35",
+      "en": "Ioxid sacred plant custom",
+      "name": "イオクソス一族の植物崇敬習俗",
+      "type": "祭礼・祭祀",
+      "summary": "ペリギュネ伝承と結び付くアスパラガスの棘やイグサを焼かない習俗。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "8.3",
+      "token": "not to burn either"
+    },
+    {
+      "id": "gr-v54-faeahumaninterpretation-36",
+      "en": "Phaea human interpretation",
+      "name": "パイアを女盗賊とする異説",
+      "type": "伝承の解釈・異説",
+      "summary": "クロミュオンの猪を人間の盗賊と解する異説。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "9.1",
+      "token": "Phaea was a female robber"
+    },
+    {
+      "id": "gr-v54-skironkinshipvariant-37",
+      "en": "Sciron kinship variant",
+      "name": "スキロンのアイアコス姻戚説",
+      "type": "伝承の解釈・異説",
+      "summary": "スキロンをアイアコスの義父とする、メガラ側の異説。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "10.3",
+      "token": "father-in-law of Aeacus"
+    },
+    {
+      "id": "gr-v54-fytalidaepurifikationoftheseus-38",
+      "en": "Phytalidae purification of Theseus",
+      "name": "ピュタリダイによるテセウスの浄め",
+      "type": "祭礼・祭祀",
+      "summary": "ケピソス川で一族がテセウスを浄めたという伝承。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "12.1",
+      "token": "race of the Phytalidae"
+    },
+    {
+      "id": "gr-v54-hermesataegeusgate-39",
+      "en": "Hermes at Aegeus gate",
+      "name": "アイゲウスの門のヘルメス",
+      "type": "聖域・神殿",
+      "summary": "デルピニオンの東にあったとされるヘルメス像・称号の記述。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "12.3",
+      "token": "Hermes at Aegeus"
+    },
+    {
+      "id": "gr-v54-marathonbullsakrifiketodelfinianapollo-40",
+      "en": "Marathon bull sacrifice to Delphinian Apollo",
+      "name": "マラトンの牡牛のデルピニオス・アポロン奉納",
+      "type": "祭礼・祭祀",
+      "summary": "テセウスが捕らえた牡牛をアポロンに捧げたという伝承。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "14.1",
+      "token": "sacrificed it to the Delphinian Apollo"
+    },
+    {
+      "id": "gr-v54-hekalesia-41",
+      "en": "Hecalesia",
+      "name": "ヘカレシア祭",
+      "type": "祭礼・祭祀",
+      "summary": "ヘカレの歓待を記念しゼウス・ヘカロスに祭祀を行ったと伝わる。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "14.2",
+      "token": "sacrifice the Hecalesia"
+    },
+    {
+      "id": "gr-v54-zeushekalus-42",
+      "en": "Zeus Hecalus",
+      "name": "ゼウス・ヘカロス",
+      "type": "神々の地方称号",
+      "summary": "ヘカレシア祭で用いられたとされるゼウスの地方称号。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "14.2",
+      "token": "Zeus Hecalus"
+    },
+    {
+      "id": "gr-v54-bottiaeanmaedenritualsong-43",
+      "en": "Bottiaean maiden ritual song",
+      "name": "ボッティアイアの乙女の祭祀歌",
+      "type": "祭礼・祭祀",
+      "summary": "アリストテレスに帰されるアテナイ人の移住伝承に結び付く歌。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "16.2",
+      "token": "To Athens let us go"
+    },
+    {
+      "id": "gr-v54-skarletsaelvariantofsimonides-44",
+      "en": "Scarlet sail variant of Simonides",
+      "name": "シモニデスの深紅の帆の異説",
+      "type": "伝承の解釈・異説",
+      "summary": "帰還のしるしを白帆でなく深紅の帆とする異説。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "17.5",
+      "token": "scarlet sail"
+    },
+    {
+      "id": "gr-v54-amarsyas-45",
+      "en": "Amarsyas",
+      "name": "アマルシュアス",
+      "type": "地方伝承上の人物",
+      "summary": "ペレクロスの父として記される。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "17.5",
+      "token": "son of Amarsyas"
+    },
+    {
+      "id": "gr-v54-memorialkhapelsofnausithousandfaeax-46",
+      "en": "Memorial chapels of Nausithous and Phaeax",
+      "name": "ナウシトオスとパイアクスの記念聖所",
+      "type": "聖域・神殿",
+      "summary": "パレロンのスキロス神殿近くに建てたとされる記念聖所。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "17.6",
+      "token": "memorial chapels for Nausithous"
+    },
+    {
+      "id": "gr-v54-kybernesiafestival-47",
+      "en": "Cybernesia festival",
+      "name": "キュベルネシア祭",
+      "type": "祭礼・祭祀",
+      "summary": "船の操縦者を記念する祭礼とされる。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "17.6",
+      "token": "festival of the Cybernesia"
+    },
+    {
+      "id": "gr-v54-afroditeepitragia-48",
+      "en": "Aphrodite Epitragia",
+      "name": "アフロディテ・エピトラギア",
+      "type": "神々の地方称号",
+      "summary": "テセウスの出航前の犠牲獣変化伝承にちなむ称号。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "18.2",
+      "token": "surname Epitragia"
+    },
+    {
+      "id": "gr-v54-ariadnestatuesatkyprus-49",
+      "en": "Ariadne statues at Cyprus",
+      "name": "キプロスのアリアドネ奉納小像",
+      "type": "神像・奉納品",
+      "summary": "パイオンの伝承でテセウスが設けさせたとする銀と青銅の小像。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "20.4",
+      "token": "one of silver, and one of bronze"
+    },
+    {
+      "id": "gr-v54-groveofariadneafrodite-50",
+      "en": "Grove of Ariadne Aphrodite",
+      "name": "アリアドネ・アフロディテの聖林",
+      "type": "聖域・神殿",
+      "summary": "パイオンがアリアドネの墓とともに記す聖林。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "20.4",
+      "token": "grove of Ariadne Aphrodite"
+    },
+    {
+      "id": "gr-v54-korkyne-51",
+      "en": "Corcyne",
+      "name": "コルキュネ（アリアドネの乳母）",
+      "type": "地方伝承上の人物",
+      "summary": "ナクソスの異説では後代のアリアドネに伴った乳母。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "20.5",
+      "token": "nurse named Corcyne"
+    },
+    {
+      "id": "gr-v54-twoariadnesofnaxus-52",
+      "en": "Two Ariadnes of Naxos",
+      "name": "ナクソスの二人のアリアドネ説",
+      "type": "伝承の解釈・異説",
+      "summary": "二人のアリアドネを区別し異なる祭祀を行ったとする地方伝承。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "20.5",
+      "token": "two Minoses and two Ariadnes"
+    },
+    {
+      "id": "gr-v54-ariadneafroditeimagededikatedatdelus-53",
+      "en": "Ariadne Aphrodite image dedicated at Delos",
+      "name": "デロスのアリアドネ由来アフロディテ像",
+      "type": "神像・奉納品",
+      "summary": "テセウスがアリアドネから受け取った像を奉納したとする伝承。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "21.1",
+      "token": "image of Aphrodite which he had received"
+    },
+    {
+      "id": "gr-v54-geranoskranedankeatdelus-54",
+      "en": "Geranos crane dance at Delos",
+      "name": "デロスの鶴の舞",
+      "type": "祭礼・祭祀",
+      "summary": "迷宮の道筋を模すとされる舞踊の伝承。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "21.2",
+      "token": "called by the Delians The Crane"
+    },
+    {
+      "id": "gr-v54-keratonhornaltar-55",
+      "en": "Keraton horn altar",
+      "name": "ケラトン角祭壇",
+      "type": "聖域・神殿",
+      "summary": "左側の角のみで作られたと記述される祭壇。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "21.2",
+      "token": "altar called Keraton"
+    },
+    {
+      "id": "gr-v54-oskhoforiaheraldstaffkustom-56",
+      "en": "Oschophoria herald staff custom",
+      "name": "オスコポリア祭の伝令杖の冠",
+      "type": "祭礼・祭祀",
+      "summary": "帰還とアイゲウスの死の知らせを記念するとされる習俗。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "22.3",
+      "token": "herald’s staff"
+    },
+    {
+      "id": "gr-v54-eiresioneoliveboughoffering-57",
+      "en": "Eiresione olive bough offering",
+      "name": "エイレシオネのオリーブ枝奉納",
+      "type": "神像・奉納品",
+      "summary": "羊毛と果実の供物で飾った枝に関する祭礼記述。 プルタルコスの記述による。日本語表記暫定。",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "loc": "22.5",
+      "token": "so-called eiresione"
+    }
+  ],
+  "audit": [
+    {
+      "loc": "7.1.6",
+      "en": "Architeles",
+      "ja": "アルキテレス",
+      "role": "Achaeusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v50-arkhiteles-66"
+      ],
+      "source": "src-gr-v27-pausanias-tei",
+      "checked": true,
+      "status": "継続保留",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": [
+        {
+          "id": "gr-v50-arkhiteles-66",
+          "name": "アルキテレス（エウリュノモスの父・歴史叢書）",
+          "summary": "宴の逸話に出る少年の父。 ディオドロスが伝える資料別記述。日本語表記暫定。"
+        }
+      ]
+    },
+    {
+      "loc": "7.3.5",
+      "en": "Andraemon",
+      "ja": "アンドライモン",
+      "role": "Codrusの子",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-andraemon"
+      ],
+      "source": "src-gr-v27-pausanias-tei",
+      "checked": true,
+      "status": "継続保留",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": [
+        {
+          "id": "gr-andraemon",
+          "name": "アンドライモン",
+          "summary": "トアスの父。"
+        }
+      ]
+    },
+    {
+      "loc": "5.50.6",
+      "en": "Agassamenus",
+      "ja": "アガッサメノス",
+      "role": "ストロンギュレの王",
+      "status": "継続保留",
+      "candidates": [
+        "gr-v39-agassamenus-src-gr-v39-parthenius--19--75"
+      ],
+      "reason": "既存伝承との同一性を排除できない。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "checked": true,
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "token": "Ἀγασσαμενόν",
+      "candidateDetails": [
+        {
+          "id": "gr-v39-agassamenus-src-gr-v39-parthenius--19--75",
+          "name": "アガッサメノス",
+          "summary": "スケリスの兄弟。"
+        }
+      ]
+    },
+    {
+      "loc": "5.56.1",
+      "en": "Lycus",
+      "ja": "リュコス",
+      "role": "テルキネス",
+      "status": "継続保留",
+      "candidates": [
+        "gr-lycus-thebes",
+        "gr-lycus-pandion",
+        "gr-v34b-lycus-diomedes",
+        "gr-v37-son-lycus-5",
+        "gr-v48-lykus-10",
+        "gr-v48-lykus-23",
+        "gr-v48-lykus-41"
+      ],
+      "reason": "既存伝承との同一性を排除できない。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "checked": true,
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "token": "λύκον",
+      "target": "gr-v48-lykus-23",
+      "candidateDetails": [
+        {
+          "id": "gr-lycus-thebes",
+          "name": "リュコス（テーバイ）",
+          "summary": "ライオス幼少時に王権を握る。"
+        },
+        {
+          "id": "gr-lycus-pandion",
+          "name": "リュコス（パンディオンの子）",
+          "summary": "パンディオンの子。"
+        },
+        {
+          "id": "gr-v34b-lycus-diomedes",
+          "name": "リュコス（ディオメデスの仲間）",
+          "summary": "アクモンの変身を見て自らも鳥となる。同名の別人物とは区別。"
+        },
+        {
+          "id": "gr-v37-son-lycus-5",
+          "name": "リュコス（アイギュプトスの子・アガウェとの婚姻伝承）",
+          "summary": "アイギュプトスの子として列挙される。アガウェとの婚姻組に属する。"
+        },
+        {
+          "id": "gr-v48-lykus-10",
+          "name": "リュコス（ヘルメスの子の従者・ディオニュソス譚）",
+          "summary": "ヘルメスとイプティメの子で、ディオニュソスから伝令の役を任される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。"
+        },
+        {
+          "id": "gr-v48-lykus-23",
+          "name": "リュコス（テルキネス・ディオニュソス譚）",
+          "summary": "ロドスを離れたテルキネスの一員として列挙される。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。"
+        },
+        {
+          "id": "gr-v48-lykus-41",
+          "name": "リュコス（アレトスの子・ディオニュソス譚）",
+          "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。"
+        }
+      ]
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Euanthes",
+      "ja": "エウアンテス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留",
+      "candidates": [
+        "gr-euanthes"
+      ],
+      "reason": "既存伝承との同一性を排除できない。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "checked": true,
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "token": "Εὐάνθει",
+      "candidateDetails": [
+        {
+          "id": "gr-euanthes",
+          "name": "エウアンテス",
+          "summary": "マロンの父。"
+        }
+      ]
+    },
+    {
+      "loc": "5.79.2",
+      "en": "Anius",
+      "ja": "アニオス",
+      "role": "ラダマンテュスの配下",
+      "status": "継続保留",
+      "candidates": [
+        "gr-v34b-anius"
+      ],
+      "reason": "既存伝承との同一性を排除できない。",
+      "source": "src-gr-v49-diodorus-grc5",
+      "checked": true,
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "token": "Ἀνίωνι",
+      "target": "gr-v34b-anius",
+      "candidateDetails": [
+        {
+          "id": "gr-v34b-anius",
+          "name": "アニオス（デロスの王・神官）",
+          "summary": "デロスの王でアポロンの神官。アイネイアスを迎える。"
+        }
+      ]
+    },
+    {
+      "en": "Maron",
+      "role": "シレノスの子",
+      "status": "継続保留",
+      "checked": false,
+      "loc": "14.99",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": []
+    },
+    {
+      "en": "Petraios",
+      "role": "サテュロスの指揮者",
+      "status": "継続保留",
+      "checked": false,
+      "loc": "14.189",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": []
+    },
+    {
+      "en": "Petraios",
+      "role": "ラミアのペレスの指揮者",
+      "status": "継続保留",
+      "checked": false,
+      "loc": "",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": []
+    },
+    {
+      "en": "Pyrrhichos",
+      "role": "コリュバンテスの指揮者",
+      "status": "継続保留",
+      "checked": false,
+      "loc": "",
+      "decision": "候補の既存記述を再確認。今回の原典範囲では同一性を確定できない。",
+      "candidateDetails": []
+    },
+    {
+      "loc": "1.7.2",
+      "en": "Agron son of Ninus",
+      "name": "アグロン（サルディスの伝承王）",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v35-agron"
+      ],
+      "status": "補助出典候補",
+      "decision": "ヘロドトス本文でアグロンの父ニノスを確認。既存項目との関係は精査管理室で参照。",
+      "candidateDetails": [
+        {
+          "id": "gr-v35-agron",
+          "name": "アグロン",
+          "summary": "エウメロスの息子。鳥への変身譚。"
+        }
+      ]
+    },
+    {
+      "loc": "1.7.2",
+      "en": "Ninus son of Belus",
+      "name": "ニノス（ベロスの子・ヘロドトス）",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v43-ninos-49"
+      ],
+      "status": "補助出典候補",
+      "decision": "ヘロドトス本文でベロスの子ニノスを確認。既存のニノスとの同一性は保留。",
+      "candidateDetails": [
+        {
+          "id": "gr-v43-ninos-49",
+          "name": "ニノス（セミラミスの父とする説）",
+          "summary": "セミラミスの父とされる伝説上の王。 フォティオスの要約による。"
+        }
+      ]
+    },
+    {
+      "loc": "1.7.2",
+      "en": "Myrsus",
+      "name": "ミュルソス（カンダウレスの父）",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v48-myrsus-42"
+      ],
+      "status": "継続保留",
+      "decision": "カンダウレスの父と明記。既存の同名人物の父・地域との比較が必要。",
+      "candidateDetails": [
+        {
+          "id": "gr-v48-myrsus-42",
+          "name": "ミュルソス（アレトスの子・ディオニュソス譚）",
+          "summary": "生まれつき声を持たなかった五兄弟の一人。 日本語表記は暫定。資料別記述であり他伝承との同一性は確定しない。"
+        }
+      ]
+    },
+    {
+      "loc": "2.55.3",
+      "en": "Nicandra",
+      "name": "ニカンドラ（ドドナの巫女）",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v39-nicandra-src-gr-v39-parthenius--27--83"
+      ],
+      "status": "継続保留",
+      "decision": "ドドナの最年少巫女と明記。既存の恋愛悲話集の人物との同定は保留。",
+      "candidateDetails": [
+        {
+          "id": "gr-v39-nicandra-src-gr-v39-parthenius--27--83",
+          "name": "ニカンドラ",
+          "summary": "アルキノエの雇った紡ぎ手。"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "loc": "8.3",
+      "en": "Ornytus",
+      "name": "オルニュトス（カリア植民伝承）",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v46-ornitus-23"
+      ]
+    },
+    {
+      "loc": "10.3",
+      "en": "Diocles ruler of Eleusis",
+      "name": "ディオクレス（エレウシスの統治者）",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-diocles"
+      ]
+    },
+    {
+      "loc": "17.5",
+      "en": "Phereclus son of Amarsyas",
+      "name": "ペレクロス（アマルシュアスの子）",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v44-phereclus-24"
+      ]
+    },
+    {
+      "loc": "17.6",
+      "en": "Phaeax lookout",
+      "name": "パイアクス（テセウスの見張り役）",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v41-phaiax-2"
+      ]
+    },
+    {
+      "loc": "17.6",
+      "en": "Menesthes",
+      "name": "メネステス（スキロスの孫）",
+      "source": "src-gr-v54-plutarch-theseus-eng",
+      "reason": "既存・同名候補",
+      "candidates": [
+        "gr-v44-menesthes-34"
+      ]
+    }
+  ],
+  "supplements": [],
+  "coverage": {
+    "herodotus": {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0016/tlg001/tlg0016.tlg001.perseus-eng2.xml",
+      "sections": [
+        "4.5.1",
+        "4.7.1",
+        "4.9.1",
+        "4.10.1",
+        "4.10.3",
+        "4.13.1",
+        "4.15.2",
+        "4.34.2",
+        "4.35.4",
+        "4.59.2",
+        "4.62.1",
+        "4.62.2",
+        "4.76.4",
+        "4.79.1",
+        "4.147.4",
+        "4.149.2",
+        "4.150.2",
+        "4.150.3",
+        "4.152.4"
+      ]
+    },
+    "plutarch": {
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg001/tlg0007.tlg001.perseus-eng3.xml",
+      "sections": [
+        "3.4",
+        "4.1",
+        "5.1",
+        "6.1",
+        "8.3",
+        "9.1",
+        "10.3",
+        "12.1",
+        "12.3",
+        "14.1",
+        "14.2",
+        "16.2",
+        "17.5",
+        "17.6",
+        "18.2",
+        "20.4",
+        "20.5",
+        "21.1",
+        "21.2",
+        "22.3",
+        "22.5"
+      ]
+    }
+  },
+  "notes": [
+    "選定英訳節と語句の所在・文脈を確認。古代著者の解釈・伝承と史実を区別。",
+    "前版14候補は既存記述を再確認したが同定完了なし。新規候補は重複を避け保留。",
+    "原語校合・全巻精読・他作品・全420項目と5,000件目標は未完。"
+  ],
+  "verification": {
+    "method": "V8 + DOM/Node API互換スタブ",
+    "assertions": 777,
+    "passed": 777,
+    "oldRecordsPreserved": true,
+    "oldSourcesPreserved": true,
+    "oldParentsPreserved": true,
+    "total": 4865,
+    "index": 674,
+    "nonIndex": 4191,
+    "sourceCount": 229,
+    "parentCount": 1761,
+    "edgeCount": 8045
+  }
+}
