@@ -1081,3 +1081,23 @@ run("v60Click({dataset:{v60Tab:'succession'}})");assert.match(els.get('app').inn
 run("showRecord('gr-minos')");assert.match(els.get('app').innerHTML,/王家・血統研究室との関連/);
 run("v60Click({dataset:{v60Open:'crete'}})");assert.match(els.get('app').innerHTML,/クレタ王家/);
 run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.60 王家・血統研究室/);
+
+
+assert.equal(run('v61Stats.invalid'),0);
+assert.equal(run('v61Stats.groups'),10);
+assert.equal(run('v61Stats.hesiod'),50);
+assert.equal(run('v61Stats.context'),1);
+assert.equal(run('v61Stats.ap'),45);
+assert.equal(run('v61Stats.apUnique+v61Stats.apPending'),45);
+assert.equal(run('v61Stats.notes'),13);
+assert.equal(run('v61Stats.works'),4);
+assert.equal(run("new Set(v61Hesiod.map(x=>x.id)).size"),51);
+assert.equal(run("v61Forms.get('gr-cymatolege').form"),'Κυματολήγῃ');
+assert.equal(run("v61Matches('gr-nereid-thetis','θετις')"),true);
+assert.equal(run("v61Groups.every(g=>g.ids.every(id=>byId.has(id)))"),true);
+run("go('nature61')");assert.match(els.get('app').innerHTML,/自然神話研究室 v0.1.61/);
+run("v61Click({dataset:{v61Tab:'roster'}})");assert.match(els.get('app').innerHTML,/列挙50名/);
+run("v61State.roster='pending';render()");assert.match(els.get('app').innerHTML,/未解決/);
+run("v61Click({dataset:{v61Tab:'notes'}})");assert.match(els.get('app').innerHTML,/旱魃時/);
+run("showRecord('gr-nereid-thetis')");assert.match(els.get('app').innerHTML,/Θέτις/);
+run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.61 自然神話研究室/);
