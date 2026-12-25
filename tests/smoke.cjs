@@ -1062,3 +1062,22 @@ run("v59State.query='';v59State.group='0';v59Click({dataset:{v59Focus:'gr-chaos'
 run("showRecord('gr-v27-person-meleager')");assert.match(els.get('app').innerHTML,/薪が燃え尽きて死ぬ説/);
 run("showRecord('gr-zeus')");assert.match(els.get('app').innerHTML,/ステュクスに敬意/);
 run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.59 原典別プロフィール/);
+
+
+assert.equal(run('v60Stats.invalid'),0);
+assert.equal(run('v60Stats.groups'),20);
+assert.equal(run('v60Stats.roots'),10);
+assert.equal(run("v60Groups.every(g=>g.ids.every(id=>byId.has(id)))"),true);
+assert.equal(run("v60Groups.filter(g=>g.level.startsWith('選定')).length"),12);
+assert.equal(run("v60Walk('gr-zeus',3,'base').every(x=>!x.edge.variant)"),true);
+assert.equal(run("v60Walk('gr-zeus',3,'base').some(x=>x.id==='gr-heracles')"),true);
+assert.equal(run("new Set(v60Walk('gr-zeus',5,'base').map(x=>x.id)).size===v60Walk('gr-zeus',5,'base').length"),true);
+assert.equal(run("v60Walk('gr-zeus',1,'base').every(x=>x.depth===1)"),true);
+run("go('royal60')");assert.match(els.get('app').innerHTML,/王家・血統研究室 v0.1.60/);
+run("v60Click({dataset:{v60Focus:'troy'}})");assert.match(els.get('app').innerHTML,/アッサラコス/);
+run("v60State.group='cyprus';render()");assert.match(els.get('app').innerHTML,/パポス創建/);
+run("v60Click({dataset:{v60Tab:'blood'}})");assert.match(els.get('app').innerHTML,/第1世代/);
+run("v60Click({dataset:{v60Tab:'succession'}})");assert.match(els.get('app').innerHTML,/テーバイ/);
+run("showRecord('gr-minos')");assert.match(els.get('app').innerHTML,/王家・血統研究室との関連/);
+run("v60Click({dataset:{v60Open:'crete'}})");assert.match(els.get('app').innerHTML,/クレタ王家/);
+run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.60 王家・血統研究室/);
