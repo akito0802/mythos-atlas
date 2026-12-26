@@ -1125,3 +1125,27 @@ run("v62Click({dataset:{v62Tab:'notes'}})");assert.match(els.get('app').innerHTM
 run("showRecord('gr-achilles')");assert.match(els.get('app').innerHTML,/神話物語研究室との関連/);
 run("v62Click({dataset:{v62Person:'gr-achilles'}})");assert.match(els.get('app').innerHTML,/アキレウス/);
 run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.62 神話物語研究室/);
+
+
+assert.equal(run('v63Stats.invalid'),0);
+assert.equal(run('v63Stats.sites'),8);
+assert.equal(run('v63Stats.regions'),10);
+assert.equal(run('v63Stats.diagrams'),10);
+assert.equal(run('v63Stats.routes'),6);
+assert.equal(run('v63Stats.notes'),5);
+assert.equal(run("v63Class(byId.get('gr-tartarus'))"),'cosmos');
+assert.equal(run("v63Class(byId.get('gr-ogygia'))"),'legend');
+assert.equal(run("v63Class(byId.get('gr-troy-place'))"),'linked');
+assert.equal(run("v63Sites.every(s=>s.related.every(id=>byId.has(id)))"),true);
+assert.equal(run("v63Sites.find(s=>s.id==='mycenae').lat.toFixed(5)"),'37.73333');
+assert.equal(run("v63Sites.find(s=>s.id==='troy').lon.toFixed(5)"),'26.23900');
+assert.equal(run("v63Sites.some(s=>s.related.includes('gr-ogygia'))"),false);
+assert.equal(run("v63Match(byId.get('gr-troy-place'),{query:'トロイア',kind:'linked',source:'all'})"),true);
+run("go('geo63')");assert.match(els.get('app').innerHTML,/神話地理研究室 v0.1.63/);
+run("v63Click({dataset:{v63Tab:'sites'}})");assert.match(els.get('app').innerHTML,/UNESCO遺産代表座標/);
+run("v63Change('v63-site','troy')");assert.match(els.get('app').innerHTML,/ヒサルルク/);
+run("v63Click({dataset:{v63Tab:'regions'}})");assert.match(els.get('app').innerHTML,/アルカディア/);
+run("v63Click({dataset:{v63Tab:'world'}})");assert.match(els.get('app').innerHTML,/オデュッセウス：帰還の旅/);
+run("v63Click({dataset:{v63Tab:'notes'}})");assert.match(els.get('app').innerHTML,/オデュッセイアの冥界河川/);
+run("showRecord('gr-troy-place')");assert.match(els.get('app').innerHTML,/神話地理研究室との関連/);
+run("go('roadmap')");assert.match(els.get('app').innerHTML,/v0.1.63 神話地理研究室/);
