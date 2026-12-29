@@ -1,0 +1,1 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {levels,selectLevel,source} from './world.js';test('distinct levels and sources',()=>{assert.equal(new Set(levels.map(x=>x.id)).size,3);assert.equal(selectLevel('earth').y,0);assert.equal(selectLevel('unknown'),null);assert.ok(levels.every(x=>x.locator));assert.match(source,/^https:/);});

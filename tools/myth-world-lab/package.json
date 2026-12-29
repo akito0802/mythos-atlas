@@ -1,0 +1,17 @@
+{
+  "name": "myth-world-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test world.test.js",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.6",
+    "@playwright/test": "1.55.1"
+  }
+}
