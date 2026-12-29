@@ -2,3 +2,5 @@ export const levels=[{id:'sky',name:'天空（ウラノス）',y:4,color:0x799cd
 // Separate source-linked genealogy from schematic spatial levels.
 export const genealogy=Object.freeze([{id:'gaia',name:'ガイア',x:0,y:3,parent:null,locator:'『神統記』116–122行'},{id:'ouranos',name:'ウラノス',x:-3,y:0,parent:'gaia',locator:'『神統記』126–128行'},{id:'ourea',name:'山々（ウーレア）',x:0,y:0,parent:'gaia',locator:'『神統記』129–130行'},{id:'pontos',name:'ポントス',x:3,y:0,parent:'gaia',locator:'『神統記』131–132行'}]);
 export function genealogyEdges(){return genealogy.filter(n=>n.parent).map(n=>({from:genealogy.find(p=>p.id===n.parent),to:n}));}
+
+export function relatedGenealogy(id){const node=genealogy.find(n=>n.id===id);if(!node)return [];return [...genealogy.filter(n=>n.id===node.parent).map(n=>({id:n.id,name:n.name,relation:'親'})),...genealogy.filter(n=>n.parent===id).map(n=>({id:n.id,name:n.name,relation:'子'}))];}
