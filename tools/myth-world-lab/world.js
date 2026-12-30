@@ -4,3 +4,5 @@ export const genealogy=Object.freeze([{id:'gaia',name:'ガイア',x:0,y:3,parent
 export function genealogyEdges(){return genealogy.filter(n=>n.parent).map(n=>({from:genealogy.find(p=>p.id===n.parent),to:n}));}
 
 export function relatedGenealogy(id){const node=genealogy.find(n=>n.id===id);if(!node)return [];return [...genealogy.filter(n=>n.id===node.parent).map(n=>({id:n.id,name:n.name,relation:'親'})),...genealogy.filter(n=>n.parent===id).map(n=>({id:n.id,name:n.name,relation:'子'}))];}
+
+export function viewZoom(value){const n=Number(value);return Number.isFinite(n)?Math.max(75,Math.min(150,n))/100:1;}
