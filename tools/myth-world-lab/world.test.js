@@ -3,3 +3,5 @@ test('source-linked initial genealogy',()=>{assert.equal(genealogy.length,4);ass
 import {relatedGenealogy} from './world.js';test('direct genealogy navigation keeps existing source scope',()=>{assert.equal(relatedGenealogy('gaia').length,3);assert.deepEqual(relatedGenealogy('pontos'),[{id:'gaia',name:'ガイア',relation:'親'}]);assert.deepEqual(relatedGenealogy('unknown'),[]);});
 
 import {viewZoom} from './world.js';test('bounded view zoom',()=>{assert.equal(viewZoom(75),.75);assert.equal(viewZoom(150),1.5);assert.equal(viewZoom(200),1.5);assert.equal(viewZoom('invalid'),1);});
+
+import {referenceRows} from './world.js';test('reference index searches existing names and locators without adding records',()=>{assert.equal(referenceRows('cosmos').length,3);assert.equal(referenceRows('genealogy').length,4);assert.deepEqual(referenceRows('genealogy','ポントス １３１').map(r=>r.id),['pontos']);assert.deepEqual(referenceRows('cosmos','ポントス'),[]);assert.deepEqual(referenceRows('unknown'),[]);});
