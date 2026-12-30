@@ -6,3 +6,6 @@ export function genealogyEdges(){return genealogy.filter(n=>n.parent).map(n=>({f
 export function relatedGenealogy(id){const node=genealogy.find(n=>n.id===id);if(!node)return [];return [...genealogy.filter(n=>n.id===node.parent).map(n=>({id:n.id,name:n.name,relation:'親'})),...genealogy.filter(n=>n.parent===id).map(n=>({id:n.id,name:n.name,relation:'子'}))];}
 
 export function viewZoom(value){const n=Number(value);return Number.isFinite(n)?Math.max(75,Math.min(150,n))/100:1;}
+
+// Index only the existing lab records; no additional historical assertions.
+export function referenceRows(mode,query=''){const rows=mode==='cosmos'?levels:mode==='genealogy'?genealogy:[];const norm=x=>String(x).normalize('NFKC').trim().toLowerCase();const terms=norm(query).split(/\s+/).filter(Boolean);return rows.filter(r=>terms.every(t=>norm(r.name+' '+r.locator).includes(t))).map(r=>({id:r.id,name:r.name,locator:r.locator}));}
